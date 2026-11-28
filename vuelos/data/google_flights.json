@@ -1,8 +1,8 @@
 {
  "estado": {
   "mes": "2026-11",
-  "usadas_mes": 42,
-  "siguiente": 42
+  "usadas_mes": 45,
+  "siguiente": 45
  },
  "resultados": {
   "BKK|2026-12-12|2027-01-10": {
@@ -2048,6 +2048,138 @@
      "typical_price_range": [
       1600,
       3350
+     ]
+    }
+   }
+  },
+  "CPT|2026-12-12|2027-01-10": {
+   "fecha": "2026-11-28T20:14:26+00:00",
+   "opcion": {
+    "tipo": "directo",
+    "fuente": "Google Flights",
+    "destino": "CPT",
+    "total": 3243.0,
+    "ida": "2026-12-12",
+    "vuelta": "2027-01-10",
+    "noches": 29,
+    "hub": null,
+    "billetes": [
+     {
+      "descripcion": "MAH ⇄ CPT (Google Flights)",
+      "precio": 3243.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTEyagcIARIDTUFIcgcIARIDQ1BUGh4SCjIwMjctMDEtMTBqBwgBEgNDUFRyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
+      "segmentos": [
+       {
+        "de": "MAH",
+        "a": "CPT",
+        "salida": "2026-12-12T08:15:00",
+        "llegada": "2026-12-13T17:25:00",
+        "escalas": 2,
+        "aerolinea": "Qatar Airways / Vueling",
+        "vuelo": "VY 3601"
+       }
+      ]
+     }
+    ],
+    "avisos": [
+     "Escalas a la ida: BCN (6 h), DOH (8 h). Mismo billete: si pierdes una conexión te recolocan.",
+     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
+    ],
+    "insights": {
+     "lowest_price": 3243,
+     "price_level": "high",
+     "typical_price_range": [
+      1050,
+      2000
+     ]
+    }
+   }
+  },
+  "MLE|2026-12-12|2027-01-10": {
+   "fecha": "2026-11-28T20:14:26+00:00",
+   "opcion": {
+    "tipo": "directo",
+    "fuente": "Google Flights",
+    "destino": "MLE",
+    "total": 1583.0,
+    "ida": "2026-12-12",
+    "vuelta": "2027-01-10",
+    "noches": 29,
+    "hub": null,
+    "billetes": [
+     {
+      "descripcion": "MAH ⇄ MLE (Google Flights)",
+      "precio": 1583.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTEyagcIARIDTUFIcgcIARIDTUxFGh4SCjIwMjctMDEtMTBqBwgBEgNNTEVyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
+      "segmentos": [
+       {
+        "de": "MAH",
+        "a": "MLE",
+        "salida": "2026-12-12T08:15:00",
+        "llegada": "2026-12-13T07:50:00",
+        "escalas": 2,
+        "aerolinea": "Qatar Airways / Vueling",
+        "vuelo": "VY 3601"
+       }
+      ]
+     }
+    ],
+    "avisos": [
+     "Escalas a la ida: BCN (6 h), DOH (1 h). Mismo billete: si pierdes una conexión te recolocan.",
+     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
+    ],
+    "insights": {
+     "lowest_price": 1583,
+     "price_level": "typical",
+     "typical_price_range": [
+      970,
+      1650
+     ]
+    }
+   }
+  },
+  "BZE|2026-12-12|2027-01-10": {
+   "fecha": "2026-11-28T20:14:26+00:00",
+   "opcion": {
+    "tipo": "directo",
+    "fuente": "Google Flights",
+    "destino": "BZE",
+    "total": 1804.0,
+    "ida": "2026-12-12",
+    "vuelta": "2027-01-10",
+    "noches": 29,
+    "hub": null,
+    "billetes": [
+     {
+      "descripcion": "MAH ⇄ BZE (Google Flights)",
+      "precio": 1804.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTEyagcIARIDTUFIcgcIARIDQlpFGh4SCjIwMjctMDEtMTBqBwgBEgNCWkVyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
+      "segmentos": [
+       {
+        "de": "MAH",
+        "a": "BZE",
+        "salida": "2026-12-12T07:00:00",
+        "llegada": "2026-12-13T13:38:00",
+        "escalas": 2,
+        "aerolinea": "American / Iberia",
+        "vuelo": "IB 1042"
+       }
+      ]
+     }
+    ],
+    "avisos": [
+     "Escalas a la ida: MAD (4 h), MIA (19 h). Mismo billete: si pierdes una conexión te recolocan.",
+     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
+    ],
+    "insights": {
+     "lowest_price": 1804,
+     "price_level": "typical",
+     "typical_price_range": [
+      1400,
+      4550
      ]
     }
    }
