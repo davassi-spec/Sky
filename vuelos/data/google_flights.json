@@ -1,8 +1,8 @@
 {
  "estado": {
-  "mes": "2026-11",
-  "usadas_mes": 54,
-  "siguiente": 54
+  "mes": "2026-12",
+  "usadas_mes": 1,
+  "siguiente": 55
  },
  "resultados": {
   "BKK|2026-12-12|2027-01-10": {
@@ -2576,6 +2576,50 @@
      "typical_price_range": [
       1000,
       1700
+     ]
+    }
+   }
+  },
+  "CTG|2026-12-19|2027-01-08": {
+   "fecha": "2026-12-01T02:25:46+00:00",
+   "opcion": {
+    "tipo": "directo",
+    "fuente": "Google Flights",
+    "destino": "CTG",
+    "total": 3415.0,
+    "ida": "2026-12-19",
+    "vuelta": "2027-01-08",
+    "noches": 20,
+    "hub": null,
+    "billetes": [
+     {
+      "descripcion": "MAH ⇄ CTG (Google Flights)",
+      "precio": 3415.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDQ1RHGh4SCjIwMjctMDEtMDhqBwgBEgNDVEdyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
+      "segmentos": [
+       {
+        "de": "MAH",
+        "a": "CTG",
+        "salida": "2026-12-19T07:00:00",
+        "llegada": "2026-12-19T22:20:00",
+        "escalas": 2,
+        "aerolinea": "Avianca / Iberia",
+        "vuelo": "IB 1042"
+       }
+      ]
+     }
+    ],
+    "avisos": [
+     "Escalas a la ida: MAD (3 h), BOG (4 h). Mismo billete: si pierdes una conexión te recolocan.",
+     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
+    ],
+    "insights": {
+     "lowest_price": 3415,
+     "price_level": "high",
+     "typical_price_range": [
+      1250,
+      2300
      ]
     }
    }
