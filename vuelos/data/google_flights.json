@@ -1,142 +1,10 @@
 {
  "estado": {
   "mes": "2026-12",
-  "usadas_mes": 1,
-  "siguiente": 55
+  "usadas_mes": 4,
+  "siguiente": 58
  },
  "resultados": {
-  "BKK|2026-12-12|2027-01-10": {
-   "fecha": "2026-11-21T23:02:12+00:00",
-   "opcion": {
-    "tipo": "directo",
-    "fuente": "Google Flights",
-    "destino": "BKK",
-    "total": 1452.0,
-    "ida": "2026-12-12",
-    "vuelta": "2027-01-10",
-    "noches": 29,
-    "hub": null,
-    "billetes": [
-     {
-      "descripcion": "MAH ⇄ BKK (Google Flights)",
-      "precio": 1452.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTEyagcIARIDTUFIcgcIARIDQktLGh4SCjIwMjctMDEtMTBqBwgBEgNCS0tyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "BKK",
-        "salida": "2026-12-12T08:15:00",
-        "llegada": "2026-12-13T11:45:00",
-        "escalas": 2,
-        "aerolinea": "Qatar Airways / Vueling",
-        "vuelo": "VY 3601"
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Escalas a la ida: BCN (6 h), DOH (1 h). Mismo billete: si pierdes una conexión te recolocan.",
-     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
-    ],
-    "insights": {
-     "lowest_price": 1452,
-     "price_level": "typical",
-     "typical_price_range": [
-      890,
-      1500
-     ]
-    }
-   }
-  },
-  "KUL|2026-12-12|2027-01-10": {
-   "fecha": "2026-11-21T23:02:12+00:00",
-   "opcion": {
-    "tipo": "directo",
-    "fuente": "Google Flights",
-    "destino": "KUL",
-    "total": 1397.0,
-    "ida": "2026-12-12",
-    "vuelta": "2027-01-10",
-    "noches": 29,
-    "hub": null,
-    "billetes": [
-     {
-      "descripcion": "MAH ⇄ KUL (Google Flights)",
-      "precio": 1397.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTEyagcIARIDTUFIcgcIARIDS1VMGh4SCjIwMjctMDEtMTBqBwgBEgNLVUxyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "KUL",
-        "salida": "2026-12-12T08:15:00",
-        "llegada": "2026-12-13T21:20:00",
-        "escalas": 2,
-        "aerolinea": "Qatar Airways / Vueling",
-        "vuelo": "VY 3601"
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Escalas a la ida: BCN (6 h), DOH (9 h). Mismo billete: si pierdes una conexión te recolocan.",
-     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
-    ],
-    "insights": {
-     "lowest_price": 1397,
-     "price_level": "typical",
-     "typical_price_range": [
-      850,
-      1400
-     ]
-    }
-   }
-  },
-  "CMB|2026-12-12|2027-01-10": {
-   "fecha": "2026-11-21T23:02:12+00:00",
-   "opcion": {
-    "tipo": "directo",
-    "fuente": "Google Flights",
-    "destino": "CMB",
-    "total": 1423.0,
-    "ida": "2026-12-12",
-    "vuelta": "2027-01-10",
-    "noches": 29,
-    "hub": null,
-    "billetes": [
-     {
-      "descripcion": "MAH ⇄ CMB (Google Flights)",
-      "precio": 1423.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTEyagcIARIDTUFIcgcIARIDQ01CGh4SCjIwMjctMDEtMTBqBwgBEgNDTUJyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "CMB",
-        "salida": "2026-12-12T16:50:00",
-        "llegada": "2026-12-14T01:55:00",
-        "escalas": 2,
-        "aerolinea": "Qatar Airways / Vueling",
-        "vuelo": "VY 3611"
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Escalas a la ida: BCN (14 h), DOH (1 h). Mismo billete: si pierdes una conexión te recolocan.",
-     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
-    ],
-    "insights": {
-     "lowest_price": 1423,
-     "price_level": "high",
-     "typical_price_range": [
-      950,
-      1400
-     ]
-    }
-   }
-  },
   "PUJ|2026-12-12|2027-01-10": {
    "fecha": "2026-11-22T06:59:39+00:00",
    "opcion": {
@@ -2620,6 +2488,94 @@
      "typical_price_range": [
       1250,
       2300
+     ]
+    }
+   }
+  },
+  "LIR|2026-12-19|2027-01-08": {
+   "fecha": "2026-12-02T02:52:41+00:00",
+   "opcion": {
+    "tipo": "directo",
+    "fuente": "Google Flights",
+    "destino": "LIR",
+    "total": 4281.0,
+    "ida": "2026-12-19",
+    "vuelta": "2027-01-08",
+    "noches": 20,
+    "hub": null,
+    "billetes": [
+     {
+      "descripcion": "MAH ⇄ LIR (Google Flights)",
+      "precio": 4281.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDTElSGh4SCjIwMjctMDEtMDhqBwgBEgNMSVJyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
+      "segmentos": [
+       {
+        "de": "MAH",
+        "a": "LIR",
+        "salida": "2026-12-19T08:10:00",
+        "llegada": "2026-12-20T10:58:00",
+        "escalas": 2,
+        "aerolinea": "American / Iberia / Vueling",
+        "vuelo": "VY 3601"
+       }
+      ]
+     }
+    ],
+    "avisos": [
+     "Escalas a la ida: BCN (6 h), MIA (12 h). Mismo billete: si pierdes una conexión te recolocan.",
+     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
+    ],
+    "insights": {
+     "lowest_price": 4281,
+     "price_level": "high",
+     "typical_price_range": [
+      1450,
+      4150
+     ]
+    }
+   }
+  },
+  "SDQ|2026-12-19|2027-01-08": {
+   "fecha": "2026-12-02T02:52:41+00:00",
+   "opcion": {
+    "tipo": "directo",
+    "fuente": "Google Flights",
+    "destino": "SDQ",
+    "total": 2615.0,
+    "ida": "2026-12-19",
+    "vuelta": "2027-01-08",
+    "noches": 20,
+    "hub": null,
+    "billetes": [
+     {
+      "descripcion": "MAH ⇄ SDQ (Google Flights)",
+      "precio": 2615.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDU0RRGh4SCjIwMjctMDEtMDhqBwgBEgNTRFFyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
+      "segmentos": [
+       {
+        "de": "MAH",
+        "a": "SDQ",
+        "salida": "2026-12-19T07:00:00",
+        "llegada": "2026-12-19T16:40:00",
+        "escalas": 1,
+        "aerolinea": "Iberia",
+        "vuelo": "IB 1042"
+       }
+      ]
+     }
+    ],
+    "avisos": [
+     "Escalas a la ida: MAD (3 h). Mismo billete: si pierdes una conexión te recolocan.",
+     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
+    ],
+    "insights": {
+     "lowest_price": 2615,
+     "price_level": "high",
+     "typical_price_range": [
+      920,
+      1650
      ]
     }
    }
