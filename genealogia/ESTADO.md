@@ -15,3 +15,11 @@
 1. Permitir dominios en el entorno (o ejecutar desde el ordenador con Chrome).
 2. Cotejar P1 (Sintes 1580/1598, Llufriu f. 7v/17v, Rosselló 1502) en origen.
 3. Ver `documentos_presenciales_o_por_solicitar.csv`.
+
+## Actualización 2026-12-10 (fase 3, en curso)
+Red abierta para: Archivo Diocesano de Mallorca (200), Archivo del Reino (200), IBDigital (200), Dialnet (200), PARES/FamilySearch (302), ATS (429), Geneanet (403 anti-bot).
+Hecho: leídos el estudio de Barceló sobre los protocolos de Aulí y la edición del Capbreu de Danús (originales descargados en `documentos/`). Resultados en `hallazgos_fase3.csv`.
+- Margarita Sintes/Cintes y nieto Michel (1552 y 1553) confirmados en edición publicada (B); sin vínculo con Bernat Sintes (D). Comparten fincas (Torra Petxina, Linarix) con mn. Joanot Cintes, donzell.
+- Llufriu en Pollença antes de 1558: Joan (1484), Bartomeu «del Madraba» (A-166 f. 93, 1523), Francesc «Matabous» (A-168 f. 89v, 1532). Folios nuevos a pedir. No demuestran parentesco (E/D).
+- Buscador del Archivo Diocesano de Mallorca (matrimonios.php) NO consultado: la consulta fue interrumpida por el usuario; pendiente (hacerla desde Chrome).
+- «Verídich manifest…» y «Marc Olives Totxó»: sin resultados en buscador web. Pendiente Torre-saura (ATS responde 429).
