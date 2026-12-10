@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T11:36:45+00:00",
+ "generado": "2026-12-10T03:15:02+00:00",
  "fuente": "Travelpayouts / Aviasales (precios en caché de búsquedas recientes)",
  "config": {
   "origen": "MAH",
@@ -27,23 +27,21 @@
   }
  },
  "llamadas_api": 478,
- "errores": [
-  "Google Flights CUR 2026-12-19: Google Flights hasn't returned any results for this query."
- ],
+ "errores": [],
  "fuentes": [
   "Aviasales",
   "Google Flights"
  ],
  "google_flights": {
   "mes": "2026-12",
-  "usadas_mes": 26
+  "usadas_mes": 28
  },
  "diagnostico": {
-  "registros_api": 2866,
-  "consultas_con_datos": 254,
+  "registros_api": 2872,
+  "consultas_con_datos": 251,
   "descartes": {
-   "hub: fechas fuera de ventana": 102,
-   "por encima del presupuesto": 2549
+   "hub: fechas fuera de ventana": 94,
+   "por encima del presupuesto": 2550
   },
   "muestras": [
    {
@@ -384,7 +382,88 @@
     {
      "tipo": "autoconexion",
      "destino": "SGN",
-     "total": 977.0,
+     "total": 975.0,
+     "ida": "2026-12-29",
+     "vuelta": "2027-01-15",
+     "noches": 17,
+     "hub": "MAD",
+     "billetes": [
+      {
+       "descripcion": "MAH → MAD (precio estimado: días cercanos)",
+       "precio": 107.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20MAD%20on%202026-12-29%20one%20way",
+       "segmentos": [
+        {
+         "de": "MAH",
+         "a": "MAD",
+         "salida": "2026-12-29",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "MAD ⇄ SGN",
+       "precio": 789.0,
+       "enlace": "https://www.aviasales.com/search/MAD3012SGN14011?t=3U17986287001798758900001810MADTFUSGN17999172001799999100001725SGNTFUMAD_4e4e3620ac05ed21510debb67858a10a_70505&search_date=09122026&expected_price_uuid=01a25cc9-8ead-8030-613e-00c15796cb01&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=KYmzXfF4mHNNPlfMJhnQDQ&expected_price_source=share&expected_price_currency=eur&expected_price=789",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20SGN%20on%202026-12-30%20through%202027-01-14",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "SGN",
+         "salida": "2026-12-30T11:05:00+01:00",
+         "llegada": "2026-12-31T02:40:00+01:00",
+         "escalas": 1,
+         "aerolinea": "3U",
+         "vuelo": "3804"
+        },
+        {
+         "de": "SGN",
+         "a": "MAD",
+         "salida": "2027-01-14T09:00:00+07:00",
+         "llegada": "2027-01-15T01:30:00+07:00",
+         "escalas": 1,
+         "aerolinea": "3U",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "MAD → MAH (precio estimado: otros días del mes)",
+       "precio": 79.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20MAH%20on%202027-01-15%20one%20way",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "MAH",
+         "salida": "2027-01-15",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
+      "Vuelo MAH → MAD: precio estimado (~107 €); búscalo para el 29/12, llegando antes de las 07:05.",
+      "Ida: probablemente toque dormir en MAD la noche antes.",
+      "Vuelo MAD → MAH: precio estimado (~79 €); búscalo para el 15/01.",
+      "Vuelta: probablemente toque dormir en MAD antes de volver.",
+      "Recoge y vuelve a facturar el equipaje en el hub."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAH"
+    },
+    {
+     "tipo": "autoconexion",
+     "destino": "SGN",
+     "total": 983.0,
      "ida": "2026-12-27",
      "vuelta": "2027-01-08",
      "noches": 12,
@@ -435,7 +514,7 @@
       },
       {
        "descripcion": "AMS → MAH (precio estimado: días cercanos)",
-       "precio": 102.0,
+       "precio": 108.0,
        "enlace": "",
        "google": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20MAH%20on%202027-01-08%20one%20way",
        "segmentos": [
@@ -454,7 +533,7 @@
      "avisos": [
       "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
       "Vuelo MAH → AMS: precio estimado (~150 €); búscalo para el 27/12, llegando antes de las 13:05.",
-      "Vuelo AMS → MAH: precio estimado (~102 €); búscalo para el 08/01, saliendo después de las 16:50.",
+      "Vuelo AMS → MAH: precio estimado (~108 €); búscalo para el 08/01, saliendo después de las 16:50.",
       "Recoge y vuelve a facturar el equipaje en el hub."
      ],
      "fuente": "Aviasales",
@@ -623,6 +702,48 @@
      ],
      "fuente": "Aviasales",
      "desde": "BCN"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "SGN",
+     "total": 789.0,
+     "ida": "2026-12-30",
+     "vuelta": "2027-01-15",
+     "noches": 16,
+     "hub": "MAD",
+     "billetes": [
+      {
+       "descripcion": "MAD ⇄ SGN",
+       "precio": 789.0,
+       "enlace": "https://www.aviasales.com/search/MAD3012SGN14011?t=3U17986287001798758900001810MADTFUSGN17999172001799999100001725SGNTFUMAD_4e4e3620ac05ed21510debb67858a10a_70505&search_date=09122026&expected_price_uuid=01a25cc9-8ead-8030-613e-00c15796cb01&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=KYmzXfF4mHNNPlfMJhnQDQ&expected_price_source=share&expected_price_currency=eur&expected_price=789",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20SGN%20on%202026-12-30%20through%202027-01-14",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "SGN",
+         "salida": "2026-12-30T11:05:00+01:00",
+         "llegada": "2026-12-31T02:40:00+01:00",
+         "escalas": 1,
+         "aerolinea": "3U",
+         "vuelo": "3804"
+        },
+        {
+         "de": "SGN",
+         "a": "MAD",
+         "salida": "2027-01-14T09:00:00+07:00",
+         "llegada": "2027-01-15T01:30:00+07:00",
+         "escalas": 1,
+         "aerolinea": "3U",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAD"
     }
    ],
    "chollo": true,
@@ -750,6 +871,10 @@
     },
     {
      "fecha": "2026-12-09T11:36:45+00:00",
+     "precio": 712.0
+    },
+    {
+     "fecha": "2026-12-10T03:15:02+00:00",
      "precio": 712.0
     }
    ]
@@ -1009,85 +1134,6 @@
     {
      "tipo": "autoconexion",
      "destino": "BKK",
-     "total": 854.0,
-     "ida": "2026-12-12",
-     "vuelta": "2027-01-12",
-     "noches": 31,
-     "hub": "MAD",
-     "billetes": [
-      {
-       "descripcion": "MAH → MAD",
-       "precio": 62.0,
-       "enlace": "https://www.aviasales.com/search/MAH1212MAD1?t=IB17971101001797115800000095MAHMAD_d4599433103080f58c5fee476b5b4c6a_5587&search_date=06122026&expected_price_uuid=01a24ca3-00da-8040-229b-668de3e38bc6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pFo_thd_biuVJ-FBUlVT6w&expected_price_source=share&expected_price_currency=eur&expected_price=62",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20MAD%20on%202026-12-12%20one%20way",
-       "segmentos": [
-        {
-         "de": "MAH",
-         "a": "MAD",
-         "salida": "2026-12-12T21:15:00+01:00",
-         "llegada": "2026-12-12T22:50:00+01:00",
-         "escalas": 0,
-         "aerolinea": "IB",
-         "vuelo": "1044"
-        }
-       ]
-      },
-      {
-       "descripcion": "MAD ⇄ BKK",
-       "precio": 720.0,
-       "enlace": "https://www.aviasales.com/search/MAD1312BKK12011?t=EY17971551001797291000001905MADAUHBKK17997225001799780700001330BKKAUHMAD_507c954a86ffbe8b930ce4ee21e88ee5_64447&search_date=03122026&expected_price_uuid=01a23e26-cbff-8031-2cfe-f64ce58c4431&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NisNwQVcZmIdypzWYS6GhQ&expected_price_source=share&expected_price_currency=eur&expected_price=720",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20BKK%20on%202026-12-13%20through%202027-01-12",
-       "segmentos": [
-        {
-         "de": "MAD",
-         "a": "BKK",
-         "salida": "2026-12-13T09:45:00+01:00",
-         "llegada": "2026-12-13T22:45:00+01:00",
-         "escalas": 1,
-         "aerolinea": "EY",
-         "vuelo": "102"
-        },
-        {
-         "de": "BKK",
-         "a": "MAD",
-         "salida": "2027-01-12T02:55:00+07:00",
-         "llegada": "2027-01-12T17:45:00+07:00",
-         "escalas": 1,
-         "aerolinea": "EY",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "MAD → MAH (precio estimado: otros días del mes)",
-       "precio": 72.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20MAH%20on%202027-01-12%20one%20way",
-       "segmentos": [
-        {
-         "de": "MAD",
-         "a": "MAH",
-         "salida": "2027-01-12",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-      "Ida: noche/espera larga en MAD (10 h).",
-      "Vuelo MAD → MAH: precio estimado (~72 €); búscalo para el 12/01, saliendo después de las 15:45.",
-      "Recoge y vuelve a facturar el equipaje en el hub."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAH"
-    },
-    {
-     "tipo": "autoconexion",
-     "destino": "BKK",
      "total": 855.0,
      "ida": "2026-12-31",
      "vuelta": "2027-01-09",
@@ -1169,21 +1215,21 @@
      "tipo": "autoconexion",
      "destino": "BKK",
      "total": 855.0,
-     "ida": "2026-12-11",
-     "vuelta": "2027-01-13",
+     "ida": "2026-12-14",
+     "vuelta": "2027-01-16",
      "noches": 33,
-     "hub": "MAD",
+     "hub": "IST",
      "billetes": [
       {
-       "descripcion": "MAH → MAD (precio estimado: días cercanos)",
-       "precio": 67.0,
+       "descripcion": "MAH → IST (precio estimado: precio de referencia)",
+       "precio": 150.0,
        "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20MAD%20on%202026-12-11%20one%20way",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20IST%20on%202026-12-14%20one%20way",
        "segmentos": [
         {
          "de": "MAH",
-         "a": "MAD",
-         "salida": "2026-12-11",
+         "a": "IST",
+         "salida": "2026-12-14",
          "llegada": "",
          "escalas": 0,
          "aerolinea": "",
@@ -1192,41 +1238,41 @@
        ]
       },
       {
-       "descripcion": "MAD ⇄ BKK",
-       "precio": 716.0,
-       "enlace": "https://www.aviasales.com/search/MAD1212BKK12011?t=EY17970687001797162600001205MADAUHBKK17997426001799780700000995BKKAUHMAD_9231ef68f33ea6334e1a7d8f76f9efef_64592&search_date=05122026&expected_price_uuid=01a243d8-886f-8030-2e56-8cefc02bde51&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cxkxndDZIEJFhIpAmxTh0g&expected_price_source=share&expected_price_currency=eur&expected_price=716",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20BKK%20on%202026-12-12%20through%202027-01-12",
+       "descripcion": "IST ⇄ BKK",
+       "precio": 555.0,
+       "enlace": "https://www.aviasales.com/search/IST1512BKK15011?t=G917972949001797399000001495SAWSHJBKK17999946001800056400001270BKKSHJSAW_a7a6b28d485e5c7b4128b87a6291e354_49834&search_date=06122026&expected_price_uuid=01a24c81-84b6-8030-60e5-fbefc5181f1a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=BpaitZP_xHTcrYvKcr0x2w&expected_price_source=share&expected_price_currency=eur&expected_price=555",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20BKK%20on%202026-12-15%20through%202027-01-15",
        "segmentos": [
         {
-         "de": "MAD",
+         "de": "SAW",
          "a": "BKK",
-         "salida": "2026-12-12T09:45:00+01:00",
-         "llegada": "2026-12-12T22:45:00+01:00",
+         "salida": "2026-12-15T00:35:00+03:00",
+         "llegada": "2026-12-15T11:00:00+03:00",
          "escalas": 1,
-         "aerolinea": "EY",
-         "vuelo": "102"
+         "aerolinea": "G9",
+         "vuelo": "284"
         },
         {
          "de": "BKK",
-         "a": "MAD",
-         "salida": "2027-01-12T08:30:00+07:00",
-         "llegada": "2027-01-12T23:20:00+07:00",
+         "a": "SAW",
+         "salida": "2027-01-15T06:30:00+07:00",
+         "llegada": "2027-01-15T18:30:00+07:00",
          "escalas": 1,
-         "aerolinea": "EY",
+         "aerolinea": "G9",
          "vuelo": ""
         }
        ]
       },
       {
-       "descripcion": "MAD → MAH (precio estimado: otros días del mes)",
-       "precio": 72.0,
+       "descripcion": "IST → MAH (precio estimado: precio de referencia)",
+       "precio": 150.0,
        "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20MAH%20on%202027-01-13%20one%20way",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20MAH%20on%202027-01-16%20one%20way",
        "segmentos": [
         {
-         "de": "MAD",
+         "de": "IST",
          "a": "MAH",
-         "salida": "2027-01-13",
+         "salida": "2027-01-16",
          "llegada": "",
          "escalas": 0,
          "aerolinea": "",
@@ -1237,10 +1283,89 @@
      ],
      "avisos": [
       "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-      "Vuelo MAH → MAD: precio estimado (~67 €); búscalo para el 11/12, llegando antes de las 05:45.",
-      "Ida: probablemente toque dormir en MAD la noche antes.",
-      "Vuelo MAD → MAH: precio estimado (~72 €); búscalo para el 13/01.",
-      "Vuelta: probablemente toque dormir en MAD antes de volver.",
+      "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 14/12, llegando antes de las 18:35.",
+      "Ida: probablemente toque dormir en IST la noche antes.",
+      "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 16/01.",
+      "Vuelta: probablemente toque dormir en IST antes de volver.",
+      "Recoge y vuelve a facturar el equipaje en el hub."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAH"
+    },
+    {
+     "tipo": "autoconexion",
+     "destino": "BKK",
+     "total": 861.0,
+     "ida": "2026-12-12",
+     "vuelta": "2027-01-12",
+     "noches": 31,
+     "hub": "MAD",
+     "billetes": [
+      {
+       "descripcion": "MAH → MAD",
+       "precio": 62.0,
+       "enlace": "https://www.aviasales.com/search/MAH1212MAD1?t=IB17971101001797115800000095MAHMAD_d4599433103080f58c5fee476b5b4c6a_5587&search_date=06122026&expected_price_uuid=01a24ca3-00da-8040-229b-668de3e38bc6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pFo_thd_biuVJ-FBUlVT6w&expected_price_source=share&expected_price_currency=eur&expected_price=62",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20MAD%20on%202026-12-12%20one%20way",
+       "segmentos": [
+        {
+         "de": "MAH",
+         "a": "MAD",
+         "salida": "2026-12-12T21:15:00+01:00",
+         "llegada": "2026-12-12T22:50:00+01:00",
+         "escalas": 0,
+         "aerolinea": "IB",
+         "vuelo": "1044"
+        }
+       ]
+      },
+      {
+       "descripcion": "MAD ⇄ BKK",
+       "precio": 720.0,
+       "enlace": "https://www.aviasales.com/search/MAD1312BKK12011?t=EY17971551001797291000001905MADAUHBKK17997225001799780700001330BKKAUHMAD_507c954a86ffbe8b930ce4ee21e88ee5_64447&search_date=03122026&expected_price_uuid=01a23e26-cbff-8031-2cfe-f64ce58c4431&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NisNwQVcZmIdypzWYS6GhQ&expected_price_source=share&expected_price_currency=eur&expected_price=720",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20BKK%20on%202026-12-13%20through%202027-01-12",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "BKK",
+         "salida": "2026-12-13T09:45:00+01:00",
+         "llegada": "2026-12-13T22:45:00+01:00",
+         "escalas": 1,
+         "aerolinea": "EY",
+         "vuelo": "102"
+        },
+        {
+         "de": "BKK",
+         "a": "MAD",
+         "salida": "2027-01-12T02:55:00+07:00",
+         "llegada": "2027-01-12T17:45:00+07:00",
+         "escalas": 1,
+         "aerolinea": "EY",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "MAD → MAH (precio estimado: otros días del mes)",
+       "precio": 79.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20MAH%20on%202027-01-12%20one%20way",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "MAH",
+         "salida": "2027-01-12",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
+      "Ida: noche/espera larga en MAD (10 h).",
+      "Vuelo MAD → MAH: precio estimado (~79 €); búscalo para el 12/01, saliendo después de las 15:45.",
       "Recoge y vuelve a facturar el equipaje en el hub."
      ],
      "fuente": "Aviasales",
@@ -1277,48 +1402,6 @@
          "llegada": "2027-01-08T22:25:00+07:00",
          "escalas": 1,
          "aerolinea": "FR",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de BCN: el viaje desde Menorca hasta BCN va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "BCN"
-    },
-    {
-     "tipo": "desde_hub",
-     "destino": "BKK",
-     "total": 790.0,
-     "ida": "2026-12-30",
-     "vuelta": "2027-01-20",
-     "noches": 21,
-     "hub": "BCN",
-     "billetes": [
-      {
-       "descripcion": "BCN ⇄ BKK",
-       "precio": 790.0,
-       "enlace": "https://www.aviasales.com/search/BCN3012BKK19011?t=3U17986572001798846800002800BCNBRUAUHBKK18003828001800440700001325BKKTFUFCOBCN_c475a2456a8328cf14204ad0991a0231_71116&search_date=02122026&expected_price_uuid=01a236fa-2566-8030-ecde-fae57c272077&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eZaNxE3XgFQxTcjqQR5MoA&expected_price_source=share&expected_price_currency=eur&expected_price=790",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20BKK%20on%202026-12-30%20through%202027-01-19",
-       "segmentos": [
-        {
-         "de": "BCN",
-         "a": "BKK",
-         "salida": "2026-12-30T19:00:00+01:00",
-         "llegada": "2026-12-31T10:05:00+01:00",
-         "escalas": 2,
-         "aerolinea": "VY",
-         "vuelo": "1082"
-        },
-        {
-         "de": "BKK",
-         "a": "BCN",
-         "salida": "2027-01-19T18:20:00+07:00",
-         "llegada": "2027-01-20T11:05:00+07:00",
-         "escalas": 2,
-         "aerolinea": "VY",
          "vuelo": ""
         }
        ]
@@ -1417,33 +1500,75 @@
     {
      "tipo": "desde_hub",
      "destino": "BKK",
-     "total": 850.0,
+     "total": 872.0,
      "ida": "2026-12-31",
-     "vuelta": "2027-01-11",
-     "noches": 11,
+     "vuelta": "2027-01-07",
+     "noches": 7,
      "hub": "BCN",
      "billetes": [
       {
        "descripcion": "BCN ⇄ BKK",
-       "precio": 850.0,
-       "enlace": "https://www.aviasales.com/search/BCN3112BKK10011?t=MU17987004001798874100002535BCNBRUAUHBKK17995731001799653200001695BKKPVGBCN_23836849efb885826059011a2bf1d217_76459&search_date=02122026&expected_price_uuid=01a2382d-9f80-8030-a19b-f5772d5428e6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YBX2MpTFWERhhjIKim9SOQ&expected_price_source=share&expected_price_currency=eur&expected_price=850",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20BKK%20on%202026-12-31%20through%202027-01-10",
+       "precio": 872.0,
+       "enlace": "https://www.aviasales.com/search/BCN3112BKK06011?t=ZH17987331001798854300001660BCNKTWSHJBKK17992563001799398500002730BKKKULSZXBCN_455b09cfe979aebbaa69f67fcfb10214_78858&search_date=07122026&expected_price_uuid=01a2513b-422b-8030-2d8d-ff5dba81b6bc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qIfmSz5QliaXSqCWSrEFMw&expected_price_source=share&expected_price_currency=eur&expected_price=872",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20BKK%20on%202026-12-31%20through%202027-01-06",
        "segmentos": [
         {
          "de": "BCN",
          "a": "BKK",
-         "salida": "2026-12-31T07:00:00+01:00",
-         "llegada": "2026-12-31T22:25:00+01:00",
+         "salida": "2026-12-31T16:05:00+01:00",
+         "llegada": "2027-01-01T07:00:00+01:00",
          "escalas": 2,
-         "aerolinea": "VY",
-         "vuelo": "1076"
+         "aerolinea": "W6",
+         "vuelo": "1176"
         },
         {
          "de": "BKK",
          "a": "BCN",
-         "salida": "2027-01-10T09:25:00+07:00",
-         "llegada": "2027-01-11T02:55:00+07:00",
-         "escalas": 1,
+         "salida": "2027-01-06T17:25:00+07:00",
+         "llegada": "2027-01-07T13:45:00+07:00",
+         "escalas": 2,
+         "aerolinea": "W6",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de BCN: el viaje desde Menorca hasta BCN va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "BCN"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "BKK",
+     "total": 933.0,
+     "ida": "2026-12-24",
+     "vuelta": "2027-01-31",
+     "noches": 38,
+     "hub": "BCN",
+     "billetes": [
+      {
+       "descripcion": "BCN ⇄ BKK",
+       "precio": 933.0,
+       "enlace": "https://www.aviasales.com/search/BCN2412BKK31011?t=CA17981166001798200300001035BCNISTDELBKK18013548001801466400002220BKKPKXMXPBGYBCN_dd15c0c84d92ab3a41038bb2580a8fc6_84238&search_date=05122026&expected_price_uuid=01a246d5-3b61-8031-680e-aec8bbb3bbde&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=r_mBGFhvyQdET56qaF79HA&expected_price_source=share&expected_price_currency=eur&expected_price=933",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20BKK%20on%202026-12-24%20through%202027-01-31",
+       "segmentos": [
+        {
+         "de": "BCN",
+         "a": "BKK",
+         "salida": "2026-12-24T12:50:00+01:00",
+         "llegada": "2026-12-25T03:50:00+01:00",
+         "escalas": 2,
+         "aerolinea": "VY",
+         "vuelo": "8610"
+        },
+        {
+         "de": "BKK",
+         "a": "BCN",
+         "salida": "2027-01-31T00:20:00+07:00",
+         "llegada": "2027-01-31T17:55:00+07:00",
+         "escalas": 2,
          "aerolinea": "VY",
          "vuelo": ""
         }
@@ -1793,6 +1918,10 @@
     {
      "fecha": "2026-12-09T11:36:45+00:00",
      "precio": 791.0
+    },
+    {
+     "fecha": "2026-12-10T03:15:02+00:00",
+     "precio": 791.0
     }
    ]
   },
@@ -1812,7 +1941,7 @@
    "mejor": {
     "tipo": "autoconexion",
     "destino": "HKT",
-    "total": 852.0,
+    "total": 851.0,
     "ida": "2026-12-31",
     "vuelta": "2027-01-21",
     "noches": 21,
@@ -1837,8 +1966,8 @@
      },
      {
       "descripcion": "MAD ⇄ HKT",
-      "precio": 658.0,
-      "enlace": "https://www.aviasales.com/search/MAD3112HKT20011?t=SV17987307001798842600001505MADJEDHKT18004620001800537900001625HKTJEDMAD_a3a42d60db388bfe60b578e4ffd7b35c_59098&search_date=09122026&expected_price_uuid=01a25a0b-a9a7-8030-e7c8-71530b0cbd1a&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=85ZvbujzVTUXE7qGUY8qjw&expected_price_source=share&expected_price_currency=eur&expected_price=658",
+      "precio": 656.0,
+      "enlace": "https://www.aviasales.com/search/MAD3112HKT20011?t=SV17987307001798842600001505MADJEDHKT18004620001800537900001625HKTJEDMAD_a3a42d60db388bfe60b578e4ffd7b35c_59098&search_date=09122026&expected_price_uuid=01a25a0b-a9a7-8030-e7c8-71530b0cbd1a&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=85ZvbujzVTUXE7qGUY8qjw&expected_price_source=share&expected_price_currency=eur&expected_price=656",
       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20HKT%20on%202026-12-31%20through%202027-01-20",
       "segmentos": [
        {
@@ -1863,7 +1992,7 @@
      },
      {
       "descripcion": "MAD → MAH (precio estimado: días cercanos)",
-      "precio": 72.0,
+      "precio": 73.0,
       "enlace": "",
       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20MAH%20on%202027-01-21%20one%20way",
       "segmentos": [
@@ -1882,7 +2011,7 @@
     "avisos": [
      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
      "Vuelo MAH → MAD: precio estimado (~122 €); búscalo para el 31/12, llegando antes de las 11:25.",
-     "Vuelo MAD → MAH: precio estimado (~72 €); búscalo para el 21/01, saliendo después de las 06:20.",
+     "Vuelo MAD → MAH: precio estimado (~73 €); búscalo para el 21/01, saliendo después de las 06:20.",
      "Recoge y vuelve a facturar el equipaje en el hub."
     ],
     "fuente": "Aviasales",
@@ -1892,7 +2021,7 @@
     {
      "tipo": "autoconexion",
      "destino": "HKT",
-     "total": 852.0,
+     "total": 851.0,
      "ida": "2026-12-31",
      "vuelta": "2027-01-21",
      "noches": 21,
@@ -1917,8 +2046,8 @@
       },
       {
        "descripcion": "MAD ⇄ HKT",
-       "precio": 658.0,
-       "enlace": "https://www.aviasales.com/search/MAD3112HKT20011?t=SV17987307001798842600001505MADJEDHKT18004620001800537900001625HKTJEDMAD_a3a42d60db388bfe60b578e4ffd7b35c_59098&search_date=09122026&expected_price_uuid=01a25a0b-a9a7-8030-e7c8-71530b0cbd1a&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=85ZvbujzVTUXE7qGUY8qjw&expected_price_source=share&expected_price_currency=eur&expected_price=658",
+       "precio": 656.0,
+       "enlace": "https://www.aviasales.com/search/MAD3112HKT20011?t=SV17987307001798842600001505MADJEDHKT18004620001800537900001625HKTJEDMAD_a3a42d60db388bfe60b578e4ffd7b35c_59098&search_date=09122026&expected_price_uuid=01a25a0b-a9a7-8030-e7c8-71530b0cbd1a&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=85ZvbujzVTUXE7qGUY8qjw&expected_price_source=share&expected_price_currency=eur&expected_price=656",
        "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20HKT%20on%202026-12-31%20through%202027-01-20",
        "segmentos": [
         {
@@ -1943,7 +2072,7 @@
       },
       {
        "descripcion": "MAD → MAH (precio estimado: días cercanos)",
-       "precio": 72.0,
+       "precio": 73.0,
        "enlace": "",
        "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20MAH%20on%202027-01-21%20one%20way",
        "segmentos": [
@@ -1962,7 +2091,7 @@
      "avisos": [
       "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
       "Vuelo MAH → MAD: precio estimado (~122 €); búscalo para el 31/12, llegando antes de las 11:25.",
-      "Vuelo MAD → MAH: precio estimado (~72 €); búscalo para el 21/01, saliendo después de las 06:20.",
+      "Vuelo MAD → MAH: precio estimado (~73 €); búscalo para el 21/01, saliendo después de las 06:20.",
       "Recoge y vuelve a facturar el equipaje en el hub."
      ],
      "fuente": "Aviasales",
@@ -1971,7 +2100,7 @@
     {
      "tipo": "autoconexion",
      "destino": "HKT",
-     "total": 900.0,
+     "total": 907.0,
      "ida": "2026-12-31",
      "vuelta": "2027-01-07",
      "noches": 7,
@@ -2022,7 +2151,7 @@
       },
       {
        "descripcion": "MAD → MAH (precio estimado: otros días del mes)",
-       "precio": 72.0,
+       "precio": 79.0,
        "enlace": "",
        "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20MAH%20on%202027-01-07%20one%20way",
        "segmentos": [
@@ -2041,7 +2170,7 @@
      "avisos": [
       "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
       "Vuelo MAH → MAD: precio estimado (~122 €); búscalo para el 31/12, llegando antes de las 11:25.",
-      "Vuelo MAD → MAH: precio estimado (~72 €); búscalo para el 07/01, saliendo después de las 06:20.",
+      "Vuelo MAD → MAH: precio estimado (~79 €); búscalo para el 07/01, saliendo después de las 06:20.",
       "Recoge y vuelve a facturar el equipaje en el hub."
      ],
      "fuente": "Aviasales",
@@ -2050,7 +2179,7 @@
     {
      "tipo": "autoconexion",
      "destino": "HKT",
-     "total": 906.0,
+     "total": 907.0,
      "ida": "2026-12-31",
      "vuelta": "2027-01-18",
      "noches": 18,
@@ -2101,7 +2230,7 @@
       },
       {
        "descripcion": "MAD → MAH (precio estimado: días cercanos)",
-       "precio": 72.0,
+       "precio": 73.0,
        "enlace": "",
        "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20MAH%20on%202027-01-18%20one%20way",
        "segmentos": [
@@ -2120,7 +2249,7 @@
      "avisos": [
       "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
       "Vuelo MAH → MAD: precio estimado (~122 €); búscalo para el 31/12, llegando antes de las 11:25.",
-      "Vuelo MAD → MAH: precio estimado (~72 €); búscalo para el 18/01, saliendo después de las 06:20.",
+      "Vuelo MAD → MAH: precio estimado (~73 €); búscalo para el 18/01, saliendo después de las 06:20.",
       "Recoge y vuelve a facturar el equipaje en el hub."
      ],
      "fuente": "Aviasales",
@@ -2209,22 +2338,22 @@
     {
      "tipo": "autoconexion",
      "destino": "HKT",
-     "total": 950.0,
-     "ida": "2026-12-31",
-     "vuelta": "2027-01-11",
-     "noches": 11,
-     "hub": "LON",
+     "total": 969.0,
+     "ida": "2026-12-30",
+     "vuelta": "2027-01-23",
+     "noches": 24,
+     "hub": "IST",
      "billetes": [
       {
-       "descripcion": "MAH → LON (precio estimado: otros días del mes)",
-       "precio": 44.0,
+       "descripcion": "MAH → IST (precio estimado: precio de referencia)",
+       "precio": 150.0,
        "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20LON%20on%202026-12-31%20one%20way",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20IST%20on%202026-12-30%20one%20way",
        "segmentos": [
         {
          "de": "MAH",
-         "a": "LON",
-         "salida": "2026-12-31",
+         "a": "IST",
+         "salida": "2026-12-30",
          "llegada": "",
          "escalas": 0,
          "aerolinea": "",
@@ -2233,41 +2362,41 @@
        ]
       },
       {
-       "descripcion": "LON ⇄ HKT",
-       "precio": 853.0,
-       "enlace": "https://www.aviasales.com/search/LON3112HKT10011?t=EY17987448001798825800000930LHRAUHHKT17995950001799677800001800HKTAUHLHR_8139f2474924ef736dd061d27bcbf616_77546&search_date=08122026&expected_price_uuid=01a254d4-7f0e-8030-a6e3-6285cf258641&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9qCGmXa28HfJZqUULYlM6A&expected_price_source=share&expected_price_currency=eur&expected_price=853",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20HKT%20on%202026-12-31%20through%202027-01-10",
+       "descripcion": "IST ⇄ HKT",
+       "precio": 669.0,
+       "enlace": "https://www.aviasales.com/search/IST3012HKT22011?t=CA17986407001798754100001650ISTCANHKT18006486001800778800002410HKTPEKIST_e64e85f3ebdf5d627dd3268577aa23d2_60157&search_date=08122026&expected_price_uuid=01a25769-81a4-8030-a89f-ab212e424cd1&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=Sm6-CxM_D2e9ft9XGlY1ZQ&expected_price_source=share&expected_price_currency=eur&expected_price=669",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20HKT%20on%202026-12-30%20through%202027-01-22",
        "segmentos": [
         {
-         "de": "LHR",
+         "de": "IST",
          "a": "HKT",
-         "salida": "2026-12-31T19:20:00Z",
-         "llegada": "2027-01-01T08:25:00+00:00",
+         "salida": "2026-12-30T14:25:00+03:00",
+         "llegada": "2026-12-31T04:15:00+03:00",
          "escalas": 1,
-         "aerolinea": "EY",
-         "vuelo": "66"
+         "aerolinea": "CZ",
+         "vuelo": "8066"
         },
         {
          "de": "HKT",
-         "a": "LHR",
-         "salida": "2027-01-10T15:30:00+07:00",
-         "llegada": "2027-01-11T06:25:00+07:00",
+         "a": "IST",
+         "salida": "2027-01-22T20:10:00+07:00",
+         "llegada": "2027-01-23T12:35:00+07:00",
          "escalas": 1,
-         "aerolinea": "EY",
+         "aerolinea": "CZ",
          "vuelo": ""
         }
        ]
       },
       {
-       "descripcion": "LON → MAH (precio estimado: días cercanos)",
-       "precio": 53.0,
+       "descripcion": "IST → MAH (precio estimado: precio de referencia)",
+       "precio": 150.0,
        "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20MAH%20on%202027-01-11%20one%20way",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20MAH%20on%202027-01-23%20one%20way",
        "segmentos": [
         {
-         "de": "LON",
+         "de": "IST",
          "a": "MAH",
-         "salida": "2027-01-11",
+         "salida": "2027-01-23",
          "llegada": "",
          "escalas": 0,
          "aerolinea": "",
@@ -2278,8 +2407,8 @@
      ],
      "avisos": [
       "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-      "Vuelo MAH → LON: precio estimado (~44 €); búscalo para el 31/12, llegando antes de las 13:20.",
-      "Vuelo LON → MAH: precio estimado (~53 €); búscalo para el 11/01, saliendo después de las 05:25.",
+      "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 30/12, llegando antes de las 10:25.",
+      "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 23/01, saliendo después de las 12:35.",
       "Recoge y vuelve a facturar el equipaje en el hub."
      ],
      "fuente": "Aviasales",
@@ -2356,48 +2485,6 @@
          "a": "BCN",
          "salida": "2027-01-12T15:20:00+07:00",
          "llegada": "2027-01-13T09:40:00+07:00",
-         "escalas": 1,
-         "aerolinea": "MU",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de BCN: el viaje desde Menorca hasta BCN va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "BCN"
-    },
-    {
-     "tipo": "desde_hub",
-     "destino": "HKT",
-     "total": 887.0,
-     "ida": "2026-12-31",
-     "vuelta": "2027-01-11",
-     "noches": 11,
-     "hub": "BCN",
-     "billetes": [
-      {
-       "descripcion": "BCN ⇄ HKT",
-       "precio": 887.0,
-       "enlace": "https://www.aviasales.com/search/BCN3112HKT10011?t=MU17987124001798813500001325BCNPVGHKT17995944001799653200001340HKTPVGBCN_99d964edec667ac62b7e3974a9aa405a_79881&search_date=02122026&expected_price_uuid=01a23788-ac78-8031-6be9-2f161a29772d&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=e4HikjFUoq-b9HzYni2lpQ&expected_price_source=share&expected_price_currency=eur&expected_price=887",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20HKT%20on%202026-12-31%20through%202027-01-10",
-       "segmentos": [
-        {
-         "de": "BCN",
-         "a": "HKT",
-         "salida": "2026-12-31T10:20:00+01:00",
-         "llegada": "2027-01-01T03:55:00+01:00",
-         "escalas": 1,
-         "aerolinea": "MU",
-         "vuelo": "250"
-        },
-        {
-         "de": "HKT",
-         "a": "BCN",
-         "salida": "2027-01-10T15:20:00+07:00",
-         "llegada": "2027-01-11T09:40:00+07:00",
          "escalas": 1,
          "aerolinea": "MU",
          "vuelo": ""
@@ -2498,7 +2585,49 @@
     {
      "tipo": "desde_hub",
      "destino": "HKT",
-     "total": 658.0,
+     "total": 936.0,
+     "ida": "2026-12-31",
+     "vuelta": "2027-01-22",
+     "noches": 22,
+     "hub": "BCN",
+     "billetes": [
+      {
+       "descripcion": "BCN ⇄ HKT",
+       "precio": 936.0,
+       "enlace": "https://www.aviasales.com/search/BCN3112HKT21011?t=G917986968001798789800001190BCNKRKSHJHKT18005223001800572100001190HKTSHJFCOBCN_c48c19015069924a40900777133a6b1e_84515&search_date=05122026&expected_price_uuid=01a2478e-92f8-8031-2126-c07dd9ac4012&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=E74ixDBILcBUhPagSfWvLA&expected_price_source=share&expected_price_currency=eur&expected_price=936",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20HKT%20on%202026-12-31%20through%202027-01-21",
+       "segmentos": [
+        {
+         "de": "BCN",
+         "a": "HKT",
+         "salida": "2026-12-31T06:00:00+01:00",
+         "llegada": "2026-12-31T20:55:00+01:00",
+         "escalas": 2,
+         "aerolinea": "FR",
+         "vuelo": "3049"
+        },
+        {
+         "de": "HKT",
+         "a": "BCN",
+         "salida": "2027-01-21T09:05:00+07:00",
+         "llegada": "2027-01-22T00:25:00+07:00",
+         "escalas": 2,
+         "aerolinea": "FR",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de BCN: el viaje desde Menorca hasta BCN va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "BCN"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "HKT",
+     "total": 656.0,
      "ida": "2026-12-31",
      "vuelta": "2027-01-21",
      "noches": 21,
@@ -2506,8 +2635,8 @@
      "billetes": [
       {
        "descripcion": "MAD ⇄ HKT",
-       "precio": 658.0,
-       "enlace": "https://www.aviasales.com/search/MAD3112HKT20011?t=SV17987307001798842600001505MADJEDHKT18004620001800537900001625HKTJEDMAD_a3a42d60db388bfe60b578e4ffd7b35c_59098&search_date=09122026&expected_price_uuid=01a25a0b-a9a7-8030-e7c8-71530b0cbd1a&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=85ZvbujzVTUXE7qGUY8qjw&expected_price_source=share&expected_price_currency=eur&expected_price=658",
+       "precio": 656.0,
+       "enlace": "https://www.aviasales.com/search/MAD3112HKT20011?t=SV17987307001798842600001505MADJEDHKT18004620001800537900001625HKTJEDMAD_a3a42d60db388bfe60b578e4ffd7b35c_59098&search_date=09122026&expected_price_uuid=01a25a0b-a9a7-8030-e7c8-71530b0cbd1a&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=85ZvbujzVTUXE7qGUY8qjw&expected_price_source=share&expected_price_currency=eur&expected_price=656",
        "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20HKT%20on%202026-12-31%20through%202027-01-20",
        "segmentos": [
         {
@@ -2624,48 +2753,6 @@
     {
      "tipo": "desde_hub",
      "destino": "HKT",
-     "total": 786.0,
-     "ida": "2026-12-31",
-     "vuelta": "2027-01-15",
-     "noches": 15,
-     "hub": "MAD",
-     "billetes": [
-      {
-       "descripcion": "MAD ⇄ HKT",
-       "precio": 786.0,
-       "enlace": "https://www.aviasales.com/search/MAD3112HKT14011?t=QR17987049001798829700001720MADDOHHKT17999226001800021000002000HKTKULDOHMAD_fd333520d1f98bd1bb4749697d25a3d2_70764&search_date=02122026&expected_price_uuid=01a2373b-629f-8030-6a1c-95ceed2b7ade&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=TR_fYozKb7DIrWRICUF7YQ&expected_price_source=share&expected_price_currency=eur&expected_price=786",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20HKT%20on%202026-12-31%20through%202027-01-14",
-       "segmentos": [
-        {
-         "de": "MAD",
-         "a": "HKT",
-         "salida": "2026-12-31T08:15:00+01:00",
-         "llegada": "2026-12-31T21:05:00+01:00",
-         "escalas": 1,
-         "aerolinea": "QR",
-         "vuelo": "148"
-        },
-        {
-         "de": "HKT",
-         "a": "MAD",
-         "salida": "2027-01-14T10:30:00+07:00",
-         "llegada": "2027-01-15T03:25:00+07:00",
-         "escalas": 2,
-         "aerolinea": "QR",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAD"
-    },
-    {
-     "tipo": "desde_hub",
-     "destino": "HKT",
      "total": 788.0,
      "ida": "2026-12-31",
      "vuelta": "2027-01-20",
@@ -2694,6 +2781,48 @@
          "llegada": "2027-01-20T10:20:00+07:00",
          "escalas": 1,
          "aerolinea": "MU",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAD"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "HKT",
+     "total": 815.0,
+     "ida": "2026-12-27",
+     "vuelta": "2027-01-18",
+     "noches": 22,
+     "hub": "MAD",
+     "billetes": [
+      {
+       "descripcion": "MAD ⇄ HKT",
+       "precio": 815.0,
+       "enlace": "https://www.aviasales.com/search/MAD2712HKT17011?t=3U17983695001798479600001475MADTFUHKT18001749001800258300001750HKTTFUMAD_5bbd70c025c3d611ce69c8e9ac5849ea_73306&search_date=08122026&expected_price_uuid=01a2562b-57ea-8031-221e-5eb8910d01d3&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=mX5HqNm2j3qTqEl8JmNyAA&expected_price_source=share&expected_price_currency=eur&expected_price=815",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20HKT%20on%202026-12-27%20through%202027-01-17",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "HKT",
+         "salida": "2026-12-27T11:05:00+01:00",
+         "llegada": "2026-12-28T02:55:00+01:00",
+         "escalas": 1,
+         "aerolinea": "3U",
+         "vuelo": "3804"
+        },
+        {
+         "de": "HKT",
+         "a": "MAD",
+         "salida": "2027-01-17T08:35:00+07:00",
+         "llegada": "2027-01-18T01:05:00+07:00",
+         "escalas": 1,
+         "aerolinea": "3U",
          "vuelo": ""
         }
        ]
@@ -2832,6 +2961,10 @@
     {
      "fecha": "2026-12-09T11:36:45+00:00",
      "precio": 852.0
+    },
+    {
+     "fecha": "2026-12-10T03:15:02+00:00",
+     "precio": 851.0
     }
    ]
   },
@@ -3089,6 +3222,85 @@
     {
      "tipo": "autoconexion",
      "destino": "GOI",
+     "total": 957.0,
+     "ida": "2026-12-25",
+     "vuelta": "2027-01-12",
+     "noches": 18,
+     "hub": "IST",
+     "billetes": [
+      {
+       "descripcion": "MAH → IST (precio estimado: precio de referencia)",
+       "precio": 150.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20IST%20on%202026-12-25%20one%20way",
+       "segmentos": [
+        {
+         "de": "MAH",
+         "a": "IST",
+         "salida": "2026-12-25",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "IST ⇄ GOI",
+       "precio": 657.0,
+       "enlace": "https://www.aviasales.com/search/IST2512GOI12011?t=6E17982105001798322700001720ISTBOMGOI17997162001799778000001180GOIBOMIST_d9205654a1c992cf8f1b1ed86eafe7db_58751&search_date=09122026&expected_price_uuid=01a25bd7-8449-8030-e606-9b8185fce618&static_fare_key=TY%7CP0%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=HP6YfDFgZaSUbMSwfDqx5A&expected_price_source=share&expected_price_currency=eur&expected_price=657",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20GOI%20on%202026-12-25%20through%202027-01-12",
+       "segmentos": [
+        {
+         "de": "IST",
+         "a": "GOI",
+         "salida": "2026-12-25T14:55:00+03:00",
+         "llegada": "2026-12-25T22:55:00+03:00",
+         "escalas": 1,
+         "aerolinea": "6E",
+         "vuelo": "18"
+        },
+        {
+         "de": "GOI",
+         "a": "IST",
+         "salida": "2027-01-12T01:10:00+05:30",
+         "llegada": "2027-01-12T10:25:00+05:30",
+         "escalas": 1,
+         "aerolinea": "6E",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "IST → MAH (precio estimado: precio de referencia)",
+       "precio": 150.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20MAH%20on%202027-01-12%20one%20way",
+       "segmentos": [
+        {
+         "de": "IST",
+         "a": "MAH",
+         "salida": "2027-01-12",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
+      "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 25/12, llegando antes de las 10:55.",
+      "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 12/01, saliendo después de las 11:55.",
+      "Recoge y vuelve a facturar el equipaje en el hub."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAH"
+    },
+    {
+     "tipo": "autoconexion",
+     "destino": "GOI",
      "total": 958.0,
      "ida": "2026-12-24",
      "vuelta": "2027-01-14",
@@ -3239,85 +3451,6 @@
       "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
       "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 25/12, llegando antes de las 10:55.",
       "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 15/01, saliendo después de las 11:55.",
-      "Recoge y vuelve a facturar el equipaje en el hub."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAH"
-    },
-    {
-     "tipo": "autoconexion",
-     "destino": "GOI",
-     "total": 969.0,
-     "ida": "2026-12-30",
-     "vuelta": "2027-01-13",
-     "noches": 14,
-     "hub": "PAR",
-     "billetes": [
-      {
-       "descripcion": "MAH → PAR (precio estimado: precio de referencia)",
-       "precio": 150.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20PAR%20on%202026-12-30%20one%20way",
-       "segmentos": [
-        {
-         "de": "MAH",
-         "a": "PAR",
-         "salida": "2026-12-30",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "PAR ⇄ GOI",
-       "precio": 669.0,
-       "enlace": "https://www.aviasales.com/search/PAR3012GOI12011?t=AI17986629001798751100001200CDGDELBOMGOX17997477001799867100002260GOXBOMDELCDG_1057fccdb6ba759c220a0a8337de29ce_59839&search_date=03122026&expected_price_uuid=01a23d8d-5bbd-8030-a38c-4cf4a84dba7c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HzAt5LHoTOb-hyfeP6ZwSw&expected_price_source=share&expected_price_currency=eur&expected_price=669",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20PAR%20to%20GOI%20on%202026-12-30%20through%202027-01-12",
-       "segmentos": [
-        {
-         "de": "CDG",
-         "a": "GOX",
-         "salida": "2026-12-30T20:35:00+01:00",
-         "llegada": "2026-12-31T09:35:00+01:00",
-         "escalas": 2,
-         "aerolinea": "AI",
-         "vuelo": "142"
-        },
-        {
-         "de": "GOX",
-         "a": "CDG",
-         "salida": "2027-01-12T09:55:00+05:30",
-         "llegada": "2027-01-13T00:30:00+05:30",
-         "escalas": 2,
-         "aerolinea": "AI",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "PAR → MAH (precio estimado: precio de referencia)",
-       "precio": 150.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20PAR%20to%20MAH%20on%202027-01-13%20one%20way",
-       "segmentos": [
-        {
-         "de": "PAR",
-         "a": "MAH",
-         "salida": "2027-01-13",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-      "Vuelo MAH → PAR: precio estimado (~150 €); búscalo para el 30/12, llegando antes de las 14:35.",
-      "Vuelo PAR → MAH: precio estimado (~150 €); búscalo para el 13/01, saliendo después de las 02:00.",
       "Recoge y vuelve a facturar el equipaje en el hub."
      ],
      "fuente": "Aviasales",
@@ -3491,6 +3624,10 @@
     },
     {
      "fecha": "2026-12-09T11:36:45+00:00",
+     "precio": 852.0
+    },
+    {
+     "fecha": "2026-12-10T03:15:02+00:00",
      "precio": 852.0
     }
    ]
@@ -4240,6 +4377,10 @@
     {
      "fecha": "2026-12-09T11:36:45+00:00",
      "precio": 861.0
+    },
+    {
+     "fecha": "2026-12-10T03:15:02+00:00",
+     "precio": 861.0
     }
    ]
   },
@@ -4422,7 +4563,7 @@
     {
      "tipo": "autoconexion",
      "destino": "PUJ",
-     "total": 959.0,
+     "total": 998.0,
      "ida": "2026-12-13",
      "vuelta": "2027-01-27",
      "noches": 45,
@@ -4447,8 +4588,8 @@
       },
       {
        "descripcion": "MAD ⇄ PUJ",
-       "precio": 820.0,
-       "enlace": "https://www.aviasales.com/search/MAD1412PUJ26011?t=AC17972295001797291300001330MADBRUYULPUJ18009930001801123200001870PUJYULMAD_880f7b262c137341d15b40776d491a38_73762&search_date=08122026&expected_price_uuid=01a25633-c3ae-8031-62b2-6d82bb9b5c81&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SbAFG0N0CwcooZLZ11h6xw&expected_price_source=share&expected_price_currency=eur&expected_price=820",
+       "precio": 852.0,
+       "enlace": "https://www.aviasales.com/search/MAD1412PUJ26011?t=AC17972295001797291300001330MADBRUYULPUJ18009930001801123200001870PUJYULMAD_880f7b262c137341d15b40776d491a38_76364&search_date=09122026&expected_price_uuid=01a25b5c-2336-8030-26bc-9e3f104581e7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SbAFG0N0CwcooZLZ11h6xw&expected_price_source=share&expected_price_currency=eur&expected_price=852",
        "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20PUJ%20on%202026-12-14%20through%202027-01-26",
        "segmentos": [
         {
@@ -4473,7 +4614,7 @@
       },
       {
        "descripcion": "MAD → MAH (precio estimado: otros días del mes)",
-       "precio": 72.0,
+       "precio": 79.0,
        "enlace": "",
        "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20MAH%20on%202027-01-27%20one%20way",
        "segmentos": [
@@ -4493,7 +4634,7 @@
       "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
       "Vuelo MAH → MAD: precio estimado (~67 €); búscalo para el 13/12, llegando antes de las 02:25.",
       "Ida: probablemente toque dormir en MAD la noche antes.",
-      "Vuelo MAD → MAH: precio estimado (~72 €); búscalo para el 27/01, saliendo después de las 16:45.",
+      "Vuelo MAD → MAH: precio estimado (~79 €); búscalo para el 27/01, saliendo después de las 16:45.",
       "Recoge y vuelve a facturar el equipaje en el hub."
      ],
      "fuente": "Aviasales",
@@ -4502,7 +4643,7 @@
     {
      "tipo": "desde_hub",
      "destino": "PUJ",
-     "total": 820.0,
+     "total": 852.0,
      "ida": "2026-12-14",
      "vuelta": "2027-01-27",
      "noches": 44,
@@ -4510,8 +4651,8 @@
      "billetes": [
       {
        "descripcion": "MAD ⇄ PUJ",
-       "precio": 820.0,
-       "enlace": "https://www.aviasales.com/search/MAD1412PUJ26011?t=AC17972295001797291300001330MADBRUYULPUJ18009930001801123200001870PUJYULMAD_880f7b262c137341d15b40776d491a38_73762&search_date=08122026&expected_price_uuid=01a25633-c3ae-8031-62b2-6d82bb9b5c81&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SbAFG0N0CwcooZLZ11h6xw&expected_price_source=share&expected_price_currency=eur&expected_price=820",
+       "precio": 852.0,
+       "enlace": "https://www.aviasales.com/search/MAD1412PUJ26011?t=AC17972295001797291300001330MADBRUYULPUJ18009930001801123200001870PUJYULMAD_880f7b262c137341d15b40776d491a38_76364&search_date=09122026&expected_price_uuid=01a25b5c-2336-8030-26bc-9e3f104581e7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SbAFG0N0CwcooZLZ11h6xw&expected_price_source=share&expected_price_currency=eur&expected_price=852",
        "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20PUJ%20on%202026-12-14%20through%202027-01-26",
        "segmentos": [
         {
@@ -4689,6 +4830,10 @@
     },
     {
      "fecha": "2026-12-09T11:36:45+00:00",
+     "precio": 864.0
+    },
+    {
+     "fecha": "2026-12-10T03:15:02+00:00",
      "precio": 864.0
     }
    ]
@@ -5438,6 +5583,10 @@
     {
      "fecha": "2026-12-09T11:36:45+00:00",
      "precio": 871.0
+    },
+    {
+     "fecha": "2026-12-10T03:15:02+00:00",
+     "precio": 871.0
     }
    ]
   },
@@ -5457,10 +5606,10 @@
    "mejor": {
     "tipo": "autoconexion",
     "destino": "CMB",
-    "total": 882.0,
+    "total": 876.0,
     "ida": "2026-12-31",
-    "vuelta": "2027-01-14",
-    "noches": 14,
+    "vuelta": "2027-01-25",
+    "noches": 25,
     "hub": "IST",
     "billetes": [
      {
@@ -5482,26 +5631,26 @@
      },
      {
       "descripcion": "IST ⇄ CMB",
-      "precio": 582.0,
-      "enlace": "https://www.aviasales.com/search/IST3112CMB14011?t=J917987613001798861200001515ISTKWICMB17999016001799966400001230CMBKWIIST_ccab8e24d1fad50450aa6f8430e061b4_52253&search_date=03122026&expected_price_uuid=01a23b30-3456-8030-2fb4-f18bd0d17890&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XTm2pHjh6WwTppvOb7nuCA&expected_price_source=share&expected_price_currency=eur&expected_price=582",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20CMB%20on%202026-12-31%20through%202027-01-14",
+      "precio": 576.0,
+      "enlace": "https://www.aviasales.com/search/IST3112CMB25011?t=J917987505001798861200001695ISTKWICMB18008520001800933300001505CMBKWISAW_d2d1fbb6bfa92812ec38c1a25f4d50c5_51507&search_date=09122026&expected_price_uuid=01a25bbb-dc4e-8031-66bf-7a406c28fa28&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9CR6cokq2xpWAv_Pi360xA&expected_price_source=share&expected_price_currency=eur&expected_price=576",
+      "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20CMB%20on%202026-12-31%20through%202027-01-25",
       "segmentos": [
        {
         "de": "IST",
         "a": "CMB",
-        "salida": "2026-12-31T23:55:00+03:00",
-        "llegada": "2027-01-01T09:15:00+03:00",
+        "salida": "2026-12-31T20:55:00+03:00",
+        "llegada": "2027-01-01T06:25:00+03:00",
         "escalas": 1,
-        "aerolinea": "KU",
-        "vuelo": "152"
+        "aerolinea": "TK",
+        "vuelo": "772"
        },
        {
         "de": "CMB",
         "a": "IST",
-        "salida": "2027-01-14T04:40:00+05:30",
-        "llegada": "2027-01-14T14:45:00+05:30",
+        "salida": "2027-01-25T04:40:00+05:30",
+        "llegada": "2027-01-25T14:25:00+05:30",
         "escalas": 1,
-        "aerolinea": "KU",
+        "aerolinea": "TK",
         "vuelo": ""
        }
       ]
@@ -5510,12 +5659,12 @@
       "descripcion": "IST → MAH (precio estimado: precio de referencia)",
       "precio": 150.0,
       "enlace": "",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20MAH%20on%202027-01-14%20one%20way",
+      "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20MAH%20on%202027-01-25%20one%20way",
       "segmentos": [
        {
         "de": "IST",
         "a": "MAH",
-        "salida": "2027-01-14",
+        "salida": "2027-01-25",
         "llegada": "",
         "escalas": 0,
         "aerolinea": "",
@@ -5526,14 +5675,93 @@
     ],
     "avisos": [
      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-     "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 31/12, llegando antes de las 19:55.",
-     "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 14/01, saliendo después de las 16:15.",
+     "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 31/12, llegando antes de las 16:55.",
+     "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 25/01, saliendo después de las 15:55.",
      "Recoge y vuelve a facturar el equipaje en el hub."
     ],
     "fuente": "Aviasales",
     "desde": "MAH"
    },
    "opciones": [
+    {
+     "tipo": "autoconexion",
+     "destino": "CMB",
+     "total": 876.0,
+     "ida": "2026-12-31",
+     "vuelta": "2027-01-25",
+     "noches": 25,
+     "hub": "IST",
+     "billetes": [
+      {
+       "descripcion": "MAH → IST (precio estimado: precio de referencia)",
+       "precio": 150.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20IST%20on%202026-12-31%20one%20way",
+       "segmentos": [
+        {
+         "de": "MAH",
+         "a": "IST",
+         "salida": "2026-12-31",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "IST ⇄ CMB",
+       "precio": 576.0,
+       "enlace": "https://www.aviasales.com/search/IST3112CMB25011?t=J917987505001798861200001695ISTKWICMB18008520001800933300001505CMBKWISAW_d2d1fbb6bfa92812ec38c1a25f4d50c5_51507&search_date=09122026&expected_price_uuid=01a25bbb-dc4e-8031-66bf-7a406c28fa28&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9CR6cokq2xpWAv_Pi360xA&expected_price_source=share&expected_price_currency=eur&expected_price=576",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20CMB%20on%202026-12-31%20through%202027-01-25",
+       "segmentos": [
+        {
+         "de": "IST",
+         "a": "CMB",
+         "salida": "2026-12-31T20:55:00+03:00",
+         "llegada": "2027-01-01T06:25:00+03:00",
+         "escalas": 1,
+         "aerolinea": "TK",
+         "vuelo": "772"
+        },
+        {
+         "de": "CMB",
+         "a": "IST",
+         "salida": "2027-01-25T04:40:00+05:30",
+         "llegada": "2027-01-25T14:25:00+05:30",
+         "escalas": 1,
+         "aerolinea": "TK",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "IST → MAH (precio estimado: precio de referencia)",
+       "precio": 150.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20MAH%20on%202027-01-25%20one%20way",
+       "segmentos": [
+        {
+         "de": "IST",
+         "a": "MAH",
+         "salida": "2027-01-25",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
+      "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 31/12, llegando antes de las 16:55.",
+      "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 25/01, saliendo después de las 15:55.",
+      "Recoge y vuelve a facturar el equipaje en el hub."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAH"
+    },
     {
      "tipo": "autoconexion",
      "destino": "CMB",
@@ -5695,22 +5923,22 @@
     {
      "tipo": "autoconexion",
      "destino": "CMB",
-     "total": 927.0,
-     "ida": "2026-12-25",
-     "vuelta": "2027-01-13",
-     "noches": 19,
+     "total": 926.0,
+     "ida": "2026-12-31",
+     "vuelta": "2027-01-22",
+     "noches": 22,
      "hub": "IST",
      "billetes": [
       {
        "descripcion": "MAH → IST (precio estimado: precio de referencia)",
        "precio": 150.0,
        "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20IST%20on%202026-12-25%20one%20way",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20IST%20on%202026-12-31%20one%20way",
        "segmentos": [
         {
          "de": "MAH",
          "a": "IST",
-         "salida": "2026-12-25",
+         "salida": "2026-12-31",
          "llegada": "",
          "escalas": 0,
          "aerolinea": "",
@@ -5720,24 +5948,24 @@
       },
       {
        "descripcion": "IST ⇄ CMB",
-       "precio": 627.0,
-       "enlace": "https://www.aviasales.com/search/IST2512CMB13011?t=J917982330001798342800001680ISTKWICMB17998176001799883600001250CMBSHJSAW_9334f16ad846cc6e07d6bdea98f06301_56666&search_date=07122026&expected_price_uuid=01a24ff8-0e26-8031-603e-398e479c1cb6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3FDrWY92-fL52pffxc2E1A&expected_price_source=share&expected_price_currency=eur&expected_price=627",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20CMB%20on%202026-12-25%20through%202027-01-13",
+       "precio": 626.0,
+       "enlace": "https://www.aviasales.com/search/IST3112CMB22011?t=J917987505001798861200001695ISTKWICMB18005952001800661200001250CMBSHJSAW_869a97bfe3303743ec680f053253d3bd_55968&search_date=09122026&expected_price_uuid=01a25bb9-8ec4-8030-6168-f82b8a32bd54&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qyXNNlyQrn4l4VOvLeMSWQ&expected_price_source=share&expected_price_currency=eur&expected_price=626",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20CMB%20on%202026-12-31%20through%202027-01-22",
        "segmentos": [
         {
          "de": "IST",
          "a": "CMB",
-         "salida": "2026-12-25T21:10:00+03:00",
-         "llegada": "2026-12-26T06:45:00+03:00",
+         "salida": "2026-12-31T20:55:00+03:00",
+         "llegada": "2027-01-01T06:25:00+03:00",
          "escalas": 1,
          "aerolinea": "TK",
-         "vuelo": "6772"
+         "vuelo": "772"
         },
         {
          "de": "CMB",
          "a": "IST",
-         "salida": "2027-01-13T05:20:00+05:30",
-         "llegada": "2027-01-13T15:00:00+05:30",
+         "salida": "2027-01-22T05:20:00+05:30",
+         "llegada": "2027-01-22T15:00:00+05:30",
          "escalas": 1,
          "aerolinea": "TK",
          "vuelo": ""
@@ -5748,12 +5976,12 @@
        "descripcion": "IST → MAH (precio estimado: precio de referencia)",
        "precio": 150.0,
        "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20MAH%20on%202027-01-13%20one%20way",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20MAH%20on%202027-01-22%20one%20way",
        "segmentos": [
         {
          "de": "IST",
          "a": "MAH",
-         "salida": "2027-01-13",
+         "salida": "2027-01-22",
          "llegada": "",
          "escalas": 0,
          "aerolinea": "",
@@ -5764,8 +5992,8 @@
      ],
      "avisos": [
       "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-      "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 25/12, llegando antes de las 17:10.",
-      "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 13/01, saliendo después de las 16:30.",
+      "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 31/12, llegando antes de las 16:55.",
+      "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 22/01, saliendo después de las 16:30.",
       "Recoge y vuelve a facturar el equipaje en el hub."
      ],
      "fuente": "Aviasales",
@@ -5845,85 +6073,6 @@
       "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
       "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 31/12, llegando antes de las 19:55.",
       "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 07/01, saliendo después de las 05:15.",
-      "Recoge y vuelve a facturar el equipaje en el hub."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAH"
-    },
-    {
-     "tipo": "autoconexion",
-     "destino": "CMB",
-     "total": 940.0,
-     "ida": "2026-12-31",
-     "vuelta": "2027-01-15",
-     "noches": 15,
-     "hub": "IST",
-     "billetes": [
-      {
-       "descripcion": "MAH → IST (precio estimado: precio de referencia)",
-       "precio": 150.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20IST%20on%202026-12-31%20one%20way",
-       "segmentos": [
-        {
-         "de": "MAH",
-         "a": "IST",
-         "salida": "2026-12-31",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "IST ⇄ CMB",
-       "precio": 640.0,
-       "enlace": "https://www.aviasales.com/search/IST3112CMB15011?t=UL17987538001798870500001795SAWKWICMB17999904001800056400001250CMBSHJSAW_6c1062caed65aebd957d215b74a6364a_57518&search_date=09122026&expected_price_uuid=01a25972-ac28-8030-e4b7-9a7122c7a032&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cUcLfohuTVywJuz2JqzuIw&expected_price_source=share&expected_price_currency=eur&expected_price=640",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20CMB%20on%202026-12-31%20through%202027-01-15",
-       "segmentos": [
-        {
-         "de": "SAW",
-         "a": "CMB",
-         "salida": "2026-12-31T21:50:00+03:00",
-         "llegada": "2027-01-01T06:30:00+03:00",
-         "escalas": 1,
-         "aerolinea": "PC",
-         "vuelo": "858"
-        },
-        {
-         "de": "CMB",
-         "a": "SAW",
-         "salida": "2027-01-15T05:20:00+05:30",
-         "llegada": "2027-01-15T15:00:00+05:30",
-         "escalas": 1,
-         "aerolinea": "PC",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "IST → MAH (precio estimado: precio de referencia)",
-       "precio": 150.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20MAH%20on%202027-01-15%20one%20way",
-       "segmentos": [
-        {
-         "de": "IST",
-         "a": "MAH",
-         "salida": "2027-01-15",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-      "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 31/12, llegando antes de las 15:50.",
-      "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 15/01, saliendo después de las 18:30.",
       "Recoge y vuelve a facturar el equipaje en el hub."
      ],
      "fuente": "Aviasales",
@@ -6140,923 +6289,10 @@
     {
      "fecha": "2026-12-09T11:36:45+00:00",
      "precio": 882.0
-    }
-   ]
-  },
-  {
-   "iata": "DPS",
-   "ciudad": "Bali",
-   "pais": "Indonesia",
-   "region": "Sudeste Asiático",
-   "temp_max": 31,
-   "temp_min": 24,
-   "lluvia": "humeda",
-   "seguridad": 4,
-   "playa": true,
-   "ref": 750,
-   "nota": "Estación de lluvias (chaparrones por la tarde).",
-   "apto": true,
-   "mejor": {
-    "tipo": "autoconexion",
-    "destino": "DPS",
-    "total": 896.0,
-    "ida": "2026-12-09",
-    "vuelta": "2027-01-21",
-    "noches": 43,
-    "hub": "LON",
-    "billetes": [
-     {
-      "descripcion": "MAH → LON (precio estimado: otros días del mes)",
-      "precio": 44.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20LON%20on%202026-12-09%20one%20way",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "LON",
-        "salida": "2026-12-09",
-        "llegada": "",
-        "escalas": 0,
-        "aerolinea": "",
-        "vuelo": ""
-       }
-      ]
-     },
-     {
-      "descripcion": "LON ⇄ DPS",
-      "precio": 799.0,
-      "enlace": "https://www.aviasales.com/search/LON1012DPS20011?t=EY17968860001797027300001875LTNCDGAUHDPS18004656001800555900001985DPSKULMCTLHR_d247d0087c55f66a36904a2dd1c87d2c_71942&search_date=02122026&expected_price_uuid=01a237cd-cc64-8030-aceb-65f044da239c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=inhwt7PyqiGO4VkN7ivW_w&expected_price_source=share&expected_price_currency=eur&expected_price=799",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20DPS%20on%202026-12-10%20through%202027-01-20",
-      "segmentos": [
-       {
-        "de": "LTN",
-        "a": "DPS",
-        "salida": "2026-12-10T07:00:00Z",
-        "llegada": "2026-12-11T00:50:00+00:00",
-        "escalas": 2,
-        "aerolinea": "U2",
-        "vuelo": "2435"
-       },
-       {
-        "de": "DPS",
-        "a": "LTN",
-        "salida": "2027-01-20T17:20:00+08:00",
-        "llegada": "2027-01-21T11:20:00+08:00",
-        "escalas": 2,
-        "aerolinea": "U2",
-        "vuelo": ""
-       }
-      ]
-     },
-     {
-      "descripcion": "LON → MAH (precio estimado: otros días del mes)",
-      "precio": 53.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20MAH%20on%202027-01-21%20one%20way",
-      "segmentos": [
-       {
-        "de": "LON",
-        "a": "MAH",
-        "salida": "2027-01-21",
-        "llegada": "",
-        "escalas": 0,
-        "aerolinea": "",
-        "vuelo": ""
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-     "Vuelo MAH → LON: precio estimado (~44 €); búscalo para el 09/12, llegando antes de las 01:00.",
-     "Ida: probablemente toque dormir en LON la noche antes.",
-     "Vuelo LON → MAH: precio estimado (~53 €); búscalo para el 21/01, saliendo después de las 09:20.",
-     "Recoge y vuelve a facturar el equipaje en el hub."
-    ],
-    "fuente": "Aviasales",
-    "desde": "MAH"
-   },
-   "opciones": [
-    {
-     "tipo": "autoconexion",
-     "destino": "DPS",
-     "total": 896.0,
-     "ida": "2026-12-09",
-     "vuelta": "2027-01-21",
-     "noches": 43,
-     "hub": "LON",
-     "billetes": [
-      {
-       "descripcion": "MAH → LON (precio estimado: otros días del mes)",
-       "precio": 44.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20LON%20on%202026-12-09%20one%20way",
-       "segmentos": [
-        {
-         "de": "MAH",
-         "a": "LON",
-         "salida": "2026-12-09",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "LON ⇄ DPS",
-       "precio": 799.0,
-       "enlace": "https://www.aviasales.com/search/LON1012DPS20011?t=EY17968860001797027300001875LTNCDGAUHDPS18004656001800555900001985DPSKULMCTLHR_d247d0087c55f66a36904a2dd1c87d2c_71942&search_date=02122026&expected_price_uuid=01a237cd-cc64-8030-aceb-65f044da239c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=inhwt7PyqiGO4VkN7ivW_w&expected_price_source=share&expected_price_currency=eur&expected_price=799",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20DPS%20on%202026-12-10%20through%202027-01-20",
-       "segmentos": [
-        {
-         "de": "LTN",
-         "a": "DPS",
-         "salida": "2026-12-10T07:00:00Z",
-         "llegada": "2026-12-11T00:50:00+00:00",
-         "escalas": 2,
-         "aerolinea": "U2",
-         "vuelo": "2435"
-        },
-        {
-         "de": "DPS",
-         "a": "LTN",
-         "salida": "2027-01-20T17:20:00+08:00",
-         "llegada": "2027-01-21T11:20:00+08:00",
-         "escalas": 2,
-         "aerolinea": "U2",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "LON → MAH (precio estimado: otros días del mes)",
-       "precio": 53.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20MAH%20on%202027-01-21%20one%20way",
-       "segmentos": [
-        {
-         "de": "LON",
-         "a": "MAH",
-         "salida": "2027-01-21",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-      "Vuelo MAH → LON: precio estimado (~44 €); búscalo para el 09/12, llegando antes de las 01:00.",
-      "Ida: probablemente toque dormir en LON la noche antes.",
-      "Vuelo LON → MAH: precio estimado (~53 €); búscalo para el 21/01, saliendo después de las 09:20.",
-      "Recoge y vuelve a facturar el equipaje en el hub."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAH"
     },
     {
-     "tipo": "autoconexion",
-     "destino": "DPS",
-     "total": 915.0,
-     "ida": "2026-12-09",
-     "vuelta": "2027-01-22",
-     "noches": 44,
-     "hub": "LON",
-     "billetes": [
-      {
-       "descripcion": "MAH → LON (precio estimado: otros días del mes)",
-       "precio": 44.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20LON%20on%202026-12-09%20one%20way",
-       "segmentos": [
-        {
-         "de": "MAH",
-         "a": "LON",
-         "salida": "2026-12-09",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "LON ⇄ DPS",
-       "precio": 818.0,
-       "enlace": "https://www.aviasales.com/search/LON1012DPS21011?t=TR17968860001797027300001875LTNCDGAUHDPS18005616001800653700002015DPSSINATHLGW_f81002bda5ea94ed3f48d0b61d7a1af6_73619&search_date=02122026&expected_price_uuid=01a237cd-cc64-8030-63d3-e5054a100764&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KrxpSLl8WWMmxK3zkiQNaQ&expected_price_source=share&expected_price_currency=eur&expected_price=818",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20DPS%20on%202026-12-10%20through%202027-01-21",
-       "segmentos": [
-        {
-         "de": "LTN",
-         "a": "DPS",
-         "salida": "2026-12-10T07:00:00Z",
-         "llegada": "2026-12-11T00:50:00+00:00",
-         "escalas": 2,
-         "aerolinea": "U2",
-         "vuelo": "2435"
-        },
-        {
-         "de": "DPS",
-         "a": "LTN",
-         "salida": "2027-01-21T20:00:00+08:00",
-         "llegada": "2027-01-22T14:30:00+08:00",
-         "escalas": 2,
-         "aerolinea": "U2",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "LON → MAH (precio estimado: otros días del mes)",
-       "precio": 53.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20MAH%20on%202027-01-22%20one%20way",
-       "segmentos": [
-        {
-         "de": "LON",
-         "a": "MAH",
-         "salida": "2027-01-22",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-      "Vuelo MAH → LON: precio estimado (~44 €); búscalo para el 09/12, llegando antes de las 01:00.",
-      "Ida: probablemente toque dormir en LON la noche antes.",
-      "Vuelo LON → MAH: precio estimado (~53 €); búscalo para el 22/01, saliendo después de las 12:30.",
-      "Recoge y vuelve a facturar el equipaje en el hub."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAH"
-    },
-    {
-     "tipo": "autoconexion",
-     "destino": "DPS",
-     "total": 935.0,
-     "ida": "2026-12-28",
-     "vuelta": "2027-01-04",
-     "noches": 7,
-     "hub": "AMS",
-     "billetes": [
-      {
-       "descripcion": "MAH → AMS (precio estimado: precio de referencia)",
-       "precio": 150.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20AMS%20on%202026-12-28%20one%20way",
-       "segmentos": [
-        {
-         "de": "MAH",
-         "a": "AMS",
-         "salida": "2026-12-28",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "AMS ⇄ DPS",
-       "precio": 683.0,
-       "enlace": "https://www.aviasales.com/search/AMS2812DPS03011?t=MU17984775001798588500001430AMSPVGDPS17989689001799073600002165DPSPVGAMS_b703bbda0d213d2b43b8aa26801eb723_61424&search_date=08122026&expected_price_uuid=01a2573a-0fbf-8031-6f88-fdd127bc128f&static_fare_key=TY%7CP1%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=7h9BysTs-Lc42dfDj8OLEg&expected_price_source=share&expected_price_currency=eur&expected_price=683",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20DPS%20on%202026-12-28%20through%202027-01-03",
-       "segmentos": [
-        {
-         "de": "AMS",
-         "a": "DPS",
-         "salida": "2026-12-28T17:05:00+01:00",
-         "llegada": "2026-12-29T10:55:00+01:00",
-         "escalas": 1,
-         "aerolinea": "MU",
-         "vuelo": "230"
-        },
-        {
-         "de": "DPS",
-         "a": "AMS",
-         "salida": "2027-01-03T09:35:00+08:00",
-         "llegada": "2027-01-04T04:40:00+08:00",
-         "escalas": 1,
-         "aerolinea": "MU",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "AMS → MAH (precio estimado: días cercanos)",
-       "precio": 102.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20MAH%20on%202027-01-04%20one%20way",
-       "segmentos": [
-        {
-         "de": "AMS",
-         "a": "MAH",
-         "salida": "2027-01-04",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-      "Vuelo MAH → AMS: precio estimado (~150 €); búscalo para el 28/12, llegando antes de las 13:05.",
-      "Vuelo AMS → MAH: precio estimado (~102 €); búscalo para el 04/01, saliendo después de las 01:40.",
-      "Recoge y vuelve a facturar el equipaje en el hub."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAH"
-    },
-    {
-     "tipo": "autoconexion",
-     "destino": "DPS",
-     "total": 943.0,
-     "ida": "2026-12-09",
-     "vuelta": "2027-01-20",
-     "noches": 42,
-     "hub": "LON",
-     "billetes": [
-      {
-       "descripcion": "MAH → LON (precio estimado: otros días del mes)",
-       "precio": 44.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20LON%20on%202026-12-09%20one%20way",
-       "segmentos": [
-        {
-         "de": "MAH",
-         "a": "LON",
-         "salida": "2026-12-09",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "LON ⇄ DPS",
-       "precio": 846.0,
-       "enlace": "https://www.aviasales.com/search/LON1012DPS19011?t=EY17968860001797027300001875LTNCDGAUHDPS18003972001800468600001670DPSKULAUHLHR_1bdbda2be22490004a04e386c9a5a726_76129&search_date=02122026&expected_price_uuid=01a237cd-cc64-8031-2645-2822d18945c9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9w0xCb0ihOvSZwl2TexyoA&expected_price_source=share&expected_price_currency=eur&expected_price=846",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20DPS%20on%202026-12-10%20through%202027-01-19",
-       "segmentos": [
-        {
-         "de": "LTN",
-         "a": "DPS",
-         "salida": "2026-12-10T07:00:00Z",
-         "llegada": "2026-12-11T00:50:00+00:00",
-         "escalas": 2,
-         "aerolinea": "U2",
-         "vuelo": "2435"
-        },
-        {
-         "de": "DPS",
-         "a": "LTN",
-         "salida": "2027-01-19T22:20:00+08:00",
-         "llegada": "2027-01-20T16:45:00+08:00",
-         "escalas": 2,
-         "aerolinea": "U2",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "LON → MAH (precio estimado: otros días del mes)",
-       "precio": 53.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20MAH%20on%202027-01-20%20one%20way",
-       "segmentos": [
-        {
-         "de": "LON",
-         "a": "MAH",
-         "salida": "2027-01-20",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-      "Vuelo MAH → LON: precio estimado (~44 €); búscalo para el 09/12, llegando antes de las 01:00.",
-      "Ida: probablemente toque dormir en LON la noche antes.",
-      "Vuelo LON → MAH: precio estimado (~53 €); búscalo para el 20/01, saliendo después de las 14:45.",
-      "Recoge y vuelve a facturar el equipaje en el hub."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAH"
-    },
-    {
-     "tipo": "autoconexion",
-     "destino": "DPS",
-     "total": 969.0,
-     "ida": "2026-12-28",
-     "vuelta": "2027-01-11",
-     "noches": 14,
-     "hub": "BCN",
-     "billetes": [
-      {
-       "descripcion": "MAH → BCN (precio estimado: días cercanos)",
-       "precio": 100.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20BCN%20on%202026-12-28%20one%20way",
-       "segmentos": [
-        {
-         "de": "MAH",
-         "a": "BCN",
-         "salida": "2026-12-28",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "BCN ⇄ DPS",
-       "precio": 850.0,
-       "enlace": "https://www.aviasales.com/search/BCN2912DPS10011?t=MU17985396001798702500002295BCNPVGDPS17996196001799742900002475DPSKULSAWTIABCN_230a39b4b0d8d4c0d1316dfe99845b2c_76378&search_date=04122026&expected_price_uuid=01a240ed-532f-8031-6e5f-47c74f95cc20&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8LuJlghs3W9kM5aILnxhqg&expected_price_source=share&expected_price_currency=eur&expected_price=849",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20DPS%20on%202026-12-29%20through%202027-01-10",
-       "segmentos": [
-        {
-         "de": "BCN",
-         "a": "DPS",
-         "salida": "2026-12-29T10:20:00+01:00",
-         "llegada": "2026-12-30T05:05:00+01:00",
-         "escalas": 1,
-         "aerolinea": "MU",
-         "vuelo": "250"
-        },
-        {
-         "de": "DPS",
-         "a": "BCN",
-         "salida": "2027-01-10T22:20:00+08:00",
-         "llegada": "2027-01-11T17:35:00+08:00",
-         "escalas": 3,
-         "aerolinea": "MU",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "BCN → MAH (precio estimado: días cercanos)",
-       "precio": 19.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20MAH%20on%202027-01-11%20one%20way",
-       "segmentos": [
-        {
-         "de": "BCN",
-         "a": "MAH",
-         "salida": "2027-01-11",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-      "Vuelo MAH → BCN: precio estimado (~100 €); búscalo para el 28/12, llegando antes de las 06:20.",
-      "Ida: probablemente toque dormir en BCN la noche antes.",
-      "Vuelo BCN → MAH: precio estimado (~19 €); búscalo para el 11/01, saliendo después de las 14:35.",
-      "Recoge y vuelve a facturar el equipaje en el hub."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAH"
-    },
-    {
-     "tipo": "desde_hub",
-     "destino": "DPS",
-     "total": 850.0,
-     "ida": "2026-12-29",
-     "vuelta": "2027-01-11",
-     "noches": 13,
-     "hub": "BCN",
-     "billetes": [
-      {
-       "descripcion": "BCN ⇄ DPS",
-       "precio": 850.0,
-       "enlace": "https://www.aviasales.com/search/BCN2912DPS10011?t=MU17985396001798702500002295BCNPVGDPS17996196001799742900002475DPSKULSAWTIABCN_230a39b4b0d8d4c0d1316dfe99845b2c_76378&search_date=04122026&expected_price_uuid=01a240ed-532f-8031-6e5f-47c74f95cc20&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8LuJlghs3W9kM5aILnxhqg&expected_price_source=share&expected_price_currency=eur&expected_price=849",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20DPS%20on%202026-12-29%20through%202027-01-10",
-       "segmentos": [
-        {
-         "de": "BCN",
-         "a": "DPS",
-         "salida": "2026-12-29T10:20:00+01:00",
-         "llegada": "2026-12-30T05:05:00+01:00",
-         "escalas": 1,
-         "aerolinea": "MU",
-         "vuelo": "250"
-        },
-        {
-         "de": "DPS",
-         "a": "BCN",
-         "salida": "2027-01-10T22:20:00+08:00",
-         "llegada": "2027-01-11T17:35:00+08:00",
-         "escalas": 3,
-         "aerolinea": "MU",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de BCN: el viaje desde Menorca hasta BCN va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "BCN"
-    },
-    {
-     "tipo": "desde_hub",
-     "destino": "DPS",
-     "total": 894.0,
-     "ida": "2026-12-29",
-     "vuelta": "2027-01-15",
-     "noches": 17,
-     "hub": "BCN",
-     "billetes": [
-      {
-       "descripcion": "BCN ⇄ DPS",
-       "precio": 894.0,
-       "enlace": "https://www.aviasales.com/search/BCN2912DPS14011?t=MU17985396001798702500002295BCNPVGDPS17999439001800057540002314DPSSINATHBCN_1a3032bbc732afdb1c2e499f75405752_80240&search_date=06122026&expected_price_uuid=01a24c6d-4c65-8030-2c64-2e97995f2100&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iTrY9X7TyA7GA_DZKx3T0A&expected_price_source=share&expected_price_currency=eur&expected_price=894",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20DPS%20on%202026-12-29%20through%202027-01-14",
-       "segmentos": [
-        {
-         "de": "BCN",
-         "a": "DPS",
-         "salida": "2026-12-29T10:20:00+01:00",
-         "llegada": "2026-12-30T05:05:00+01:00",
-         "escalas": 1,
-         "aerolinea": "MU",
-         "vuelo": "250"
-        },
-        {
-         "de": "DPS",
-         "a": "BCN",
-         "salida": "2027-01-14T16:25:00+08:00",
-         "llegada": "2027-01-15T10:29:00+08:00",
-         "escalas": 2,
-         "aerolinea": "MU",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de BCN: el viaje desde Menorca hasta BCN va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "BCN"
-    },
-    {
-     "tipo": "desde_hub",
-     "destino": "DPS",
-     "total": 851.0,
-     "ida": "2026-12-30",
-     "vuelta": "2027-01-15",
-     "noches": 16,
-     "hub": "MAD",
-     "billetes": [
-      {
-       "descripcion": "MAD ⇄ DPS",
-       "precio": 851.0,
-       "enlace": "https://www.aviasales.com/search/MAD3012DPS14011?t=MU17986266001798788900002285MADPVGDPS17999193001800000000001765DPSPVGMAD_bacfe1945f1b495b2661ad5982e0a3e6_76528&search_date=04122026&expected_price_uuid=01a240d7-592f-8031-6925-8792370ff941&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=qx5TnsI1XDMimMU_uLH6Mw&expected_price_source=share&expected_price_currency=eur&expected_price=851",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20DPS%20on%202026-12-30%20through%202027-01-14",
-       "segmentos": [
-        {
-         "de": "MAD",
-         "a": "DPS",
-         "salida": "2026-12-30T10:30:00+01:00",
-         "llegada": "2026-12-31T05:55:00+01:00",
-         "escalas": 1,
-         "aerolinea": "MU",
-         "vuelo": "710"
-        },
-        {
-         "de": "DPS",
-         "a": "MAD",
-         "salida": "2027-01-14T09:35:00+08:00",
-         "llegada": "2027-01-15T06:00:00+08:00",
-         "escalas": 1,
-         "aerolinea": "MU",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAD"
-    },
-    {
-     "tipo": "desde_hub",
-     "destino": "DPS",
-     "total": 905.0,
-     "ida": "2026-12-12",
-     "vuelta": "2027-01-27",
-     "noches": 46,
-     "hub": "MAD",
-     "billetes": [
-      {
-       "descripcion": "MAD ⇄ DPS",
-       "precio": 905.0,
-       "enlace": "https://www.aviasales.com/search/MAD1212DPS27011?t=EY17970687001797200100001770MADAUHDPS18010137001801076700001470DPSAUHMAD_df2179fdd233a837a52ce593bf9d450f_81713&search_date=04122026&expected_price_uuid=01a242ba-7736-8030-a1f7-22648fb359bc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7xg--1MrPuhWFPB9y2P4oA&expected_price_source=share&expected_price_currency=eur&expected_price=905",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20DPS%20on%202026-12-12%20through%202027-01-27",
-       "segmentos": [
-        {
-         "de": "MAD",
-         "a": "DPS",
-         "salida": "2026-12-12T09:45:00+01:00",
-         "llegada": "2026-12-13T02:00:00+01:00",
-         "escalas": 1,
-         "aerolinea": "EY",
-         "vuelo": "102"
-        },
-        {
-         "de": "DPS",
-         "a": "MAD",
-         "salida": "2027-01-27T01:35:00+08:00",
-         "llegada": "2027-01-27T18:45:00+08:00",
-         "escalas": 1,
-         "aerolinea": "EY",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAD"
-    },
-    {
-     "tipo": "desde_hub",
-     "destino": "DPS",
-     "total": 912.0,
-     "ida": "2026-12-31",
-     "vuelta": "2027-01-17",
-     "noches": 17,
-     "hub": "MAD",
-     "billetes": [
-      {
-       "descripcion": "MAD ⇄ DPS",
-       "precio": 912.0,
-       "enlace": "https://www.aviasales.com/search/MAD3112DPS16011?t=QR17987049001798824000001565MADDOHDPS18001050001800193800001900DPSKULDOHMAD_cd1f88a508d1ce2ab7c086e464fd3446_82011&search_date=04122026&expected_price_uuid=01a240d1-33b5-8031-6ab3-e6ee8015443f&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=Lt8bA4K5xm_dfy40YTbSpw&expected_price_source=share&expected_price_currency=eur&expected_price=912",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20DPS%20on%202026-12-31%20through%202027-01-16",
-       "segmentos": [
-        {
-         "de": "MAD",
-         "a": "DPS",
-         "salida": "2026-12-31T08:15:00+01:00",
-         "llegada": "2027-01-01T00:10:00+01:00",
-         "escalas": 1,
-         "aerolinea": "QR",
-         "vuelo": "148"
-        },
-        {
-         "de": "DPS",
-         "a": "MAD",
-         "salida": "2027-01-16T13:10:00+08:00",
-         "llegada": "2027-01-17T07:20:00+08:00",
-         "escalas": 2,
-         "aerolinea": "QR",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAD"
-    },
-    {
-     "tipo": "desde_hub",
-     "destino": "DPS",
-     "total": 913.0,
-     "ida": "2026-12-30",
-     "vuelta": "2027-01-19",
-     "noches": 20,
-     "hub": "MAD",
-     "billetes": [
-      {
-       "descripcion": "MAD ⇄ DPS",
-       "precio": 913.0,
-       "enlace": "https://www.aviasales.com/search/MAD3012DPS18011?t=MU17986266001798788900002285MADPVGDPS18002649001800345600001765DPSPVGMAD_3babaa3688e65359dfb03da5ad38826a_82464&search_date=07122026&expected_price_uuid=01a250f9-9fbf-8031-69a8-7e0b19554f85&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=uEU7DFztLPbUpbFx8c4ECA&expected_price_source=share&expected_price_currency=eur&expected_price=913",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20DPS%20on%202026-12-30%20through%202027-01-18",
-       "segmentos": [
-        {
-         "de": "MAD",
-         "a": "DPS",
-         "salida": "2026-12-30T10:30:00+01:00",
-         "llegada": "2026-12-31T05:55:00+01:00",
-         "escalas": 1,
-         "aerolinea": "MU",
-         "vuelo": "710"
-        },
-        {
-         "de": "DPS",
-         "a": "MAD",
-         "salida": "2027-01-18T09:35:00+08:00",
-         "llegada": "2027-01-19T06:00:00+08:00",
-         "escalas": 1,
-         "aerolinea": "MU",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAD"
-    },
-    {
-     "tipo": "desde_hub",
-     "destino": "DPS",
-     "total": 915.0,
-     "ida": "2026-12-21",
-     "vuelta": "2027-01-21",
-     "noches": 31,
-     "hub": "MAD",
-     "billetes": [
-      {
-       "descripcion": "MAD ⇄ DPS",
-       "precio": 915.0,
-       "enlace": "https://www.aviasales.com/search/MAD2112DPS20011?t=3U17978511001797977400001685MADTFUDPS18004866001800603900002375DPSTFUMAD_d59116b5279292e286f24907f3461b81_82699&search_date=07122026&expected_price_uuid=01a24fcd-14a7-8030-60e7-e8238e214f3e&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=QABoG9EHCHsqs9DKLP7yMQ&expected_price_source=share&expected_price_currency=eur&expected_price=915",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20DPS%20on%202026-12-21%20through%202027-01-20",
-       "segmentos": [
-        {
-         "de": "MAD",
-         "a": "DPS",
-         "salida": "2026-12-21T11:05:00+01:00",
-         "llegada": "2026-12-22T05:35:00+01:00",
-         "escalas": 1,
-         "aerolinea": "3U",
-         "vuelo": "3804"
-        },
-        {
-         "de": "DPS",
-         "a": "MAD",
-         "salida": "2027-01-20T23:10:00+08:00",
-         "llegada": "2027-01-21T18:35:00+08:00",
-         "escalas": 1,
-         "aerolinea": "3U",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAD"
-    }
-   ],
-   "chollo": false,
-   "motivo_chollo": "",
-   "historial": [
-    {
-     "fecha": "2026-11-21T23:02:12+00:00",
-     "precio": 953.0
-    },
-    {
-     "fecha": "2026-11-22T06:59:39+00:00",
-     "precio": 953.0
-    },
-    {
-     "fecha": "2026-11-22T19:47:56+00:00",
-     "precio": 932.0
-    },
-    {
-     "fecha": "2026-11-23T07:49:51+00:00",
-     "precio": 931.0
-    },
-    {
-     "fecha": "2026-11-23T23:59:29+00:00",
-     "precio": 920.0
-    },
-    {
-     "fecha": "2026-11-24T10:00:46+00:00",
-     "precio": 920.0
-    },
-    {
-     "fecha": "2026-11-24T22:32:34+00:00",
-     "precio": 930.0
-    },
-    {
-     "fecha": "2026-11-25T08:44:58+00:00",
-     "precio": 930.0
-    },
-    {
-     "fecha": "2026-11-25T21:47:17+00:00",
-     "precio": 921.0
-    },
-    {
-     "fecha": "2026-11-26T08:31:09+00:00",
-     "precio": 921.0
-    },
-    {
-     "fecha": "2026-11-26T21:40:36+00:00",
-     "precio": 930.0
-    },
-    {
-     "fecha": "2026-11-27T08:44:46+00:00",
-     "precio": 930.0
-    },
-    {
-     "fecha": "2026-11-27T21:24:36+00:00",
-     "precio": 937.0
-    },
-    {
-     "fecha": "2026-11-28T07:57:48+00:00",
-     "precio": 937.0
-    },
-    {
-     "fecha": "2026-11-28T20:14:26+00:00",
-     "precio": 937.0
-    },
-    {
-     "fecha": "2026-11-29T07:38:26+00:00",
-     "precio": 937.0
-    },
-    {
-     "fecha": "2026-11-29T20:39:32+00:00",
-     "precio": 938.0
-    },
-    {
-     "fecha": "2026-11-30T08:36:46+00:00",
-     "precio": 941.0
-    },
-    {
-     "fecha": "2026-12-01T02:25:46+00:00",
-     "precio": 866.0
-    },
-    {
-     "fecha": "2026-12-02T02:52:41+00:00",
-     "precio": 844.0
-    },
-    {
-     "fecha": "2026-12-03T07:40:55+00:00",
-     "precio": 797.0
-    },
-    {
-     "fecha": "2026-12-04T07:59:58+00:00",
-     "precio": 797.0
-    },
-    {
-     "fecha": "2026-12-04T20:56:48+00:00",
-     "precio": 797.0
-    },
-    {
-     "fecha": "2026-12-05T07:57:44+00:00",
-     "precio": 797.0
-    },
-    {
-     "fecha": "2026-12-05T20:38:33+00:00",
-     "precio": 792.0
-    },
-    {
-     "fecha": "2026-12-06T07:44:08+00:00",
-     "precio": 792.0
-    },
-    {
-     "fecha": "2026-12-06T20:39:26+00:00",
-     "precio": 792.0
-    },
-    {
-     "fecha": "2026-12-07T08:27:32+00:00",
-     "precio": 792.0
-    },
-    {
-     "fecha": "2026-12-08T02:13:32+00:00",
-     "precio": 870.0
-    },
-    {
-     "fecha": "2026-12-08T18:41:07+00:00",
-     "precio": 870.0
-    },
-    {
-     "fecha": "2026-12-09T11:36:45+00:00",
-     "precio": 896.0
+     "fecha": "2026-12-10T03:15:02+00:00",
+     "precio": 876.0
     }
    ]
   },
@@ -7803,6 +7039,1222 @@
     {
      "fecha": "2026-12-09T11:36:45+00:00",
      "precio": 902.0
+    },
+    {
+     "fecha": "2026-12-10T03:15:02+00:00",
+     "precio": 902.0
+    }
+   ]
+  },
+  {
+   "iata": "DPS",
+   "ciudad": "Bali",
+   "pais": "Indonesia",
+   "region": "Sudeste Asiático",
+   "temp_max": 31,
+   "temp_min": 24,
+   "lluvia": "humeda",
+   "seguridad": 4,
+   "playa": true,
+   "ref": 750,
+   "nota": "Estación de lluvias (chaparrones por la tarde).",
+   "apto": true,
+   "mejor": {
+    "tipo": "autoconexion",
+    "destino": "DPS",
+    "total": 941.0,
+    "ida": "2026-12-28",
+    "vuelta": "2027-01-04",
+    "noches": 7,
+    "hub": "AMS",
+    "billetes": [
+     {
+      "descripcion": "MAH → AMS (precio estimado: precio de referencia)",
+      "precio": 150.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20AMS%20on%202026-12-28%20one%20way",
+      "segmentos": [
+       {
+        "de": "MAH",
+        "a": "AMS",
+        "salida": "2026-12-28",
+        "llegada": "",
+        "escalas": 0,
+        "aerolinea": "",
+        "vuelo": ""
+       }
+      ]
+     },
+     {
+      "descripcion": "AMS ⇄ DPS",
+      "precio": 683.0,
+      "enlace": "https://www.aviasales.com/search/AMS2812DPS03011?t=MU17984775001798588500001430AMSPVGDPS17989689001799073600002165DPSPVGAMS_b703bbda0d213d2b43b8aa26801eb723_61424&search_date=08122026&expected_price_uuid=01a2573a-0fbf-8031-6f88-fdd127bc128f&static_fare_key=TY%7CP1%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=7h9BysTs-Lc42dfDj8OLEg&expected_price_source=share&expected_price_currency=eur&expected_price=683",
+      "google": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20DPS%20on%202026-12-28%20through%202027-01-03",
+      "segmentos": [
+       {
+        "de": "AMS",
+        "a": "DPS",
+        "salida": "2026-12-28T17:05:00+01:00",
+        "llegada": "2026-12-29T10:55:00+01:00",
+        "escalas": 1,
+        "aerolinea": "MU",
+        "vuelo": "230"
+       },
+       {
+        "de": "DPS",
+        "a": "AMS",
+        "salida": "2027-01-03T09:35:00+08:00",
+        "llegada": "2027-01-04T04:40:00+08:00",
+        "escalas": 1,
+        "aerolinea": "MU",
+        "vuelo": ""
+       }
+      ]
+     },
+     {
+      "descripcion": "AMS → MAH (precio estimado: días cercanos)",
+      "precio": 108.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20MAH%20on%202027-01-04%20one%20way",
+      "segmentos": [
+       {
+        "de": "AMS",
+        "a": "MAH",
+        "salida": "2027-01-04",
+        "llegada": "",
+        "escalas": 0,
+        "aerolinea": "",
+        "vuelo": ""
+       }
+      ]
+     }
+    ],
+    "avisos": [
+     "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
+     "Vuelo MAH → AMS: precio estimado (~150 €); búscalo para el 28/12, llegando antes de las 13:05.",
+     "Vuelo AMS → MAH: precio estimado (~108 €); búscalo para el 04/01, saliendo después de las 01:40.",
+     "Recoge y vuelve a facturar el equipaje en el hub."
+    ],
+    "fuente": "Aviasales",
+    "desde": "MAH"
+   },
+   "opciones": [
+    {
+     "tipo": "autoconexion",
+     "destino": "DPS",
+     "total": 941.0,
+     "ida": "2026-12-28",
+     "vuelta": "2027-01-04",
+     "noches": 7,
+     "hub": "AMS",
+     "billetes": [
+      {
+       "descripcion": "MAH → AMS (precio estimado: precio de referencia)",
+       "precio": 150.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20AMS%20on%202026-12-28%20one%20way",
+       "segmentos": [
+        {
+         "de": "MAH",
+         "a": "AMS",
+         "salida": "2026-12-28",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "AMS ⇄ DPS",
+       "precio": 683.0,
+       "enlace": "https://www.aviasales.com/search/AMS2812DPS03011?t=MU17984775001798588500001430AMSPVGDPS17989689001799073600002165DPSPVGAMS_b703bbda0d213d2b43b8aa26801eb723_61424&search_date=08122026&expected_price_uuid=01a2573a-0fbf-8031-6f88-fdd127bc128f&static_fare_key=TY%7CP1%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=7h9BysTs-Lc42dfDj8OLEg&expected_price_source=share&expected_price_currency=eur&expected_price=683",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20DPS%20on%202026-12-28%20through%202027-01-03",
+       "segmentos": [
+        {
+         "de": "AMS",
+         "a": "DPS",
+         "salida": "2026-12-28T17:05:00+01:00",
+         "llegada": "2026-12-29T10:55:00+01:00",
+         "escalas": 1,
+         "aerolinea": "MU",
+         "vuelo": "230"
+        },
+        {
+         "de": "DPS",
+         "a": "AMS",
+         "salida": "2027-01-03T09:35:00+08:00",
+         "llegada": "2027-01-04T04:40:00+08:00",
+         "escalas": 1,
+         "aerolinea": "MU",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "AMS → MAH (precio estimado: días cercanos)",
+       "precio": 108.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20AMS%20to%20MAH%20on%202027-01-04%20one%20way",
+       "segmentos": [
+        {
+         "de": "AMS",
+         "a": "MAH",
+         "salida": "2027-01-04",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
+      "Vuelo MAH → AMS: precio estimado (~150 €); búscalo para el 28/12, llegando antes de las 13:05.",
+      "Vuelo AMS → MAH: precio estimado (~108 €); búscalo para el 04/01, saliendo después de las 01:40.",
+      "Recoge y vuelve a facturar el equipaje en el hub."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAH"
+    },
+    {
+     "tipo": "autoconexion",
+     "destino": "DPS",
+     "total": 969.0,
+     "ida": "2026-12-28",
+     "vuelta": "2027-01-11",
+     "noches": 14,
+     "hub": "BCN",
+     "billetes": [
+      {
+       "descripcion": "MAH → BCN (precio estimado: días cercanos)",
+       "precio": 100.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20BCN%20on%202026-12-28%20one%20way",
+       "segmentos": [
+        {
+         "de": "MAH",
+         "a": "BCN",
+         "salida": "2026-12-28",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "BCN ⇄ DPS",
+       "precio": 850.0,
+       "enlace": "https://www.aviasales.com/search/BCN2912DPS10011?t=MU17985396001798702500002295BCNPVGDPS17996196001799742900002475DPSKULSAWTIABCN_230a39b4b0d8d4c0d1316dfe99845b2c_76378&search_date=04122026&expected_price_uuid=01a240ed-532f-8031-6e5f-47c74f95cc20&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8LuJlghs3W9kM5aILnxhqg&expected_price_source=share&expected_price_currency=eur&expected_price=849",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20DPS%20on%202026-12-29%20through%202027-01-10",
+       "segmentos": [
+        {
+         "de": "BCN",
+         "a": "DPS",
+         "salida": "2026-12-29T10:20:00+01:00",
+         "llegada": "2026-12-30T05:05:00+01:00",
+         "escalas": 1,
+         "aerolinea": "MU",
+         "vuelo": "250"
+        },
+        {
+         "de": "DPS",
+         "a": "BCN",
+         "salida": "2027-01-10T22:20:00+08:00",
+         "llegada": "2027-01-11T17:35:00+08:00",
+         "escalas": 3,
+         "aerolinea": "MU",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "BCN → MAH (precio estimado: días cercanos)",
+       "precio": 19.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20MAH%20on%202027-01-11%20one%20way",
+       "segmentos": [
+        {
+         "de": "BCN",
+         "a": "MAH",
+         "salida": "2027-01-11",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
+      "Vuelo MAH → BCN: precio estimado (~100 €); búscalo para el 28/12, llegando antes de las 06:20.",
+      "Ida: probablemente toque dormir en BCN la noche antes.",
+      "Vuelo BCN → MAH: precio estimado (~19 €); búscalo para el 11/01, saliendo después de las 14:35.",
+      "Recoge y vuelve a facturar el equipaje en el hub."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAH"
+    },
+    {
+     "tipo": "autoconexion",
+     "destino": "DPS",
+     "total": 978.0,
+     "ida": "2026-12-21",
+     "vuelta": "2027-01-20",
+     "noches": 30,
+     "hub": "IST",
+     "billetes": [
+      {
+       "descripcion": "MAH → IST (precio estimado: precio de referencia)",
+       "precio": 150.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20IST%20on%202026-12-21%20one%20way",
+       "segmentos": [
+        {
+         "de": "MAH",
+         "a": "IST",
+         "salida": "2026-12-21",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "IST ⇄ DPS",
+       "precio": 678.0,
+       "enlace": "https://www.aviasales.com/search/IST2212DPS19011?t=D717979372001798097700002375ISTXIYPVGDPS18003723001800461100001780DPSKULSAW_d80ebd09ab742641e86084f8aa7c0176_61229&search_date=05122026&expected_price_uuid=01a24716-d852-8031-62c6-16d7104b928e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=O1G5ijOfC-rs6AAyckX1Og&expected_price_source=share&expected_price_currency=eur&expected_price=678",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20DPS%20on%202026-12-22%20through%202027-01-19",
+       "segmentos": [
+        {
+         "de": "IST",
+         "a": "DPS",
+         "salida": "2026-12-22T11:00:00+03:00",
+         "llegada": "2026-12-23T05:05:00+03:00",
+         "escalas": 2,
+         "aerolinea": "MU",
+         "vuelo": "5026"
+        },
+        {
+         "de": "DPS",
+         "a": "IST",
+         "salida": "2027-01-19T15:25:00+08:00",
+         "llegada": "2027-01-20T06:15:00+08:00",
+         "escalas": 1,
+         "aerolinea": "MU",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "IST → MAH (precio estimado: precio de referencia)",
+       "precio": 150.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20MAH%20on%202027-01-20%20one%20way",
+       "segmentos": [
+        {
+         "de": "IST",
+         "a": "MAH",
+         "salida": "2027-01-20",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
+      "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 21/12, llegando antes de las 07:00.",
+      "Ida: probablemente toque dormir en IST la noche antes.",
+      "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 20/01, saliendo después de las 05:15.",
+      "Recoge y vuelve a facturar el equipaje en el hub."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAH"
+    },
+    {
+     "tipo": "autoconexion",
+     "destino": "DPS",
+     "total": 982.0,
+     "ida": "2026-12-30",
+     "vuelta": "2027-01-23",
+     "noches": 24,
+     "hub": "IST",
+     "billetes": [
+      {
+       "descripcion": "MAH → IST (precio estimado: precio de referencia)",
+       "precio": 150.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20IST%20on%202026-12-30%20one%20way",
+       "segmentos": [
+        {
+         "de": "MAH",
+         "a": "IST",
+         "salida": "2026-12-30",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "IST ⇄ DPS",
+       "precio": 682.0,
+       "enlace": "https://www.aviasales.com/search/IST3012DPS22011?t=6E17986596001798799700002035ISTDELDPS18006177001800710100001840DPSDELIST_928afe884803cabdd299216a50801cf1_61097&search_date=03122026&expected_price_uuid=01a23c43-90d0-8030-a826-bd87e115ca92&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=mPG-8Qk7-7a-v_edo61-eQ&expected_price_source=share&expected_price_currency=eur&expected_price=682",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20DPS%20on%202026-12-30%20through%202027-01-22",
+       "segmentos": [
+        {
+         "de": "IST",
+         "a": "DPS",
+         "salida": "2026-12-30T19:40:00+03:00",
+         "llegada": "2026-12-31T10:35:00+03:00",
+         "escalas": 1,
+         "aerolinea": "6E",
+         "vuelo": "012"
+        },
+        {
+         "de": "DPS",
+         "a": "IST",
+         "salida": "2027-01-22T11:35:00+08:00",
+         "llegada": "2027-01-23T03:55:00+08:00",
+         "escalas": 1,
+         "aerolinea": "6E",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "IST → MAH (precio estimado: precio de referencia)",
+       "precio": 150.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20MAH%20on%202027-01-23%20one%20way",
+       "segmentos": [
+        {
+         "de": "IST",
+         "a": "MAH",
+         "salida": "2027-01-23",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
+      "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 30/12, llegando antes de las 15:40.",
+      "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 23/01, saliendo después de las 02:55.",
+      "Recoge y vuelve a facturar el equipaje en el hub."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAH"
+    },
+    {
+     "tipo": "autoconexion",
+     "destino": "DPS",
+     "total": 982.0,
+     "ida": "2026-12-26",
+     "vuelta": "2027-01-20",
+     "noches": 25,
+     "hub": "IST",
+     "billetes": [
+      {
+       "descripcion": "MAH → IST (precio estimado: precio de referencia)",
+       "precio": 150.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20IST%20on%202026-12-26%20one%20way",
+       "segmentos": [
+        {
+         "de": "MAH",
+         "a": "IST",
+         "salida": "2026-12-26",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "IST ⇄ DPS",
+       "precio": 682.0,
+       "enlace": "https://www.aviasales.com/search/IST2612DPS19011?t=6E17983140001798454100002035ISTDELDPS18003585001800450900001840DPSDELIST_f1abbdb90e222656e568ccc9fda58891_61383&search_date=09122026&expected_price_uuid=01a25aab-c4df-8031-692b-1ce194f569ff&static_fare_key=TY%7CP0%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=OPzaMpPuVtQCMNfslS1HBg&expected_price_source=share&expected_price_currency=eur&expected_price=682",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20DPS%20on%202026-12-26%20through%202027-01-19",
+       "segmentos": [
+        {
+         "de": "IST",
+         "a": "DPS",
+         "salida": "2026-12-26T19:40:00+03:00",
+         "llegada": "2026-12-27T10:35:00+03:00",
+         "escalas": 1,
+         "aerolinea": "6E",
+         "vuelo": "12"
+        },
+        {
+         "de": "DPS",
+         "a": "IST",
+         "salida": "2027-01-19T11:35:00+08:00",
+         "llegada": "2027-01-20T03:55:00+08:00",
+         "escalas": 1,
+         "aerolinea": "6E",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "IST → MAH (precio estimado: precio de referencia)",
+       "precio": 150.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20MAH%20on%202027-01-20%20one%20way",
+       "segmentos": [
+        {
+         "de": "IST",
+         "a": "MAH",
+         "salida": "2027-01-20",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
+      "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 26/12, llegando antes de las 15:40.",
+      "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 20/01, saliendo después de las 02:55.",
+      "Recoge y vuelve a facturar el equipaje en el hub."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAH"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "DPS",
+     "total": 850.0,
+     "ida": "2026-12-29",
+     "vuelta": "2027-01-11",
+     "noches": 13,
+     "hub": "BCN",
+     "billetes": [
+      {
+       "descripcion": "BCN ⇄ DPS",
+       "precio": 850.0,
+       "enlace": "https://www.aviasales.com/search/BCN2912DPS10011?t=MU17985396001798702500002295BCNPVGDPS17996196001799742900002475DPSKULSAWTIABCN_230a39b4b0d8d4c0d1316dfe99845b2c_76378&search_date=04122026&expected_price_uuid=01a240ed-532f-8031-6e5f-47c74f95cc20&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8LuJlghs3W9kM5aILnxhqg&expected_price_source=share&expected_price_currency=eur&expected_price=849",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20DPS%20on%202026-12-29%20through%202027-01-10",
+       "segmentos": [
+        {
+         "de": "BCN",
+         "a": "DPS",
+         "salida": "2026-12-29T10:20:00+01:00",
+         "llegada": "2026-12-30T05:05:00+01:00",
+         "escalas": 1,
+         "aerolinea": "MU",
+         "vuelo": "250"
+        },
+        {
+         "de": "DPS",
+         "a": "BCN",
+         "salida": "2027-01-10T22:20:00+08:00",
+         "llegada": "2027-01-11T17:35:00+08:00",
+         "escalas": 3,
+         "aerolinea": "MU",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de BCN: el viaje desde Menorca hasta BCN va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "BCN"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "DPS",
+     "total": 894.0,
+     "ida": "2026-12-29",
+     "vuelta": "2027-01-15",
+     "noches": 17,
+     "hub": "BCN",
+     "billetes": [
+      {
+       "descripcion": "BCN ⇄ DPS",
+       "precio": 894.0,
+       "enlace": "https://www.aviasales.com/search/BCN2912DPS14011?t=MU17985396001798702500002295BCNPVGDPS17999439001800057540002314DPSSINATHBCN_1a3032bbc732afdb1c2e499f75405752_80240&search_date=06122026&expected_price_uuid=01a24c6d-4c65-8030-2c64-2e97995f2100&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iTrY9X7TyA7GA_DZKx3T0A&expected_price_source=share&expected_price_currency=eur&expected_price=894",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20DPS%20on%202026-12-29%20through%202027-01-14",
+       "segmentos": [
+        {
+         "de": "BCN",
+         "a": "DPS",
+         "salida": "2026-12-29T10:20:00+01:00",
+         "llegada": "2026-12-30T05:05:00+01:00",
+         "escalas": 1,
+         "aerolinea": "MU",
+         "vuelo": "250"
+        },
+        {
+         "de": "DPS",
+         "a": "BCN",
+         "salida": "2027-01-14T16:25:00+08:00",
+         "llegada": "2027-01-15T10:29:00+08:00",
+         "escalas": 2,
+         "aerolinea": "MU",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de BCN: el viaje desde Menorca hasta BCN va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "BCN"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "DPS",
+     "total": 851.0,
+     "ida": "2026-12-30",
+     "vuelta": "2027-01-15",
+     "noches": 16,
+     "hub": "MAD",
+     "billetes": [
+      {
+       "descripcion": "MAD ⇄ DPS",
+       "precio": 851.0,
+       "enlace": "https://www.aviasales.com/search/MAD3012DPS14011?t=MU17986266001798788900002285MADPVGDPS17999193001800000000001765DPSPVGMAD_bacfe1945f1b495b2661ad5982e0a3e6_76528&search_date=04122026&expected_price_uuid=01a240d7-592f-8031-6925-8792370ff941&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=qx5TnsI1XDMimMU_uLH6Mw&expected_price_source=share&expected_price_currency=eur&expected_price=851",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20DPS%20on%202026-12-30%20through%202027-01-14",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "DPS",
+         "salida": "2026-12-30T10:30:00+01:00",
+         "llegada": "2026-12-31T05:55:00+01:00",
+         "escalas": 1,
+         "aerolinea": "MU",
+         "vuelo": "710"
+        },
+        {
+         "de": "DPS",
+         "a": "MAD",
+         "salida": "2027-01-14T09:35:00+08:00",
+         "llegada": "2027-01-15T06:00:00+08:00",
+         "escalas": 1,
+         "aerolinea": "MU",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAD"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "DPS",
+     "total": 905.0,
+     "ida": "2026-12-12",
+     "vuelta": "2027-01-27",
+     "noches": 46,
+     "hub": "MAD",
+     "billetes": [
+      {
+       "descripcion": "MAD ⇄ DPS",
+       "precio": 905.0,
+       "enlace": "https://www.aviasales.com/search/MAD1212DPS27011?t=EY17970687001797200100001770MADAUHDPS18010137001801076700001470DPSAUHMAD_df2179fdd233a837a52ce593bf9d450f_81713&search_date=04122026&expected_price_uuid=01a242ba-7736-8030-a1f7-22648fb359bc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7xg--1MrPuhWFPB9y2P4oA&expected_price_source=share&expected_price_currency=eur&expected_price=905",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20DPS%20on%202026-12-12%20through%202027-01-27",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "DPS",
+         "salida": "2026-12-12T09:45:00+01:00",
+         "llegada": "2026-12-13T02:00:00+01:00",
+         "escalas": 1,
+         "aerolinea": "EY",
+         "vuelo": "102"
+        },
+        {
+         "de": "DPS",
+         "a": "MAD",
+         "salida": "2027-01-27T01:35:00+08:00",
+         "llegada": "2027-01-27T18:45:00+08:00",
+         "escalas": 1,
+         "aerolinea": "EY",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAD"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "DPS",
+     "total": 912.0,
+     "ida": "2026-12-31",
+     "vuelta": "2027-01-17",
+     "noches": 17,
+     "hub": "MAD",
+     "billetes": [
+      {
+       "descripcion": "MAD ⇄ DPS",
+       "precio": 912.0,
+       "enlace": "https://www.aviasales.com/search/MAD3112DPS16011?t=QR17987049001798824000001565MADDOHDPS18001050001800193800001900DPSKULDOHMAD_cd1f88a508d1ce2ab7c086e464fd3446_82011&search_date=04122026&expected_price_uuid=01a240d1-33b5-8031-6ab3-e6ee8015443f&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=Lt8bA4K5xm_dfy40YTbSpw&expected_price_source=share&expected_price_currency=eur&expected_price=912",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20DPS%20on%202026-12-31%20through%202027-01-16",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "DPS",
+         "salida": "2026-12-31T08:15:00+01:00",
+         "llegada": "2027-01-01T00:10:00+01:00",
+         "escalas": 1,
+         "aerolinea": "QR",
+         "vuelo": "148"
+        },
+        {
+         "de": "DPS",
+         "a": "MAD",
+         "salida": "2027-01-16T13:10:00+08:00",
+         "llegada": "2027-01-17T07:20:00+08:00",
+         "escalas": 2,
+         "aerolinea": "QR",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAD"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "DPS",
+     "total": 913.0,
+     "ida": "2026-12-30",
+     "vuelta": "2027-01-19",
+     "noches": 20,
+     "hub": "MAD",
+     "billetes": [
+      {
+       "descripcion": "MAD ⇄ DPS",
+       "precio": 913.0,
+       "enlace": "https://www.aviasales.com/search/MAD3012DPS18011?t=MU17986266001798788900002285MADPVGDPS18002649001800345600001765DPSPVGMAD_3babaa3688e65359dfb03da5ad38826a_82464&search_date=07122026&expected_price_uuid=01a250f9-9fbf-8031-69a8-7e0b19554f85&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=uEU7DFztLPbUpbFx8c4ECA&expected_price_source=share&expected_price_currency=eur&expected_price=913",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20DPS%20on%202026-12-30%20through%202027-01-18",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "DPS",
+         "salida": "2026-12-30T10:30:00+01:00",
+         "llegada": "2026-12-31T05:55:00+01:00",
+         "escalas": 1,
+         "aerolinea": "MU",
+         "vuelo": "710"
+        },
+        {
+         "de": "DPS",
+         "a": "MAD",
+         "salida": "2027-01-18T09:35:00+08:00",
+         "llegada": "2027-01-19T06:00:00+08:00",
+         "escalas": 1,
+         "aerolinea": "MU",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAD"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "DPS",
+     "total": 915.0,
+     "ida": "2026-12-21",
+     "vuelta": "2027-01-21",
+     "noches": 31,
+     "hub": "MAD",
+     "billetes": [
+      {
+       "descripcion": "MAD ⇄ DPS",
+       "precio": 915.0,
+       "enlace": "https://www.aviasales.com/search/MAD2112DPS20011?t=3U17978511001797977400001685MADTFUDPS18004866001800603900002375DPSTFUMAD_d59116b5279292e286f24907f3461b81_82699&search_date=07122026&expected_price_uuid=01a24fcd-14a7-8030-60e7-e8238e214f3e&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=QABoG9EHCHsqs9DKLP7yMQ&expected_price_source=share&expected_price_currency=eur&expected_price=915",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20DPS%20on%202026-12-21%20through%202027-01-20",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "DPS",
+         "salida": "2026-12-21T11:05:00+01:00",
+         "llegada": "2026-12-22T05:35:00+01:00",
+         "escalas": 1,
+         "aerolinea": "3U",
+         "vuelo": "3804"
+        },
+        {
+         "de": "DPS",
+         "a": "MAD",
+         "salida": "2027-01-20T23:10:00+08:00",
+         "llegada": "2027-01-21T18:35:00+08:00",
+         "escalas": 1,
+         "aerolinea": "3U",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAD"
+    }
+   ],
+   "chollo": false,
+   "motivo_chollo": "",
+   "historial": [
+    {
+     "fecha": "2026-11-21T23:02:12+00:00",
+     "precio": 953.0
+    },
+    {
+     "fecha": "2026-11-22T06:59:39+00:00",
+     "precio": 953.0
+    },
+    {
+     "fecha": "2026-11-22T19:47:56+00:00",
+     "precio": 932.0
+    },
+    {
+     "fecha": "2026-11-23T07:49:51+00:00",
+     "precio": 931.0
+    },
+    {
+     "fecha": "2026-11-23T23:59:29+00:00",
+     "precio": 920.0
+    },
+    {
+     "fecha": "2026-11-24T10:00:46+00:00",
+     "precio": 920.0
+    },
+    {
+     "fecha": "2026-11-24T22:32:34+00:00",
+     "precio": 930.0
+    },
+    {
+     "fecha": "2026-11-25T08:44:58+00:00",
+     "precio": 930.0
+    },
+    {
+     "fecha": "2026-11-25T21:47:17+00:00",
+     "precio": 921.0
+    },
+    {
+     "fecha": "2026-11-26T08:31:09+00:00",
+     "precio": 921.0
+    },
+    {
+     "fecha": "2026-11-26T21:40:36+00:00",
+     "precio": 930.0
+    },
+    {
+     "fecha": "2026-11-27T08:44:46+00:00",
+     "precio": 930.0
+    },
+    {
+     "fecha": "2026-11-27T21:24:36+00:00",
+     "precio": 937.0
+    },
+    {
+     "fecha": "2026-11-28T07:57:48+00:00",
+     "precio": 937.0
+    },
+    {
+     "fecha": "2026-11-28T20:14:26+00:00",
+     "precio": 937.0
+    },
+    {
+     "fecha": "2026-11-29T07:38:26+00:00",
+     "precio": 937.0
+    },
+    {
+     "fecha": "2026-11-29T20:39:32+00:00",
+     "precio": 938.0
+    },
+    {
+     "fecha": "2026-11-30T08:36:46+00:00",
+     "precio": 941.0
+    },
+    {
+     "fecha": "2026-12-01T02:25:46+00:00",
+     "precio": 866.0
+    },
+    {
+     "fecha": "2026-12-02T02:52:41+00:00",
+     "precio": 844.0
+    },
+    {
+     "fecha": "2026-12-03T07:40:55+00:00",
+     "precio": 797.0
+    },
+    {
+     "fecha": "2026-12-04T07:59:58+00:00",
+     "precio": 797.0
+    },
+    {
+     "fecha": "2026-12-04T20:56:48+00:00",
+     "precio": 797.0
+    },
+    {
+     "fecha": "2026-12-05T07:57:44+00:00",
+     "precio": 797.0
+    },
+    {
+     "fecha": "2026-12-05T20:38:33+00:00",
+     "precio": 792.0
+    },
+    {
+     "fecha": "2026-12-06T07:44:08+00:00",
+     "precio": 792.0
+    },
+    {
+     "fecha": "2026-12-06T20:39:26+00:00",
+     "precio": 792.0
+    },
+    {
+     "fecha": "2026-12-07T08:27:32+00:00",
+     "precio": 792.0
+    },
+    {
+     "fecha": "2026-12-08T02:13:32+00:00",
+     "precio": 870.0
+    },
+    {
+     "fecha": "2026-12-08T18:41:07+00:00",
+     "precio": 870.0
+    },
+    {
+     "fecha": "2026-12-09T11:36:45+00:00",
+     "precio": 896.0
+    },
+    {
+     "fecha": "2026-12-10T03:15:02+00:00",
+     "precio": 941.0
+    }
+   ]
+  },
+  {
+   "iata": "ZNZ",
+   "ciudad": "Zanzíbar",
+   "pais": "Tanzania",
+   "region": "Otros",
+   "temp_max": 31,
+   "temp_min": 25,
+   "lluvia": "moderada",
+   "seguridad": 4,
+   "playa": true,
+   "ref": 800,
+   "nota": "Lluvias cortas hasta mediados de diciembre.",
+   "apto": true,
+   "mejor": {
+    "tipo": "autoconexion",
+    "destino": "ZNZ",
+    "total": 943.0,
+    "ida": "2026-12-20",
+    "vuelta": "2027-01-19",
+    "noches": 30,
+    "hub": "LON",
+    "billetes": [
+     {
+      "descripcion": "MAH → LON (precio estimado: días cercanos)",
+      "precio": 28.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20LON%20on%202026-12-20%20one%20way",
+      "segmentos": [
+       {
+        "de": "MAH",
+        "a": "LON",
+        "salida": "2026-12-20",
+        "llegada": "",
+        "escalas": 0,
+        "aerolinea": "",
+        "vuelo": ""
+       }
+      ]
+     },
+     {
+      "descripcion": "LON ⇄ ZNZ",
+      "precio": 862.0,
+      "enlace": "https://www.aviasales.com/search/LON2112ZNZ18011?t=W917978442001797928800001230LTNFCOHRGZNZ18002508001800324000001400ZNZHRGLGW_6ac111ae04b07300b3ddb1f89580b88f_77564&search_date=09122026&expected_price_uuid=01a25afa-ea59-8030-271c-4ad395caf2c5&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KtmNLjnjkQ-M_1KPiAQlZg&expected_price_source=share&expected_price_currency=eur&expected_price=862",
+      "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20ZNZ%20on%202026-12-21%20through%202027-01-18",
+      "segmentos": [
+       {
+        "de": "LTN",
+        "a": "ZNZ",
+        "salida": "2026-12-21T09:10:00Z",
+        "llegada": "2026-12-21T20:45:00+00:00",
+        "escalas": 2,
+        "aerolinea": "W4",
+        "vuelo": "6002"
+       },
+       {
+        "de": "ZNZ",
+        "a": "LTN",
+        "salida": "2027-01-18T05:40:00+03:00",
+        "llegada": "2027-01-18T17:00:00+03:00",
+        "escalas": 1,
+        "aerolinea": "W4",
+        "vuelo": ""
+       }
+      ]
+     },
+     {
+      "descripcion": "LON → MAH (precio estimado: otros días del mes)",
+      "precio": 53.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20MAH%20on%202027-01-19%20one%20way",
+      "segmentos": [
+       {
+        "de": "LON",
+        "a": "MAH",
+        "salida": "2027-01-19",
+        "llegada": "",
+        "escalas": 0,
+        "aerolinea": "",
+        "vuelo": ""
+       }
+      ]
+     }
+    ],
+    "avisos": [
+     "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
+     "Vuelo MAH → LON: precio estimado (~28 €); búscalo para el 20/12, llegando antes de las 03:10.",
+     "Ida: probablemente toque dormir en LON la noche antes.",
+     "Vuelo LON → MAH: precio estimado (~53 €); búscalo para el 19/01.",
+     "Vuelta: probablemente toque dormir en LON antes de volver.",
+     "Recoge y vuelve a facturar el equipaje en el hub."
+    ],
+    "fuente": "Aviasales",
+    "desde": "MAH"
+   },
+   "opciones": [
+    {
+     "tipo": "autoconexion",
+     "destino": "ZNZ",
+     "total": 943.0,
+     "ida": "2026-12-20",
+     "vuelta": "2027-01-19",
+     "noches": 30,
+     "hub": "LON",
+     "billetes": [
+      {
+       "descripcion": "MAH → LON (precio estimado: días cercanos)",
+       "precio": 28.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20LON%20on%202026-12-20%20one%20way",
+       "segmentos": [
+        {
+         "de": "MAH",
+         "a": "LON",
+         "salida": "2026-12-20",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "LON ⇄ ZNZ",
+       "precio": 862.0,
+       "enlace": "https://www.aviasales.com/search/LON2112ZNZ18011?t=W917978442001797928800001230LTNFCOHRGZNZ18002508001800324000001400ZNZHRGLGW_6ac111ae04b07300b3ddb1f89580b88f_77564&search_date=09122026&expected_price_uuid=01a25afa-ea59-8030-271c-4ad395caf2c5&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KtmNLjnjkQ-M_1KPiAQlZg&expected_price_source=share&expected_price_currency=eur&expected_price=862",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20ZNZ%20on%202026-12-21%20through%202027-01-18",
+       "segmentos": [
+        {
+         "de": "LTN",
+         "a": "ZNZ",
+         "salida": "2026-12-21T09:10:00Z",
+         "llegada": "2026-12-21T20:45:00+00:00",
+         "escalas": 2,
+         "aerolinea": "W4",
+         "vuelo": "6002"
+        },
+        {
+         "de": "ZNZ",
+         "a": "LTN",
+         "salida": "2027-01-18T05:40:00+03:00",
+         "llegada": "2027-01-18T17:00:00+03:00",
+         "escalas": 1,
+         "aerolinea": "W4",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "LON → MAH (precio estimado: otros días del mes)",
+       "precio": 53.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20MAH%20on%202027-01-19%20one%20way",
+       "segmentos": [
+        {
+         "de": "LON",
+         "a": "MAH",
+         "salida": "2027-01-19",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
+      "Vuelo MAH → LON: precio estimado (~28 €); búscalo para el 20/12, llegando antes de las 03:10.",
+      "Ida: probablemente toque dormir en LON la noche antes.",
+      "Vuelo LON → MAH: precio estimado (~53 €); búscalo para el 19/01.",
+      "Vuelta: probablemente toque dormir en LON antes de volver.",
+      "Recoge y vuelve a facturar el equipaje en el hub."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAH"
+    }
+   ],
+   "chollo": false,
+   "motivo_chollo": "",
+   "historial": [
+    {
+     "fecha": "2026-11-21T23:02:12+00:00",
+     "precio": 963.0
+    },
+    {
+     "fecha": "2026-11-22T06:59:39+00:00",
+     "precio": 963.0
+    },
+    {
+     "fecha": "2026-11-22T19:47:56+00:00",
+     "precio": 963.0
+    },
+    {
+     "fecha": "2026-11-23T07:49:51+00:00",
+     "precio": 963.0
+    },
+    {
+     "fecha": "2026-11-23T23:59:29+00:00",
+     "precio": 963.0
+    },
+    {
+     "fecha": "2026-11-24T10:00:46+00:00",
+     "precio": 963.0
+    },
+    {
+     "fecha": "2026-11-24T22:32:34+00:00",
+     "precio": 963.0
+    },
+    {
+     "fecha": "2026-11-25T08:44:58+00:00",
+     "precio": 963.0
+    },
+    {
+     "fecha": "2026-11-25T21:47:17+00:00",
+     "precio": 963.0
+    },
+    {
+     "fecha": "2026-11-26T08:31:09+00:00",
+     "precio": 963.0
+    },
+    {
+     "fecha": "2026-11-26T21:40:36+00:00",
+     "precio": 927.0
+    },
+    {
+     "fecha": "2026-11-27T08:44:46+00:00",
+     "precio": 927.0
+    },
+    {
+     "fecha": "2026-11-27T21:24:36+00:00",
+     "precio": 927.0
+    },
+    {
+     "fecha": "2026-11-28T07:57:48+00:00",
+     "precio": 927.0
+    },
+    {
+     "fecha": "2026-11-28T20:14:26+00:00",
+     "precio": 748.0
+    },
+    {
+     "fecha": "2026-11-29T07:38:26+00:00",
+     "precio": 748.0
+    },
+    {
+     "fecha": "2026-11-29T20:39:32+00:00",
+     "precio": 748.0
+    },
+    {
+     "fecha": "2026-11-30T08:36:46+00:00",
+     "precio": 748.0
+    },
+    {
+     "fecha": "2026-12-01T02:25:46+00:00",
+     "precio": 748.0
+    },
+    {
+     "fecha": "2026-12-02T02:52:41+00:00",
+     "precio": 748.0
+    },
+    {
+     "fecha": "2026-12-03T07:40:55+00:00",
+     "precio": 748.0
+    },
+    {
+     "fecha": "2026-12-04T07:59:58+00:00",
+     "precio": 748.0
+    },
+    {
+     "fecha": "2026-12-04T20:56:48+00:00",
+     "precio": 740.0
+    },
+    {
+     "fecha": "2026-12-05T07:57:44+00:00",
+     "precio": 745.0
+    },
+    {
+     "fecha": "2026-12-08T02:13:32+00:00",
+     "precio": 989.0
+    },
+    {
+     "fecha": "2026-12-08T18:41:07+00:00",
+     "precio": 989.0
+    },
+    {
+     "fecha": "2026-12-09T11:36:45+00:00",
+     "precio": 989.0
+    },
+    {
+     "fecha": "2026-12-10T03:15:02+00:00",
+     "precio": 943.0
     }
    ]
   },
@@ -8059,296 +8511,10 @@
     {
      "fecha": "2026-12-09T11:36:45+00:00",
      "precio": 971.0
-    }
-   ]
-  },
-  {
-   "iata": "ZNZ",
-   "ciudad": "Zanzíbar",
-   "pais": "Tanzania",
-   "region": "Otros",
-   "temp_max": 31,
-   "temp_min": 25,
-   "lluvia": "moderada",
-   "seguridad": 4,
-   "playa": true,
-   "ref": 800,
-   "nota": "Lluvias cortas hasta mediados de diciembre.",
-   "apto": true,
-   "mejor": {
-    "tipo": "autoconexion",
-    "destino": "ZNZ",
-    "total": 989.0,
-    "ida": "2026-12-20",
-    "vuelta": "2027-01-19",
-    "noches": 30,
-    "hub": "LON",
-    "billetes": [
-     {
-      "descripcion": "MAH → LON (precio estimado: días cercanos)",
-      "precio": 28.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20LON%20on%202026-12-20%20one%20way",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "LON",
-        "salida": "2026-12-20",
-        "llegada": "",
-        "escalas": 0,
-        "aerolinea": "",
-        "vuelo": ""
-       }
-      ]
-     },
-     {
-      "descripcion": "LON ⇄ ZNZ",
-      "precio": 908.0,
-      "enlace": "https://www.aviasales.com/search/LON2112ZNZ18011?t=W917978442001797928800001230LTNFCOHRGZNZ18002508001800324000001400ZNZHRGLGW_6ac111ae04b07300b3ddb1f89580b88f_81523&search_date=06122026&expected_price_uuid=01a24b06-0958-8031-28cb-fc7f36f8dfb1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KtmNLjnjkQ-M_1KPiAQlZg&expected_price_source=share&expected_price_currency=eur&expected_price=908",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20ZNZ%20on%202026-12-21%20through%202027-01-18",
-      "segmentos": [
-       {
-        "de": "LTN",
-        "a": "ZNZ",
-        "salida": "2026-12-21T09:10:00Z",
-        "llegada": "2026-12-21T20:45:00+00:00",
-        "escalas": 2,
-        "aerolinea": "W4",
-        "vuelo": "6002"
-       },
-       {
-        "de": "ZNZ",
-        "a": "LTN",
-        "salida": "2027-01-18T05:40:00+03:00",
-        "llegada": "2027-01-18T17:00:00+03:00",
-        "escalas": 1,
-        "aerolinea": "W4",
-        "vuelo": ""
-       }
-      ]
-     },
-     {
-      "descripcion": "LON → MAH (precio estimado: otros días del mes)",
-      "precio": 53.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20MAH%20on%202027-01-19%20one%20way",
-      "segmentos": [
-       {
-        "de": "LON",
-        "a": "MAH",
-        "salida": "2027-01-19",
-        "llegada": "",
-        "escalas": 0,
-        "aerolinea": "",
-        "vuelo": ""
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-     "Vuelo MAH → LON: precio estimado (~28 €); búscalo para el 20/12, llegando antes de las 03:10.",
-     "Ida: probablemente toque dormir en LON la noche antes.",
-     "Vuelo LON → MAH: precio estimado (~53 €); búscalo para el 19/01.",
-     "Vuelta: probablemente toque dormir en LON antes de volver.",
-     "Recoge y vuelve a facturar el equipaje en el hub."
-    ],
-    "fuente": "Aviasales",
-    "desde": "MAH"
-   },
-   "opciones": [
-    {
-     "tipo": "autoconexion",
-     "destino": "ZNZ",
-     "total": 989.0,
-     "ida": "2026-12-20",
-     "vuelta": "2027-01-19",
-     "noches": 30,
-     "hub": "LON",
-     "billetes": [
-      {
-       "descripcion": "MAH → LON (precio estimado: días cercanos)",
-       "precio": 28.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20LON%20on%202026-12-20%20one%20way",
-       "segmentos": [
-        {
-         "de": "MAH",
-         "a": "LON",
-         "salida": "2026-12-20",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "LON ⇄ ZNZ",
-       "precio": 908.0,
-       "enlace": "https://www.aviasales.com/search/LON2112ZNZ18011?t=W917978442001797928800001230LTNFCOHRGZNZ18002508001800324000001400ZNZHRGLGW_6ac111ae04b07300b3ddb1f89580b88f_81523&search_date=06122026&expected_price_uuid=01a24b06-0958-8031-28cb-fc7f36f8dfb1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KtmNLjnjkQ-M_1KPiAQlZg&expected_price_source=share&expected_price_currency=eur&expected_price=908",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20ZNZ%20on%202026-12-21%20through%202027-01-18",
-       "segmentos": [
-        {
-         "de": "LTN",
-         "a": "ZNZ",
-         "salida": "2026-12-21T09:10:00Z",
-         "llegada": "2026-12-21T20:45:00+00:00",
-         "escalas": 2,
-         "aerolinea": "W4",
-         "vuelo": "6002"
-        },
-        {
-         "de": "ZNZ",
-         "a": "LTN",
-         "salida": "2027-01-18T05:40:00+03:00",
-         "llegada": "2027-01-18T17:00:00+03:00",
-         "escalas": 1,
-         "aerolinea": "W4",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "LON → MAH (precio estimado: otros días del mes)",
-       "precio": 53.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20LON%20to%20MAH%20on%202027-01-19%20one%20way",
-       "segmentos": [
-        {
-         "de": "LON",
-         "a": "MAH",
-         "salida": "2027-01-19",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-      "Vuelo MAH → LON: precio estimado (~28 €); búscalo para el 20/12, llegando antes de las 03:10.",
-      "Ida: probablemente toque dormir en LON la noche antes.",
-      "Vuelo LON → MAH: precio estimado (~53 €); búscalo para el 19/01.",
-      "Vuelta: probablemente toque dormir en LON antes de volver.",
-      "Recoge y vuelve a facturar el equipaje en el hub."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAH"
-    }
-   ],
-   "chollo": false,
-   "motivo_chollo": "",
-   "historial": [
-    {
-     "fecha": "2026-11-21T23:02:12+00:00",
-     "precio": 963.0
     },
     {
-     "fecha": "2026-11-22T06:59:39+00:00",
-     "precio": 963.0
-    },
-    {
-     "fecha": "2026-11-22T19:47:56+00:00",
-     "precio": 963.0
-    },
-    {
-     "fecha": "2026-11-23T07:49:51+00:00",
-     "precio": 963.0
-    },
-    {
-     "fecha": "2026-11-23T23:59:29+00:00",
-     "precio": 963.0
-    },
-    {
-     "fecha": "2026-11-24T10:00:46+00:00",
-     "precio": 963.0
-    },
-    {
-     "fecha": "2026-11-24T22:32:34+00:00",
-     "precio": 963.0
-    },
-    {
-     "fecha": "2026-11-25T08:44:58+00:00",
-     "precio": 963.0
-    },
-    {
-     "fecha": "2026-11-25T21:47:17+00:00",
-     "precio": 963.0
-    },
-    {
-     "fecha": "2026-11-26T08:31:09+00:00",
-     "precio": 963.0
-    },
-    {
-     "fecha": "2026-11-26T21:40:36+00:00",
-     "precio": 927.0
-    },
-    {
-     "fecha": "2026-11-27T08:44:46+00:00",
-     "precio": 927.0
-    },
-    {
-     "fecha": "2026-11-27T21:24:36+00:00",
-     "precio": 927.0
-    },
-    {
-     "fecha": "2026-11-28T07:57:48+00:00",
-     "precio": 927.0
-    },
-    {
-     "fecha": "2026-11-28T20:14:26+00:00",
-     "precio": 748.0
-    },
-    {
-     "fecha": "2026-11-29T07:38:26+00:00",
-     "precio": 748.0
-    },
-    {
-     "fecha": "2026-11-29T20:39:32+00:00",
-     "precio": 748.0
-    },
-    {
-     "fecha": "2026-11-30T08:36:46+00:00",
-     "precio": 748.0
-    },
-    {
-     "fecha": "2026-12-01T02:25:46+00:00",
-     "precio": 748.0
-    },
-    {
-     "fecha": "2026-12-02T02:52:41+00:00",
-     "precio": 748.0
-    },
-    {
-     "fecha": "2026-12-03T07:40:55+00:00",
-     "precio": 748.0
-    },
-    {
-     "fecha": "2026-12-04T07:59:58+00:00",
-     "precio": 748.0
-    },
-    {
-     "fecha": "2026-12-04T20:56:48+00:00",
-     "precio": 740.0
-    },
-    {
-     "fecha": "2026-12-05T07:57:44+00:00",
-     "precio": 745.0
-    },
-    {
-     "fecha": "2026-12-08T02:13:32+00:00",
-     "precio": 989.0
-    },
-    {
-     "fecha": "2026-12-08T18:41:07+00:00",
-     "precio": 989.0
-    },
-    {
-     "fecha": "2026-12-09T11:36:45+00:00",
-     "precio": 989.0
+     "fecha": "2026-12-10T03:15:02+00:00",
+     "precio": 971.0
     }
    ]
   },
@@ -8578,6 +8744,10 @@
     },
     {
      "fecha": "2026-12-09T11:36:45+00:00",
+     "precio": 991.0
+    },
+    {
+     "fecha": "2026-12-10T03:15:02+00:00",
      "precio": 991.0
     }
    ]
@@ -9011,6 +9181,90 @@
          "llegada": "2027-01-01T20:49:00-05:00",
          "escalas": 2,
          "aerolinea": "E9",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAD"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "CUN",
+     "total": 940.0,
+     "ida": "2026-12-28",
+     "vuelta": "2027-01-16",
+     "noches": 19,
+     "hub": "MAD",
+     "billetes": [
+      {
+       "descripcion": "MAD ⇄ CUN",
+       "precio": 940.0,
+       "enlace": "https://www.aviasales.com/search/MAD2812CUN15011?t=UA17984556001798563300002155MADIADCUN18000486001800172800001710CUNYYZYULMAD_c9c90e67a57ba1ae29ca0415fed24fb8_83994&search_date=09122026&expected_price_uuid=01a25cd2-9545-8031-21ad-8602dc9d51d3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YUl2HJmJ9PJxosznd9uGrg&expected_price_source=share&expected_price_currency=eur&expected_price=940",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20CUN%20on%202026-12-28%20through%202027-01-15",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "CUN",
+         "salida": "2026-12-28T11:00:00+01:00",
+         "llegada": "2026-12-28T23:54:00+01:00",
+         "escalas": 1,
+         "aerolinea": "UA",
+         "vuelo": "261"
+        },
+        {
+         "de": "CUN",
+         "a": "MAD",
+         "salida": "2027-01-15T21:30:00-05:00",
+         "llegada": "2027-01-16T10:00:00-05:00",
+         "escalas": 2,
+         "aerolinea": "UA",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAD"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "CUN",
+     "total": 960.0,
+     "ida": "2026-12-22",
+     "vuelta": "2027-01-06",
+     "noches": 15,
+     "hub": "MAD",
+     "billetes": [
+      {
+       "descripcion": "MAD ⇄ CUN",
+       "precio": 960.0,
+       "enlace": "https://www.aviasales.com/search/MAD2212CUN06011?t=2W17979498001797967200000650MADCUN17992152601799298000001019CUNMEXGDLMAD_4afe291c75f6690fb48f0c5052106c10_85853&search_date=09122026&expected_price_uuid=01a25cd3-78bb-8031-6bc6-00981e79e2a7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ame9yXVRFRvLtPDbUhwhfQ&expected_price_source=share&expected_price_currency=eur&expected_price=960",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20CUN%20on%202026-12-22%20through%202027-01-06",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "CUN",
+         "salida": "2026-12-22T14:30:00+01:00",
+         "llegada": "2026-12-23T01:20:00+01:00",
+         "escalas": 0,
+         "aerolinea": "2W",
+         "vuelo": "2501"
+        },
+        {
+         "de": "CUN",
+         "a": "MAD",
+         "salida": "2027-01-06T06:01:00-05:00",
+         "llegada": "2027-01-06T20:49:00-05:00",
+         "escalas": 2,
+         "aerolinea": "2W",
          "vuelo": ""
         }
        ]
