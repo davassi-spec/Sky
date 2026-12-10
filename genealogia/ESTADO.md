@@ -28,3 +28,18 @@ Hecho: leídos el estudio de Barceló sobre los protocolos de Aulí y la edició
 - **Torre-saura (ats.datalib.es):** responde 429 (nginx limita las peticiones desde esta IP) en `/`, `/index.php/curniola`. Un solo reintento tras unos minutos dio lo mismo. Sin acceso; no es ausencia de documentos. Pendiente: probar desde Chrome o más tarde.
 - **PARES (búsqueda GET `.../catalogo/find?texto=`):** consultas «Rosselló Mallorca 1528», «Rosselló privilegio», «Rosselló Mallorca privilegio caballería», «Rosselló 1327 Mallorca». Sin ficha del privilegio de 1528 ni del antepasado de 1327. Único resultado cercano descartado: ACA, GENERALITAT, Serie V, 260, 19 (privilegio de 1519 a la familia Oms; no es Rosselló). Los filtros de fecha de la URL no funcionaron. Los privilegios de Cancillería suelen estar descritos por serie/registro, no por beneficiario. Pendiente: buscar por registro (Cancillería, Registros) y por «Rossello» sin tilde, desde Chrome.
 - **Verídich manifest / Marc Olives Totxó:** sigue sin aparecer en abierto.
+
+## Actualización 2026-12-10 (informe de Claude en Chrome integrado)
+- Informe copiado literalmente en `fuentes/2026-12-10_informe_claude_en_chrome.md`.
+- Nuevo `01_Antepasados_Maria_Sintes_Llufriu_fase3.csv`: igual que fase 2 (3.969 filas, Sosa intactos) + 3 columnas `fase3_*` en 52 posiciones. Detalle en `cambios_fase3.csv`. Ninguna persona ni filiación nueva.
+- `hallazgos_fase3.csv` F3-08 a F3-19; `hipotesis_fase3.csv` H3-01 a H3-05.
+- Bodas de Ciutadella confirmadas en índice (B): ff. 7v, 17v, 34v, 51, 85, 93v, 98v, 113v. Filiaciones siguen en C.
+- Discrepancias a revisar en original: f. 7v (1569 vs 1570); f. 113v (CSV 1607 vs índice 1606); Sintes × Huguet (CSV Antoni × Magdalena; índice 1566 Francesc × Benita).
+- Clave Llufriu antes de 1558: licencias ADM de Pollença 1525 (Cristòfol × Catalina Cànaves), 1533 (Bartomeu fill de Bartomeu × Joana Cànaves), 1536, 1538, y 1529 Bartomeu Llofriu «mercader, de Menorca».
+- Bernat Sintes × Francesquina: sin acta en el índice (D). Su filiación de Joan y Àgueda sigue en C.
+- Aclaración: el informe de Chrome dice que no hay eslabón entre María y el siglo XVI porque no tenía el CSV. La cadena Sosa existe en el árbol heredado (Sosa 1 → … → 1672 Joan Sintes 1598 → 3344 Bernat), pero sus eslabones del s. XVII aún no están cotejados en originales.
+
+### Siguiente
+1. Pedir al ADMe (Menorca) copia de Ciutadella L1 ff. 7v, 17v, 34v, 51, 85 (¿nombran padres?).
+2. ARM: A-166 f. 93 y A-168 f. 89v; testamentos de Aulí (A-158–A-174) buscando a Cristòfol Llofriu.
+3. Torre-saura: volver a probar; Danús ya hecho.
