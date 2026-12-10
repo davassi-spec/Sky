@@ -23,3 +23,8 @@ Hecho: leídos el estudio de Barceló sobre los protocolos de Aulí y la edició
 - Llufriu en Pollença antes de 1558: Joan (1484), Bartomeu «del Madraba» (A-166 f. 93, 1523), Francesc «Matabous» (A-168 f. 89v, 1532). Folios nuevos a pedir. No demuestran parentesco (E/D).
 - Buscador del Archivo Diocesano de Mallorca (matrimonios.php) NO consultado: la consulta fue interrumpida por el usuario; pendiente (hacerla desde Chrome).
 - «Verídich manifest…» y «Marc Olives Totxó»: sin resultados en buscador web. Pendiente Torre-saura (ATS responde 429).
+
+## Actualización 2026-12-10 (Torre-saura y PARES)
+- **Torre-saura (ats.datalib.es):** responde 429 (nginx limita las peticiones desde esta IP) en `/`, `/index.php/curniola`. Un solo reintento tras unos minutos dio lo mismo. Sin acceso; no es ausencia de documentos. Pendiente: probar desde Chrome o más tarde.
+- **PARES (búsqueda GET `.../catalogo/find?texto=`):** consultas «Rosselló Mallorca 1528», «Rosselló privilegio», «Rosselló Mallorca privilegio caballería», «Rosselló 1327 Mallorca». Sin ficha del privilegio de 1528 ni del antepasado de 1327. Único resultado cercano descartado: ACA, GENERALITAT, Serie V, 260, 19 (privilegio de 1519 a la familia Oms; no es Rosselló). Los filtros de fecha de la URL no funcionaron. Los privilegios de Cancillería suelen estar descritos por serie/registro, no por beneficiario. Pendiente: buscar por registro (Cancillería, Registros) y por «Rossello» sin tilde, desde Chrome.
+- **Verídich manifest / Marc Olives Totxó:** sigue sin aparecer en abierto.
