@@ -1,54 +1,10 @@
 {
  "estado": {
   "mes": "2026-12",
-  "usadas_mes": 31,
-  "siguiente": 85
+  "usadas_mes": 33,
+  "siguiente": 87
  },
  "resultados": {
-  "CTG|2026-12-19|2027-01-08": {
-   "fecha": "2026-12-01T02:25:46+00:00",
-   "opcion": {
-    "tipo": "directo",
-    "fuente": "Google Flights",
-    "destino": "CTG",
-    "total": 3415.0,
-    "ida": "2026-12-19",
-    "vuelta": "2027-01-08",
-    "noches": 20,
-    "hub": null,
-    "billetes": [
-     {
-      "descripcion": "MAH ⇄ CTG (Google Flights)",
-      "precio": 3415.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDQ1RHGh4SCjIwMjctMDEtMDhqBwgBEgNDVEdyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "CTG",
-        "salida": "2026-12-19T07:00:00",
-        "llegada": "2026-12-19T22:20:00",
-        "escalas": 2,
-        "aerolinea": "Avianca / Iberia",
-        "vuelo": "IB 1042"
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Escalas a la ida: MAD (3 h), BOG (4 h). Mismo billete: si pierdes una conexión te recolocan.",
-     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
-    ],
-    "insights": {
-     "lowest_price": 3415,
-     "price_level": "high",
-     "typical_price_range": [
-      1250,
-      2300
-     ]
-    }
-   }
-  },
   "LIR|2026-12-19|2027-01-08": {
    "fecha": "2026-12-02T02:52:41+00:00",
    "opcion": {
@@ -1594,6 +1550,94 @@
      "typical_price_range": [
       1500,
       3050
+     ]
+    }
+   }
+  },
+  "FLN|2026-12-19|2027-01-08": {
+   "fecha": "2026-12-11T15:18:41+00:00",
+   "opcion": {
+    "tipo": "directo",
+    "fuente": "Google Flights",
+    "destino": "FLN",
+    "total": 4007.0,
+    "ida": "2026-12-19",
+    "vuelta": "2027-01-08",
+    "noches": 20,
+    "hub": null,
+    "billetes": [
+     {
+      "descripcion": "MAH ⇄ FLN (Google Flights)",
+      "precio": 4007.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDRkxOGh4SCjIwMjctMDEtMDhqBwgBEgNGTE5yBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
+      "segmentos": [
+       {
+        "de": "MAH",
+        "a": "FLN",
+        "salida": "2026-12-19T07:00:00",
+        "llegada": "2026-12-20T07:55:00",
+        "escalas": 2,
+        "aerolinea": "Iberia / LATAM",
+        "vuelo": "IB 1042"
+       }
+      ]
+     }
+    ],
+    "avisos": [
+     "Escalas a la ida: MAD (3 h), GRU (11 h). Mismo billete: si pierdes una conexión te recolocan.",
+     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
+    ],
+    "insights": {
+     "lowest_price": 4007,
+     "price_level": "high",
+     "typical_price_range": [
+      1450,
+      3300
+     ]
+    }
+   }
+  },
+  "MVD|2026-12-19|2027-01-08": {
+   "fecha": "2026-12-11T15:18:41+00:00",
+   "opcion": {
+    "tipo": "directo",
+    "fuente": "Google Flights",
+    "destino": "MVD",
+    "total": 3507.0,
+    "ida": "2026-12-19",
+    "vuelta": "2027-01-08",
+    "noches": 20,
+    "hub": null,
+    "billetes": [
+     {
+      "descripcion": "MAH ⇄ MVD (Google Flights)",
+      "precio": 3507.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDTVZEGh4SCjIwMjctMDEtMDhqBwgBEgNNVkRyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
+      "segmentos": [
+       {
+        "de": "MAH",
+        "a": "MVD",
+        "salida": "2026-12-19T21:15:00",
+        "llegada": "2026-12-21T01:25:00",
+        "escalas": 2,
+        "aerolinea": "Iberia / LATAM",
+        "vuelo": "IB 1044"
+       }
+      ]
+     }
+    ],
+    "avisos": [
+     "Escalas a la ida: MAD (15 h), GRU (2 h). Mismo billete: si pierdes una conexión te recolocan.",
+     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
+    ],
+    "insights": {
+     "lowest_price": 3507,
+     "price_level": "high",
+     "typical_price_range": [
+      1400,
+      2250
      ]
     }
    }
