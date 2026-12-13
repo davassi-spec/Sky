@@ -1,8 +1,8 @@
 {
  "estado": {
   "mes": "2026-12",
-  "usadas_mes": 35,
-  "siguiente": 89
+  "usadas_mes": 38,
+  "siguiente": 92
  },
  "resultados": {
   "HAV|2026-12-19|2027-01-08": {
@@ -1638,6 +1638,94 @@
      "typical_price_range": [
       1050,
       2050
+     ]
+    }
+   }
+  },
+  "MLE|2026-12-19|2027-01-08": {
+   "fecha": "2026-12-13T04:36:29+00:00",
+   "opcion": {
+    "tipo": "directo",
+    "fuente": "Google Flights",
+    "destino": "MLE",
+    "total": 2038.0,
+    "ida": "2026-12-19",
+    "vuelta": "2027-01-08",
+    "noches": 20,
+    "hub": null,
+    "billetes": [
+     {
+      "descripcion": "MAH ⇄ MLE (Google Flights)",
+      "precio": 2038.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDTUxFGh4SCjIwMjctMDEtMDhqBwgBEgNNTEVyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
+      "segmentos": [
+       {
+        "de": "MAH",
+        "a": "MLE",
+        "salida": "2026-12-19T08:10:00",
+        "llegada": "2026-12-20T07:50:00",
+        "escalas": 2,
+        "aerolinea": "Qatar Airways / Vueling",
+        "vuelo": "VY 3601"
+       }
+      ]
+     }
+    ],
+    "avisos": [
+     "Escalas a la ida: BCN (6 h), DOH (1 h). Mismo billete: si pierdes una conexión te recolocan.",
+     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
+    ],
+    "insights": {
+     "lowest_price": 2038,
+     "price_level": "high",
+     "typical_price_range": [
+      970,
+      1650
+     ]
+    }
+   }
+  },
+  "BZE|2026-12-19|2027-01-08": {
+   "fecha": "2026-12-13T04:36:29+00:00",
+   "opcion": {
+    "tipo": "directo",
+    "fuente": "Google Flights",
+    "destino": "BZE",
+    "total": 3856.0,
+    "ida": "2026-12-19",
+    "vuelta": "2027-01-08",
+    "noches": 20,
+    "hub": null,
+    "billetes": [
+     {
+      "descripcion": "MAH ⇄ BZE (Google Flights)",
+      "precio": 3856.0,
+      "enlace": "",
+      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDQlpFGh4SCjIwMjctMDEtMDhqBwgBEgNCWkVyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
+      "segmentos": [
+       {
+        "de": "MAH",
+        "a": "BZE",
+        "salida": "2026-12-19T07:00:00",
+        "llegada": "2026-12-20T11:43:00",
+        "escalas": 2,
+        "aerolinea": "American / Iberia",
+        "vuelo": "IB 1042"
+       }
+      ]
+     }
+    ],
+    "avisos": [
+     "Escalas a la ida: MAD (4 h), CLT (17 h). Mismo billete: si pierdes una conexión te recolocan.",
+     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
+    ],
+    "insights": {
+     "lowest_price": 3856,
+     "price_level": "typical",
+     "typical_price_range": [
+      1400,
+      4550
      ]
     }
    }
