@@ -1,54 +1,10 @@
 {
  "estado": {
   "mes": "2026-12",
-  "usadas_mes": 47,
-  "siguiente": 101
+  "usadas_mes": 49,
+  "siguiente": 103
  },
  "resultados": {
-  "REC|2026-12-19|2027-01-08": {
-   "fecha": "2026-12-06T20:39:26+00:00",
-   "opcion": {
-    "tipo": "directo",
-    "fuente": "Google Flights",
-    "destino": "REC",
-    "total": 2066.0,
-    "ida": "2026-12-19",
-    "vuelta": "2027-01-08",
-    "noches": 20,
-    "hub": null,
-    "billetes": [
-     {
-      "descripcion": "MAH ⇄ REC (Google Flights)",
-      "precio": 2066.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDUkVDGh4SCjIwMjctMDEtMDhqBwgBEgNSRUNyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "REC",
-        "salida": "2026-12-19T07:00:00",
-        "llegada": "2026-12-19T16:45:00",
-        "escalas": 1,
-        "aerolinea": "Iberia",
-        "vuelo": "IB 1042"
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Escalas a la ida: MAD (3 h). Mismo billete: si pierdes una conexión te recolocan.",
-     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
-    ],
-    "insights": {
-     "lowest_price": 2066,
-     "price_level": "high",
-     "typical_price_range": [
-      1150,
-      1900
-     ]
-    }
-   }
-  },
   "PQC|2026-12-19|2027-01-08": {
    "fecha": "2026-12-07T08:27:32+00:00",
    "opcion": {
