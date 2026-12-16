@@ -1,98 +1,10 @@
 {
  "estado": {
   "mes": "2026-12",
-  "usadas_mes": 45,
-  "siguiente": 99
+  "usadas_mes": 47,
+  "siguiente": 101
  },
  "resultados": {
-  "LGK|2026-12-19|2027-01-08": {
-   "fecha": "2026-12-05T20:38:33+00:00",
-   "opcion": {
-    "tipo": "directo",
-    "fuente": "Google Flights",
-    "destino": "LGK",
-    "total": 5958.0,
-    "ida": "2026-12-19",
-    "vuelta": "2027-01-08",
-    "noches": 20,
-    "hub": null,
-    "billetes": [
-     {
-      "descripcion": "MAH ⇄ LGK (Google Flights)",
-      "precio": 5958.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDTEdLGh4SCjIwMjctMDEtMDhqBwgBEgNMR0tyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "LGK",
-        "salida": "2026-12-19T08:10:00",
-        "llegada": "2026-12-20T17:45:00",
-        "escalas": 3,
-        "aerolinea": "Malaysia Airlines / Qatar Airways / Vueling",
-        "vuelo": "VY 3601"
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Escalas a la ida: BCN (6 h), DOH (2 h), KUL (2 h). Mismo billete: si pierdes una conexión te recolocan.",
-     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
-    ],
-    "insights": {
-     "lowest_price": 5958,
-     "price_level": "high",
-     "typical_price_range": [
-      1100,
-      1850
-     ]
-    }
-   }
-  },
-  "GIG|2026-12-19|2027-01-08": {
-   "fecha": "2026-12-06T07:44:08+00:00",
-   "opcion": {
-    "tipo": "directo",
-    "fuente": "Google Flights",
-    "destino": "GIG",
-    "total": 3124.0,
-    "ida": "2026-12-19",
-    "vuelta": "2027-01-08",
-    "noches": 20,
-    "hub": null,
-    "billetes": [
-     {
-      "descripcion": "MAH ⇄ GIG (Google Flights)",
-      "precio": 3124.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDR0lHGh4SCjIwMjctMDEtMDhqBwgBEgNHSUdyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "GIG",
-        "salida": "2026-12-19T21:15:00",
-        "llegada": "2026-12-20T18:50:00",
-        "escalas": 2,
-        "aerolinea": "Gol / Iberia",
-        "vuelo": "IB 1044"
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Escalas a la ida: MAD (1 h), GRU (10 h). Mismo billete: si pierdes una conexión te recolocan.",
-     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
-    ],
-    "insights": {
-     "lowest_price": 3124,
-     "price_level": "high",
-     "typical_price_range": [
-      1200,
-      1850
-     ]
-    }
-   }
-  },
   "REC|2026-12-19|2027-01-08": {
    "fecha": "2026-12-06T20:39:26+00:00",
    "opcion": {
