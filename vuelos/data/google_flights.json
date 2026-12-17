@@ -1,91 +1,10 @@
 {
  "estado": {
   "mes": "2026-12",
-  "usadas_mes": 50,
-  "siguiente": 104
+  "usadas_mes": 51,
+  "siguiente": 105
  },
  "resultados": {
-  "PQC|2026-12-19|2027-01-08": {
-   "fecha": "2026-12-07T08:27:32+00:00",
-   "opcion": {
-    "tipo": "directo",
-    "fuente": "Google Flights",
-    "destino": "PQC",
-    "total": 3434.0,
-    "ida": "2026-12-19",
-    "vuelta": "2027-01-08",
-    "noches": 20,
-    "hub": null,
-    "billetes": [
-     {
-      "descripcion": "MAH ⇄ PQC (Google Flights)",
-      "precio": 3434.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDUFFDGh4SCjIwMjctMDEtMDhqBwgBEgNQUUNyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "PQC",
-        "salida": "2026-12-19T21:15:00",
-        "llegada": "2026-12-21T11:25:00",
-        "escalas": 3,
-        "aerolinea": "Iberia / Qatar Airways / Vietnam Airlines",
-        "vuelo": "IB 1044"
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Escalas a la ida: MAD (9 h), DOH (3 h), SGN (3 h). Mismo billete: si pierdes una conexión te recolocan.",
-     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
-    ],
-    "insights": {}
-   }
-  },
-  "SMR|2026-12-19|2027-01-08": {
-   "fecha": "2026-12-07T08:27:32+00:00",
-   "opcion": {
-    "tipo": "directo",
-    "fuente": "Google Flights",
-    "destino": "SMR",
-    "total": 3669.0,
-    "ida": "2026-12-19",
-    "vuelta": "2027-01-08",
-    "noches": 20,
-    "hub": null,
-    "billetes": [
-     {
-      "descripcion": "MAH ⇄ SMR (Google Flights)",
-      "precio": 3669.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDU01SGh4SCjIwMjctMDEtMDhqBwgBEgNTTVJyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "SMR",
-        "salida": "2026-12-19T21:15:00",
-        "llegada": "2026-12-20T08:20:00",
-        "escalas": 2,
-        "aerolinea": "Iberia / LATAM",
-        "vuelo": "IB 1044"
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Escalas a la ida: MAD (1 h), BOG (2 h). Mismo billete: si pierdes una conexión te recolocan.",
-     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
-    ],
-    "insights": {
-     "lowest_price": 3669,
-     "price_level": "high",
-     "typical_price_range": [
-      1350,
-      2450
-     ]
-    }
-   }
-  },
   "SSA|2026-12-19|2027-01-08": {
    "fecha": "2026-12-08T02:13:32+00:00",
    "opcion": {
