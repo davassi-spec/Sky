@@ -1,98 +1,10 @@
 {
  "estado": {
   "mes": "2026-12",
-  "usadas_mes": 54,
-  "siguiente": 108
+  "usadas_mes": 55,
+  "siguiente": 109
  },
  "resultados": {
-  "NAT|2026-12-19|2027-01-08": {
-   "fecha": "2026-12-08T18:41:07+00:00",
-   "opcion": {
-    "tipo": "directo",
-    "fuente": "Google Flights",
-    "destino": "NAT",
-    "total": 3191.0,
-    "ida": "2026-12-19",
-    "vuelta": "2027-01-08",
-    "noches": 20,
-    "hub": null,
-    "billetes": [
-     {
-      "descripcion": "MAH ⇄ NAT (Google Flights)",
-      "precio": 3191.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDTkFUGh4SCjIwMjctMDEtMDhqBwgBEgNOQVRyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "NAT",
-        "salida": "2026-12-19T13:45:00",
-        "llegada": "2026-12-20T15:20:00",
-        "escalas": 2,
-        "aerolinea": "Iberia / LATAM",
-        "vuelo": "IB 1040"
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Escalas a la ida: MAD (1 h), FOR (17 h). Mismo billete: si pierdes una conexión te recolocan.",
-     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
-    ],
-    "insights": {
-     "lowest_price": 3191,
-     "price_level": "high",
-     "typical_price_range": [
-      1450,
-      2350
-     ]
-    }
-   }
-  },
-  "SAI|2026-12-19|2027-01-08": {
-   "fecha": "2026-12-08T18:41:07+00:00",
-   "opcion": {
-    "tipo": "directo",
-    "fuente": "Google Flights",
-    "destino": "SAI",
-    "total": 3629.0,
-    "ida": "2026-12-19",
-    "vuelta": "2027-01-08",
-    "noches": 20,
-    "hub": null,
-    "billetes": [
-     {
-      "descripcion": "MAH ⇄ SAI (Google Flights)",
-      "precio": 3629.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDU0FJGh4SCjIwMjctMDEtMDhqBwgBEgNTQUlyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "SAI",
-        "salida": "2026-12-19T08:10:00",
-        "llegada": "2026-12-20T18:45:00",
-        "escalas": 3,
-        "aerolinea": "Bangkok Airways / Qatar Airways / Vueling",
-        "vuelo": "VY 3601"
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Escalas a la ida: BCN (6 h), DOH (1 h), BKK (5 h). Mismo billete: si pierdes una conexión te recolocan.",
-     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
-    ],
-    "insights": {
-     "lowest_price": 3629,
-     "price_level": "high",
-     "typical_price_range": [
-      1200,
-      2300
-     ]
-    }
-   }
-  },
   "SJD|2026-12-19|2027-01-08": {
    "fecha": "2026-12-09T11:36:45+00:00",
    "opcion": {
