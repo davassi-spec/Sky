@@ -1,54 +1,10 @@
 {
  "estado": {
   "mes": "2026-12",
-  "usadas_mes": 56,
-  "siguiente": 110
+  "usadas_mes": 57,
+  "siguiente": 111
  },
  "resultados": {
-  "SJD|2026-12-19|2027-01-08": {
-   "fecha": "2026-12-09T11:36:45+00:00",
-   "opcion": {
-    "tipo": "directo",
-    "fuente": "Google Flights",
-    "destino": "SJD",
-    "total": 2634.0,
-    "ida": "2026-12-19",
-    "vuelta": "2027-01-08",
-    "noches": 20,
-    "hub": null,
-    "billetes": [
-     {
-      "descripcion": "MAH ⇄ SJD (Google Flights)",
-      "precio": 2634.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?hl=es&gl=es&curr=EUR&tfs=CBwQAhoeEgoyMDI2LTEyLTE5agcIARIDTUFIcgcIARIDU0pEGh4SCjIwMjctMDEtMDhqBwgBEgNTSkRyBwgBEgNNQUhAAUgBcAGYAQE&tfu=EgIIAQ",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "SJD",
-        "salida": "2026-12-19T07:00:00",
-        "llegada": "2026-12-20T12:05:00",
-        "escalas": 2,
-        "aerolinea": "American / Iberia",
-        "vuelo": "IB 1042"
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Escalas a la ida: MAD (4 h), CLT (17 h). Mismo billete: si pierdes una conexión te recolocan.",
-     "Precio de Google Flights para estas fechas exactas; la vuelta se elige al reservar."
-    ],
-    "insights": {
-     "lowest_price": 2634,
-     "price_level": "high",
-     "typical_price_range": [
-      1400,
-      2300
-     ]
-    }
-   }
-  },
   "EZE|2026-12-19|2027-01-08": {
    "fecha": "2026-12-10T03:15:02+00:00",
    "opcion": {
