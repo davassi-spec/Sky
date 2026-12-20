@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T21:26:17+00:00",
+ "generado": "2026-12-20T05:13:21+00:00",
  "fuente": "Travelpayouts / Aviasales (precios en caché de búsquedas recientes)",
  "config": {
   "origen": "MAH",
@@ -28,7 +28,7 @@
  },
  "llamadas_api": 478,
  "errores": [
-  "Google Flights MNL 2026-12-05: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}"
+  "Google Flights KBV 2026-12-05: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}"
  ],
  "fuentes": [
   "Aviasales",
@@ -36,14 +36,14 @@
  ],
  "google_flights": {
   "mes": "2026-12",
-  "usadas_mes": 58
+  "usadas_mes": 59
  },
  "diagnostico": {
-  "registros_api": 1817,
-  "consultas_con_datos": 205,
+  "registros_api": 1811,
+  "consultas_con_datos": 204,
   "descartes": {
-   "hub: fechas fuera de ventana": 77,
-   "por encima del presupuesto": 1658
+   "hub: fechas fuera de ventana": 78,
+   "por encima del presupuesto": 1650
   },
   "muestras": [
    {
@@ -869,6 +869,10 @@
     },
     {
      "fecha": "2026-12-19T21:26:17+00:00",
+     "precio": 865.0
+    },
+    {
+     "fecha": "2026-12-20T05:13:21+00:00",
      "precio": 865.0
     }
    ]
@@ -1733,6 +1737,10 @@
     {
      "fecha": "2026-12-19T21:26:17+00:00",
      "precio": 918.0
+    },
+    {
+     "fecha": "2026-12-20T05:13:21+00:00",
+     "precio": 918.0
     }
    ]
   },
@@ -2445,6 +2453,48 @@
     {
      "tipo": "desde_hub",
      "destino": "MLE",
+     "total": 848.0,
+     "ida": "2026-12-31",
+     "vuelta": "2027-01-11",
+     "noches": 11,
+     "hub": "MAD",
+     "billetes": [
+      {
+       "descripcion": "MAD ⇄ MLE",
+       "precio": 848.0,
+       "enlace": "https://www.aviasales.com/search/MAD3112MLE10011?t=PC17987208001798874700002325MADSAWDMMAUHMLE17996175001799754000002515MLEAUHSAWMAD_9f4123160d3d9ff2a16c20307b5d57c7_75260&search_date=19122026&expected_price_uuid=01a2903e-53fd-8030-a544-ff94e5513129&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aqB5ELJu1U6hOsX3-JNPog&expected_price_source=share&expected_price_currency=eur&expected_price=848",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20MLE%20on%202026-12-31%20through%202027-01-10",
+       "segmentos": [
+        {
+         "de": "MAD",
+         "a": "MLE",
+         "salida": "2026-12-31T12:40:00+01:00",
+         "llegada": "2027-01-01T02:05:00+01:00",
+         "escalas": 3,
+         "aerolinea": "PC",
+         "vuelo": "1100"
+        },
+        {
+         "de": "MLE",
+         "a": "MAD",
+         "salida": "2027-01-10T21:45:00+05:00",
+         "llegada": "2027-01-11T11:10:00+05:00",
+         "escalas": 2,
+         "aerolinea": "PC",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAD"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "MLE",
      "total": 864.0,
      "ida": "2026-12-30",
      "vuelta": "2027-01-11",
@@ -2728,6 +2778,10 @@
     },
     {
      "fecha": "2026-12-19T21:26:17+00:00",
+     "precio": 918.0
+    },
+    {
+     "fecha": "2026-12-20T05:13:21+00:00",
      "precio": 918.0
     }
    ]
@@ -3849,6 +3903,10 @@
     {
      "fecha": "2026-12-19T21:26:17+00:00",
      "precio": 930.0
+    },
+    {
+     "fecha": "2026-12-20T05:13:21+00:00",
+     "precio": 930.0
     }
    ]
   },
@@ -4474,6 +4532,10 @@
     },
     {
      "fecha": "2026-12-19T21:26:17+00:00",
+     "precio": 953.0
+    },
+    {
+     "fecha": "2026-12-20T05:13:21+00:00",
      "precio": 953.0
     }
    ]
@@ -5218,6 +5280,10 @@
     {
      "fecha": "2026-12-19T21:26:17+00:00",
      "precio": 963.0
+    },
+    {
+     "fecha": "2026-12-20T05:13:21+00:00",
+     "precio": 963.0
     }
    ]
   },
@@ -5885,34 +5951,34 @@
     {
      "tipo": "desde_hub",
      "destino": "HKT",
-     "total": 963.0,
+     "total": 943.0,
      "ida": "2026-12-29",
-     "vuelta": "2027-01-10",
-     "noches": 12,
+     "vuelta": "2027-01-11",
+     "noches": 13,
      "hub": "MAD",
      "billetes": [
       {
        "descripcion": "MAD ⇄ HKT",
-       "precio": 963.0,
-       "enlace": "https://www.aviasales.com/search/MAD2912HKT09011?t=CA17985405001798761300003320MADATHBAHBKKHKT17995323001799673300002710HKTDMKBKKTFUMXPBGYMAD_351dbce336e34409f94b4a15a1db0999_86163&search_date=14122026&expected_price_uuid=01a276e2-8314-8030-ed19-2b4cae35e525&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y16ClBSGjDnTkXc9KASGhA&expected_price_source=share&expected_price_currency=eur&expected_price=963",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20HKT%20on%202026-12-29%20through%202027-01-09",
+       "precio": 943.0,
+       "enlace": "https://www.aviasales.com/search/MAD2912HKT10011?t=SV17985579001798669800001505MADJEDHKT17995980001799673900001625HKTJEDMAD_197769455ae238193b0783fe48d7c1aa_83734&search_date=19122026&expected_price_uuid=01a290ba-c758-8030-6b74-9dd698d97a7d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=d4vTh_T1XhuesF-8mp63UQ&expected_price_source=share&expected_price_currency=eur&expected_price=943",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20HKT%20on%202026-12-29%20through%202027-01-10",
        "segmentos": [
         {
          "de": "MAD",
          "a": "HKT",
-         "salida": "2026-12-29T10:35:00+01:00",
-         "llegada": "2026-12-30T02:40:00+01:00",
-         "escalas": 3,
-         "aerolinea": "IB",
-         "vuelo": "5174"
+         "salida": "2026-12-29T15:25:00+01:00",
+         "llegada": "2026-12-30T05:05:00+01:00",
+         "escalas": 1,
+         "aerolinea": "SV",
+         "vuelo": "220"
         },
         {
          "de": "HKT",
          "a": "MAD",
-         "salida": "2027-01-09T22:05:00+07:00",
-         "llegada": "2027-01-10T16:40:00+07:00",
-         "escalas": 3,
-         "aerolinea": "IB",
+         "salida": "2027-01-10T16:20:00+07:00",
+         "llegada": "2027-01-11T08:20:00+07:00",
+         "escalas": 1,
+         "aerolinea": "SV",
          "vuelo": ""
         }
        ]
@@ -6168,6 +6234,10 @@
     },
     {
      "fecha": "2026-12-19T21:26:17+00:00",
+     "precio": 977.0
+    },
+    {
+     "fecha": "2026-12-20T05:13:21+00:00",
      "precio": 977.0
     }
    ]
@@ -6920,6 +6990,10 @@
     {
      "fecha": "2026-12-19T21:26:17+00:00",
      "precio": 978.0
+    },
+    {
+     "fecha": "2026-12-20T05:13:21+00:00",
+     "precio": 978.0
     }
    ]
   },
@@ -7213,6 +7287,10 @@
     },
     {
      "fecha": "2026-12-19T21:26:17+00:00",
+     "precio": 989.0
+    },
+    {
+     "fecha": "2026-12-20T05:13:21+00:00",
      "precio": 989.0
     }
    ]
@@ -7593,6 +7671,10 @@
     },
     {
      "fecha": "2026-12-19T21:26:17+00:00",
+     "precio": 996.0
+    },
+    {
+     "fecha": "2026-12-20T05:13:21+00:00",
      "precio": 996.0
     }
    ]
@@ -8057,6 +8139,10 @@
     },
     {
      "fecha": "2026-12-19T21:26:17+00:00",
+     "precio": 1000.0
+    },
+    {
+     "fecha": "2026-12-20T05:13:21+00:00",
      "precio": 1000.0
     }
    ]
