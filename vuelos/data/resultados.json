@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T23:09:05+00:00",
+ "generado": "2026-12-24T06:17:49+00:00",
  "fuente": "Travelpayouts / Aviasales (precios en caché de búsquedas recientes)",
  "config": {
   "origen": "MAH",
@@ -28,7 +28,7 @@
  },
  "llamadas_api": 478,
  "errores": [
-  "Google Flights SJD 2026-12-05: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}"
+  "Google Flights CUR 2026-12-05: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}"
  ],
  "fuentes": [
   "Aviasales",
@@ -36,14 +36,14 @@
  ],
  "google_flights": {
   "mes": "2026-12",
-  "usadas_mes": 71
+  "usadas_mes": 72
  },
  "diagnostico": {
-  "registros_api": 1340,
-  "consultas_con_datos": 175,
+  "registros_api": 1319,
+  "consultas_con_datos": 173,
   "descartes": {
    "hub: fechas fuera de ventana": 72,
-   "por encima del presupuesto": 1207
+   "por encima del presupuesto": 1185
   },
   "muestras": [
    {
@@ -956,6 +956,10 @@
     {
      "fecha": "2026-12-23T23:09:05+00:00",
      "precio": 855.0
+    },
+    {
+     "fecha": "2026-12-24T06:17:49+00:00",
+     "precio": 855.0
     }
    ]
   },
@@ -1862,6 +1866,10 @@
     {
      "fecha": "2026-12-23T23:09:05+00:00",
      "precio": 895.0
+    },
+    {
+     "fecha": "2026-12-24T06:17:49+00:00",
+     "precio": 895.0
     }
    ]
   },
@@ -2441,6 +2449,10 @@
     },
     {
      "fecha": "2026-12-23T23:09:05+00:00",
+     "precio": 946.0
+    },
+    {
+     "fecha": "2026-12-24T06:17:49+00:00",
      "precio": 946.0
     }
    ]
@@ -3351,6 +3363,10 @@
     {
      "fecha": "2026-12-23T23:09:05+00:00",
      "precio": 961.0
+    },
+    {
+     "fecha": "2026-12-24T06:17:49+00:00",
+     "precio": 961.0
     }
    ]
   },
@@ -4221,6 +4237,10 @@
     {
      "fecha": "2026-12-23T23:09:05+00:00",
      "precio": 979.0
+    },
+    {
+     "fecha": "2026-12-24T06:17:49+00:00",
+     "precio": 979.0
     }
    ]
   },
@@ -4646,6 +4666,10 @@
     },
     {
      "fecha": "2026-12-23T23:09:05+00:00",
+     "precio": 984.0
+    },
+    {
+     "fecha": "2026-12-24T06:17:49+00:00",
      "precio": 984.0
     }
    ]
@@ -5447,6 +5471,10 @@
     {
      "fecha": "2026-12-23T23:09:05+00:00",
      "precio": 997.0
+    },
+    {
+     "fecha": "2026-12-24T06:17:49+00:00",
+     "precio": 997.0
     }
    ]
   },
@@ -5466,10 +5494,10 @@
    "mejor": {
     "tipo": "autoconexion",
     "destino": "DPS",
-    "total": 1000.0,
+    "total": 998.0,
     "ida": "2026-12-30",
-    "vuelta": "2027-01-30",
-    "noches": 31,
+    "vuelta": "2027-01-31",
+    "noches": 32,
     "hub": "BCN",
     "billetes": [
      {
@@ -5516,19 +5544,19 @@
       ]
      },
      {
-      "descripcion": "BCN → MAH (precio estimado: otros días del mes)",
-      "precio": 24.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20MAH%20on%202027-01-30%20one%20way",
+      "descripcion": "BCN → MAH",
+      "precio": 22.0,
+      "enlace": "https://www.aviasales.com/search/BCN3101MAH1?t=VY18013770001801380600000060BCNMAH_27c92a23f5f542476376d2d22140759c_1959&search_date=24122026&expected_price_uuid=01a2a5d4-4ee1-8031-69ac-407676fab13f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=UqKhwpLie-s5XpRkTT5lsA&expected_price_source=share&expected_price_currency=eur&expected_price=22",
+      "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20MAH%20on%202027-01-31%20one%20way",
       "segmentos": [
        {
         "de": "BCN",
         "a": "MAH",
-        "salida": "2027-01-30",
-        "llegada": "",
+        "salida": "2027-01-31T06:30:00+01:00",
+        "llegada": "2027-01-31T07:30:00+01:00",
         "escalas": 0,
-        "aerolinea": "",
-        "vuelo": ""
+        "aerolinea": "VY",
+        "vuelo": "3600"
        }
       ]
      }
@@ -5536,7 +5564,7 @@
     "avisos": [
      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
      "Ida: noche/espera larga en BCN (24 h).",
-     "Vuelo BCN → MAH: precio estimado (~24 €); búscalo para el 30/01, saliendo después de las 04:30.",
+     "Vuelta: noche/espera larga en BCN (30 h).",
      "Recoge y vuelve a facturar el equipaje en el hub."
     ],
     "fuente": "Aviasales",
@@ -5546,10 +5574,10 @@
     {
      "tipo": "autoconexion",
      "destino": "DPS",
-     "total": 1000.0,
+     "total": 998.0,
      "ida": "2026-12-30",
-     "vuelta": "2027-01-30",
-     "noches": 31,
+     "vuelta": "2027-01-31",
+     "noches": 32,
      "hub": "BCN",
      "billetes": [
       {
@@ -5596,19 +5624,19 @@
        ]
       },
       {
-       "descripcion": "BCN → MAH (precio estimado: otros días del mes)",
-       "precio": 24.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20MAH%20on%202027-01-30%20one%20way",
+       "descripcion": "BCN → MAH",
+       "precio": 22.0,
+       "enlace": "https://www.aviasales.com/search/BCN3101MAH1?t=VY18013770001801380600000060BCNMAH_27c92a23f5f542476376d2d22140759c_1959&search_date=24122026&expected_price_uuid=01a2a5d4-4ee1-8031-69ac-407676fab13f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=UqKhwpLie-s5XpRkTT5lsA&expected_price_source=share&expected_price_currency=eur&expected_price=22",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20MAH%20on%202027-01-31%20one%20way",
        "segmentos": [
         {
          "de": "BCN",
          "a": "MAH",
-         "salida": "2027-01-30",
-         "llegada": "",
+         "salida": "2027-01-31T06:30:00+01:00",
+         "llegada": "2027-01-31T07:30:00+01:00",
          "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
+         "aerolinea": "VY",
+         "vuelo": "3600"
         }
        ]
       }
@@ -5616,7 +5644,7 @@
      "avisos": [
       "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
       "Ida: noche/espera larga en BCN (24 h).",
-      "Vuelo BCN → MAH: precio estimado (~24 €); búscalo para el 30/01, saliendo después de las 04:30.",
+      "Vuelta: noche/espera larga en BCN (30 h).",
       "Recoge y vuelve a facturar el equipaje en el hub."
      ],
      "fuente": "Aviasales",
@@ -6079,6 +6107,10 @@
     {
      "fecha": "2026-12-23T23:09:05+00:00",
      "precio": 1000.0
+    },
+    {
+     "fecha": "2026-12-24T06:17:49+00:00",
+     "precio": 998.0
     }
    ]
   },
@@ -7026,48 +7058,6 @@
     {
      "tipo": "desde_hub",
      "destino": "PQC",
-     "total": 897.0,
-     "ida": "2026-12-28",
-     "vuelta": "2027-01-23",
-     "noches": 26,
-     "hub": "BCN",
-     "billetes": [
-      {
-       "descripcion": "BCN ⇄ PQC",
-       "precio": 897.0,
-       "enlace": "https://www.aviasales.com/search/BCN2812PQC22011?t=MU17984778001798671900002875BCNATHADDICNPQC18006072001800690000001740PQCHANPVGBCN_f095f7562ea3edefb63053bb265aa403_80628&search_date=17122026&expected_price_uuid=01a28235-a29c-8030-607a-adcf05fd3991&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Eu3tNSnNk_7OFlhs-LrPuA&expected_price_source=share&expected_price_currency=eur&expected_price=897",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20PQC%20on%202026-12-28%20through%202027-01-22",
-       "segmentos": [
-        {
-         "de": "BCN",
-         "a": "PQC",
-         "salida": "2026-12-28T17:10:00+01:00",
-         "llegada": "2026-12-29T18:30:00+01:00",
-         "escalas": 3,
-         "aerolinea": "VY",
-         "vuelo": "1068"
-        },
-        {
-         "de": "PQC",
-         "a": "BCN",
-         "salida": "2027-01-22T08:40:00+07:00",
-         "llegada": "2027-01-23T03:05:00+07:00",
-         "escalas": 2,
-         "aerolinea": "VY",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de BCN: el viaje desde Menorca hasta BCN va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "BCN"
-    },
-    {
-     "tipo": "desde_hub",
-     "destino": "PQC",
      "total": 997.0,
      "ida": "2026-12-31",
      "vuelta": "2027-01-09",
@@ -7106,48 +7096,6 @@
      ],
      "fuente": "Aviasales",
      "desde": "BCN"
-    },
-    {
-     "tipo": "desde_hub",
-     "destino": "PQC",
-     "total": 887.0,
-     "ida": "2026-12-28",
-     "vuelta": "2027-01-23",
-     "noches": 26,
-     "hub": "MAD",
-     "billetes": [
-      {
-       "descripcion": "MAD ⇄ PQC",
-       "precio": 887.0,
-       "enlace": "https://www.aviasales.com/search/MAD2812PQC22011?t=MU17984559001798585500001800MADTFUICNPQC18006072001800733500002465PQCHANPVGMXPMAD_cf5d95130a295dc94119cc6e390cb350_79733&search_date=17122026&expected_price_uuid=01a28235-5a37-8030-ef47-8e2a053cf459&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-V7PTmwMQVWPhDaCykq_8Q&expected_price_source=share&expected_price_currency=eur&expected_price=887",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20PQC%20on%202026-12-28%20through%202027-01-22",
-       "segmentos": [
-        {
-         "de": "MAD",
-         "a": "PQC",
-         "salida": "2026-12-28T11:05:00+01:00",
-         "llegada": "2026-12-29T08:35:00+01:00",
-         "escalas": 2,
-         "aerolinea": "3U",
-         "vuelo": "3804"
-        },
-        {
-         "de": "PQC",
-         "a": "MAD",
-         "salida": "2027-01-22T08:40:00+07:00",
-         "llegada": "2027-01-23T04:50:00+07:00",
-         "escalas": 3,
-         "aerolinea": "3U",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAD"
     }
    ],
    "chollo": false,
