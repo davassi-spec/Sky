@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T20:05:20+00:00",
+ "generado": "2026-12-30T06:43:05+00:00",
  "fuente": "Travelpayouts / Aviasales (precios en caché de búsquedas recientes)",
  "config": {
   "origen": "MAH",
@@ -28,8 +28,7 @@
  },
  "llamadas_api": 478,
  "errores": [
-  "Google Flights PUJ 2026-12-12: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}",
-  "Google Flights CUN 2026-12-12: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}"
+  "Google Flights PTY 2026-12-12: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}"
  ],
  "fuentes": [
   "Aviasales",
@@ -37,14 +36,14 @@
  ],
  "google_flights": {
   "mes": "2026-12",
-  "usadas_mes": 89
+  "usadas_mes": 90
  },
  "diagnostico": {
-  "registros_api": 469,
-  "consultas_con_datos": 102,
+  "registros_api": 439,
+  "consultas_con_datos": 95,
   "descartes": {
-   "hub: fechas fuera de ventana": 45,
-   "por encima del presupuesto": 368
+   "hub: fechas fuera de ventana": 47,
+   "por encima del presupuesto": 339
   },
   "muestras": [
    {
@@ -385,7 +384,7 @@
     {
      "tipo": "autoconexion",
      "destino": "BKK",
-     "total": 938.0,
+     "total": 939.0,
      "ida": "2026-12-31",
      "vuelta": "2027-01-14",
      "noches": 14,
@@ -436,7 +435,7 @@
       },
       {
        "descripcion": "FRA → MAH (precio estimado: otros días del mes)",
-       "precio": 86.0,
+       "precio": 87.0,
        "enlace": "",
        "google": "https://www.google.com/travel/flights?q=Flights%20from%20FRA%20to%20MAH%20on%202027-01-14%20one%20way",
        "segmentos": [
@@ -455,7 +454,7 @@
      "avisos": [
       "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
       "Vuelo MAH → FRA: precio estimado (~150 €); búscalo para el 31/12, llegando antes de las 16:30.",
-      "Vuelo FRA → MAH: precio estimado (~86 €); búscalo para el 14/01, saliendo después de las 06:40.",
+      "Vuelo FRA → MAH: precio estimado (~87 €); búscalo para el 14/01, saliendo después de las 06:40.",
       "Recoge y vuelve a facturar el equipaje en el hub."
      ],
      "fuente": "Aviasales",
@@ -543,7 +542,7 @@
     {
      "tipo": "autoconexion",
      "destino": "BKK",
-     "total": 951.0,
+     "total": 952.0,
      "ida": "2026-12-31",
      "vuelta": "2027-01-24",
      "noches": 24,
@@ -594,7 +593,7 @@
       },
       {
        "descripcion": "FRA → MAH (precio estimado: días cercanos)",
-       "precio": 86.0,
+       "precio": 87.0,
        "enlace": "",
        "google": "https://www.google.com/travel/flights?q=Flights%20from%20FRA%20to%20MAH%20on%202027-01-24%20one%20way",
        "segmentos": [
@@ -613,7 +612,7 @@
      "avisos": [
       "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
       "Vuelo MAH → FRA: precio estimado (~150 €); búscalo para el 31/12, llegando antes de las 16:30.",
-      "Vuelo FRA → MAH: precio estimado (~86 €); búscalo para el 24/01, saliendo después de las 02:35.",
+      "Vuelo FRA → MAH: precio estimado (~87 €); búscalo para el 24/01, saliendo después de las 02:35.",
       "Recoge y vuelve a facturar el equipaje en el hub."
      ],
      "fuente": "Aviasales",
@@ -1131,6 +1130,10 @@
     },
     {
      "fecha": "2026-12-29T20:05:20+00:00",
+     "precio": 889.0
+    },
+    {
+     "fecha": "2026-12-30T06:43:05+00:00",
      "precio": 889.0
     }
    ]
@@ -1936,6 +1939,10 @@
     {
      "fecha": "2026-12-29T20:05:20+00:00",
      "precio": 893.0
+    },
+    {
+     "fecha": "2026-12-30T06:43:05+00:00",
+     "precio": 893.0
     }
    ]
   },
@@ -2730,6 +2737,10 @@
     {
      "fecha": "2026-12-29T20:05:20+00:00",
      "precio": 908.0
+    },
+    {
+     "fecha": "2026-12-30T06:43:05+00:00",
+     "precio": 908.0
     }
    ]
   },
@@ -2749,7 +2760,7 @@
    "mejor": {
     "tipo": "autoconexion",
     "destino": "GOI",
-    "total": 966.0,
+    "total": 967.0,
     "ida": "2026-12-30",
     "vuelta": "2027-01-09",
     "noches": 10,
@@ -2774,8 +2785,8 @@
      },
      {
       "descripcion": "IST ⇄ GOI",
-      "precio": 688.0,
-      "enlace": "https://www.aviasales.com/search/IST3112GOI09011?t=J217987292001798893300002585SAWKWIHYDGOI17994531001799499900000930GOXBOMGYDIST_2d85eee14386e8327fc28b5f562cbdcb_60019&search_date=29122026&expected_price_uuid=01a2c0c8-57c7-8030-66e2-d494795e775c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=q74_LGlsClZSQLrKm4CMFA&expected_price_source=share&expected_price_currency=eur&expected_price=688",
+      "precio": 689.0,
+      "enlace": "https://www.aviasales.com/search/IST3112GOI09011?t=J217987292001798893300002585SAWKWIHYDGOI17994531001799499900000930GOXBOMGYDIST_2d85eee14386e8327fc28b5f562cbdcb_60019&search_date=29122026&expected_price_uuid=01a2c0c8-57c7-8030-66e2-d494795e775c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=q74_LGlsClZSQLrKm4CMFA&expected_price_source=share&expected_price_currency=eur&expected_price=689",
       "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20GOI%20on%202026-12-31%20through%202027-01-09",
       "segmentos": [
        {
@@ -2829,7 +2840,7 @@
     {
      "tipo": "autoconexion",
      "destino": "GOI",
-     "total": 966.0,
+     "total": 967.0,
      "ida": "2026-12-30",
      "vuelta": "2027-01-09",
      "noches": 10,
@@ -2854,8 +2865,8 @@
       },
       {
        "descripcion": "IST ⇄ GOI",
-       "precio": 688.0,
-       "enlace": "https://www.aviasales.com/search/IST3112GOI09011?t=J217987292001798893300002585SAWKWIHYDGOI17994531001799499900000930GOXBOMGYDIST_2d85eee14386e8327fc28b5f562cbdcb_60019&search_date=29122026&expected_price_uuid=01a2c0c8-57c7-8030-66e2-d494795e775c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=q74_LGlsClZSQLrKm4CMFA&expected_price_source=share&expected_price_currency=eur&expected_price=688",
+       "precio": 689.0,
+       "enlace": "https://www.aviasales.com/search/IST3112GOI09011?t=J217987292001798893300002585SAWKWIHYDGOI17994531001799499900000930GOXBOMGYDIST_2d85eee14386e8327fc28b5f562cbdcb_60019&search_date=29122026&expected_price_uuid=01a2c0c8-57c7-8030-66e2-d494795e775c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=q74_LGlsClZSQLrKm4CMFA&expected_price_source=share&expected_price_currency=eur&expected_price=689",
        "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20GOI%20on%202026-12-31%20through%202027-01-09",
        "segmentos": [
         {
@@ -3286,6 +3297,10 @@
     {
      "fecha": "2026-12-29T20:05:20+00:00",
      "precio": 966.0
+    },
+    {
+     "fecha": "2026-12-30T06:43:05+00:00",
+     "precio": 967.0
     }
    ]
   },
@@ -3800,6 +3815,10 @@
     },
     {
      "fecha": "2026-12-29T20:05:20+00:00",
+     "precio": 975.0
+    },
+    {
+     "fecha": "2026-12-30T06:43:05+00:00",
      "precio": 975.0
     }
    ]
@@ -4512,6 +4531,10 @@
     },
     {
      "fecha": "2026-12-29T20:05:20+00:00",
+     "precio": 980.0
+    },
+    {
+     "fecha": "2026-12-30T06:43:05+00:00",
      "precio": 980.0
     }
    ]
@@ -6608,50 +6631,7 @@
    "nota": "Entrada barata; la playa está a 3-4 h.",
    "apto": true,
    "mejor": null,
-   "opciones": [
-    {
-     "tipo": "desde_hub",
-     "destino": "SJO",
-     "total": 964.0,
-     "ida": "2026-12-30",
-     "vuelta": "2027-01-14",
-     "noches": 15,
-     "hub": "MAD",
-     "billetes": [
-      {
-       "descripcion": "MAD ⇄ SJO",
-       "precio": 964.0,
-       "enlace": "https://www.aviasales.com/search/MAD3012SJO13011?t=AF17986104001798643400000970MADCDGSJO17998722001799948700000855SJOCDGMAD_835a6f8b60d6803af776ebb8dbe24d58_84621&search_date=24122026&expected_price_uuid=01a2a803-27c3-8030-a1e6-870e06bfb23c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ItbhfAW3j5PNxtQlPh-BBg&expected_price_source=share&expected_price_currency=eur&expected_price=964",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20SJO%20on%202026-12-30%20through%202027-01-13",
-       "segmentos": [
-        {
-         "de": "MAD",
-         "a": "SJO",
-         "salida": "2026-12-30T06:00:00+01:00",
-         "llegada": "2026-12-30T20:05:00+01:00",
-         "escalas": 1,
-         "aerolinea": "AF",
-         "vuelo": "1401"
-        },
-        {
-         "de": "SJO",
-         "a": "MAD",
-         "salida": "2027-01-13T20:30:00-06:00",
-         "llegada": "2027-01-14T09:05:00-06:00",
-         "escalas": 1,
-         "aerolinea": "AF",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAD"
-    }
-   ],
+   "opciones": [],
    "chollo": false,
    "motivo_chollo": "",
    "historial": []
