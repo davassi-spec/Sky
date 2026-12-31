@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T23:43:29+00:00",
+ "generado": "2026-12-31T06:40:08+00:00",
  "fuente": "Travelpayouts / Aviasales (precios en caché de búsquedas recientes)",
  "config": {
   "origen": "MAH",
@@ -28,8 +28,7 @@
  },
  "llamadas_api": 478,
  "errores": [
-  "Google Flights HKT 2026-12-12: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}",
-  "Google Flights SGN 2026-12-12: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}"
+  "Google Flights CTG 2026-12-12: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}"
  ],
  "fuentes": [
   "Aviasales",
@@ -37,14 +36,14 @@
  ],
  "google_flights": {
   "mes": "2026-12",
-  "usadas_mes": 92
+  "usadas_mes": 93
  },
  "diagnostico": {
-  "registros_api": 207,
-  "consultas_con_datos": 73,
+  "registros_api": 198,
+  "consultas_con_datos": 75,
   "descartes": {
-   "hub: fechas fuera de ventana": 25,
-   "por encima del presupuesto": 158
+   "hub: fechas fuera de ventana": 22,
+   "por encima del presupuesto": 151
   },
   "muestras": [
    {
@@ -816,6 +815,10 @@
     {
      "fecha": "2026-12-30T23:43:29+00:00",
      "precio": 915.0
+    },
+    {
+     "fecha": "2026-12-31T06:40:08+00:00",
+     "precio": 915.0
     }
    ]
   },
@@ -1538,6 +1541,10 @@
     },
     {
      "fecha": "2026-12-30T23:43:29+00:00",
+     "precio": 930.0
+    },
+    {
+     "fecha": "2026-12-31T06:40:08+00:00",
      "precio": 930.0
     }
    ]
@@ -2426,6 +2433,10 @@
     {
      "fecha": "2026-12-30T23:43:29+00:00",
      "precio": 934.0
+    },
+    {
+     "fecha": "2026-12-31T06:40:08+00:00",
+     "precio": 934.0
     }
    ]
   },
@@ -2445,21 +2456,21 @@
    "mejor": {
     "tipo": "autoconexion",
     "destino": "GOI",
-    "total": 989.0,
+    "total": 948.0,
     "ida": "2026-12-31",
-    "vuelta": "2027-01-09",
-    "noches": 9,
-    "hub": "IST",
+    "vuelta": "2027-01-21",
+    "noches": 21,
+    "hub": "BCN",
     "billetes": [
      {
-      "descripcion": "MAH → IST (precio estimado: precio de referencia)",
-      "precio": 150.0,
+      "descripcion": "MAH → BCN (precio estimado: precio de referencia)",
+      "precio": 60.0,
       "enlace": "",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20IST%20on%202026-12-31%20one%20way",
+      "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20BCN%20on%202026-12-31%20one%20way",
       "segmentos": [
        {
         "de": "MAH",
-        "a": "IST",
+        "a": "BCN",
         "salida": "2026-12-31",
         "llegada": "",
         "escalas": 0,
@@ -2469,41 +2480,41 @@
       ]
      },
      {
-      "descripcion": "IST ⇄ GOI",
-      "precio": 689.0,
-      "enlace": "https://www.aviasales.com/search/IST3112GOI09011?t=J217987292001798893300002585SAWKWIHYDGOI17994531001799499900000930GOXBOMGYDIST_2d85eee14386e8327fc28b5f562cbdcb_60019&search_date=29122026&expected_price_uuid=01a2c0c8-57c7-8030-66e2-d494795e775c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=q74_LGlsClZSQLrKm4CMFA&expected_price_source=share&expected_price_currency=eur&expected_price=689",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20GOI%20on%202026-12-31%20through%202027-01-09",
+      "descripcion": "BCN ⇄ GOI",
+      "precio": 865.0,
+      "enlace": "https://www.aviasales.com/search/BCN3112GOI20011?t=G917987313001798842900001590BCNAMMAUHBOMGOI18004851001800562500001560GOIBOMSHJLGWBCN_d5bef9d2334c970c024110e4aaecbf25_76070&search_date=31122026&expected_price_uuid=01a2ca3b-0935-8030-2dc9-72b1a6883a16&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=07NlF1tAnb2FLVP2pCLe8Q&expected_price_source=share&expected_price_currency=eur&expected_price=865",
+      "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20GOI%20on%202026-12-31%20through%202027-01-20",
       "segmentos": [
        {
-        "de": "SAW",
+        "de": "BCN",
         "a": "GOI",
-        "salida": "2026-12-31T15:00:00+03:00",
-        "llegada": "2027-01-01T00:10:00+03:00",
-        "escalas": 2,
-        "aerolinea": "J9",
-        "vuelo": "306"
+        "salida": "2026-12-31T15:35:00+01:00",
+        "llegada": "2027-01-01T03:45:00+01:00",
+        "escalas": 3,
+        "aerolinea": "RJ",
+        "vuelo": "108"
        },
        {
         "de": "GOI",
-        "a": "SAW",
-        "salida": "2027-01-09T00:05:00+05:30",
-        "llegada": "2027-01-09T10:00:00+05:30",
-        "escalas": 2,
-        "aerolinea": "J9",
+        "a": "BCN",
+        "salida": "2027-01-20T22:45:00+05:30",
+        "llegada": "2027-01-21T13:40:00+05:30",
+        "escalas": 3,
+        "aerolinea": "RJ",
         "vuelo": ""
        }
       ]
      },
      {
-      "descripcion": "IST → MAH (precio estimado: precio de referencia)",
-      "precio": 150.0,
+      "descripcion": "BCN → MAH (precio estimado: otros días del mes)",
+      "precio": 23.0,
       "enlace": "",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20IST%20to%20MAH%20on%202027-01-09%20one%20way",
+      "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20MAH%20on%202027-01-21%20one%20way",
       "segmentos": [
        {
-        "de": "IST",
+        "de": "BCN",
         "a": "MAH",
-        "salida": "2027-01-09",
+        "salida": "2027-01-21",
         "llegada": "",
         "escalas": 0,
         "aerolinea": "",
@@ -2514,14 +2525,93 @@
     ],
     "avisos": [
      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-     "Vuelo MAH → IST: precio estimado (~150 €); búscalo para el 31/12, llegando antes de las 09:00.",
-     "Vuelo IST → MAH: precio estimado (~150 €); búscalo para el 09/01, saliendo después de las 13:30.",
+     "Vuelo MAH → BCN: precio estimado (~60 €); búscalo para el 31/12, llegando antes de las 11:35.",
+     "Vuelo BCN → MAH: precio estimado (~23 €); búscalo para el 21/01, saliendo después de las 13:10.",
      "Recoge y vuelve a facturar el equipaje en el hub."
     ],
     "fuente": "Aviasales",
     "desde": "MAH"
    },
    "opciones": [
+    {
+     "tipo": "autoconexion",
+     "destino": "GOI",
+     "total": 948.0,
+     "ida": "2026-12-31",
+     "vuelta": "2027-01-21",
+     "noches": 21,
+     "hub": "BCN",
+     "billetes": [
+      {
+       "descripcion": "MAH → BCN (precio estimado: precio de referencia)",
+       "precio": 60.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20BCN%20on%202026-12-31%20one%20way",
+       "segmentos": [
+        {
+         "de": "MAH",
+         "a": "BCN",
+         "salida": "2026-12-31",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "BCN ⇄ GOI",
+       "precio": 865.0,
+       "enlace": "https://www.aviasales.com/search/BCN3112GOI20011?t=G917987313001798842900001590BCNAMMAUHBOMGOI18004851001800562500001560GOIBOMSHJLGWBCN_d5bef9d2334c970c024110e4aaecbf25_76070&search_date=31122026&expected_price_uuid=01a2ca3b-0935-8030-2dc9-72b1a6883a16&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=07NlF1tAnb2FLVP2pCLe8Q&expected_price_source=share&expected_price_currency=eur&expected_price=865",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20GOI%20on%202026-12-31%20through%202027-01-20",
+       "segmentos": [
+        {
+         "de": "BCN",
+         "a": "GOI",
+         "salida": "2026-12-31T15:35:00+01:00",
+         "llegada": "2027-01-01T03:45:00+01:00",
+         "escalas": 3,
+         "aerolinea": "RJ",
+         "vuelo": "108"
+        },
+        {
+         "de": "GOI",
+         "a": "BCN",
+         "salida": "2027-01-20T22:45:00+05:30",
+         "llegada": "2027-01-21T13:40:00+05:30",
+         "escalas": 3,
+         "aerolinea": "RJ",
+         "vuelo": ""
+        }
+       ]
+      },
+      {
+       "descripcion": "BCN → MAH (precio estimado: otros días del mes)",
+       "precio": 23.0,
+       "enlace": "",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20MAH%20on%202027-01-21%20one%20way",
+       "segmentos": [
+        {
+         "de": "BCN",
+         "a": "MAH",
+         "salida": "2027-01-21",
+         "llegada": "",
+         "escalas": 0,
+         "aerolinea": "",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
+      "Vuelo MAH → BCN: precio estimado (~60 €); búscalo para el 31/12, llegando antes de las 11:35.",
+      "Vuelo BCN → MAH: precio estimado (~23 €); búscalo para el 21/01, saliendo después de las 13:10.",
+      "Recoge y vuelve a facturar el equipaje en el hub."
+     ],
+     "fuente": "Aviasales",
+     "desde": "MAH"
+    },
     {
      "tipo": "autoconexion",
      "destino": "GOI",
@@ -2600,6 +2690,48 @@
      ],
      "fuente": "Aviasales",
      "desde": "MAH"
+    },
+    {
+     "tipo": "desde_hub",
+     "destino": "GOI",
+     "total": 865.0,
+     "ida": "2026-12-31",
+     "vuelta": "2027-01-21",
+     "noches": 21,
+     "hub": "BCN",
+     "billetes": [
+      {
+       "descripcion": "BCN ⇄ GOI",
+       "precio": 865.0,
+       "enlace": "https://www.aviasales.com/search/BCN3112GOI20011?t=G917987313001798842900001590BCNAMMAUHBOMGOI18004851001800562500001560GOIBOMSHJLGWBCN_d5bef9d2334c970c024110e4aaecbf25_76070&search_date=31122026&expected_price_uuid=01a2ca3b-0935-8030-2dc9-72b1a6883a16&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=07NlF1tAnb2FLVP2pCLe8Q&expected_price_source=share&expected_price_currency=eur&expected_price=865",
+       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20GOI%20on%202026-12-31%20through%202027-01-20",
+       "segmentos": [
+        {
+         "de": "BCN",
+         "a": "GOI",
+         "salida": "2026-12-31T15:35:00+01:00",
+         "llegada": "2027-01-01T03:45:00+01:00",
+         "escalas": 3,
+         "aerolinea": "RJ",
+         "vuelo": "108"
+        },
+        {
+         "de": "GOI",
+         "a": "BCN",
+         "salida": "2027-01-20T22:45:00+05:30",
+         "llegada": "2027-01-21T13:40:00+05:30",
+         "escalas": 3,
+         "aerolinea": "RJ",
+         "vuelo": ""
+        }
+       ]
+      }
+     ],
+     "avisos": [
+      "Sale de BCN: el viaje desde Menorca hasta BCN va aparte."
+     ],
+     "fuente": "Aviasales",
+     "desde": "BCN"
     }
    ],
    "chollo": false,
@@ -2912,6 +3044,10 @@
     {
      "fecha": "2026-12-30T23:43:29+00:00",
      "precio": 989.0
+    },
+    {
+     "fecha": "2026-12-31T06:40:08+00:00",
+     "precio": 948.0
     }
    ]
   },
@@ -3349,6 +3485,10 @@
     },
     {
      "fecha": "2026-12-30T23:43:29+00:00",
+     "precio": 994.0
+    },
+    {
+     "fecha": "2026-12-31T06:40:08+00:00",
      "precio": 994.0
     }
    ]
