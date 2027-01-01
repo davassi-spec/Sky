@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T19:56:39+00:00",
+ "generado": "2027-01-01T07:07:18+00:00",
  "fuente": "Travelpayouts / Aviasales (precios en caché de búsquedas recientes)",
  "config": {
   "origen": "MAH",
@@ -26,107 +26,23 @@
    "seguridad_minima": 3
   }
  },
- "llamadas_api": 474,
+ "llamadas_api": 460,
  "errores": [
-  "Google Flights LIR 2026-12-12: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}",
-  "Google Flights SDQ 2026-12-12: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}"
+  "Google Flights GOI 2026-12-12: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}"
  ],
  "fuentes": [
   "Aviasales",
   "Google Flights"
  ],
  "google_flights": {
-  "mes": "2026-12",
-  "usadas_mes": 95
+  "mes": "2027-01",
+  "usadas_mes": 1
  },
  "diagnostico": {
-  "registros_api": 31,
-  "consultas_con_datos": 22,
-  "descartes": {
-   "hub: fechas fuera de ventana": 4,
-   "por encima del presupuesto": 18
-  },
-  "muestras": [
-   {
-    "consulta": {
-     "origin": "BCN",
-     "destination": "BKK",
-     "departure_at": "2026-12",
-     "return_at": "2027-01",
-     "one_way": "false"
-    },
-    "registro": {
-     "flight_number": "114",
-     "link": "/search/BCN3112BKK13011?t=CA17987538001798846200001180BCNAUHBKK17998686001799913900001115BKKPEKBCN_273e9261e7e3709a16a6dace68cac245_74709&search_date=26122026&expected_price_uuid=01a2b260-dff1-8030-aac8-1b14ed705714&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pnyBha_YQfU26o1WALEPPw&expected_price_source=share&expected_price_currency=eur&expected_price=853",
-     "origin_airport": "BCN",
-     "destination_airport": "BKK",
-     "departure_at": "2026-12-31T21:50:00+01:00",
-     "airline": "EY",
-     "destination": "BKK",
-     "return_at": "2027-01-13T19:30:00+07:00",
-     "origin": "BCN",
-     "price": 853,
-     "gate": "OneTwoTrip",
-     "return_transfers": 1,
-     "duration": 2295,
-     "duration_to": 745,
-     "duration_back": 985,
-     "transfers": 1
-    }
-   },
-   {
-    "consulta": {
-     "origin": "BCN",
-     "destination": "MAH",
-     "departure_at": "2027-01",
-     "one_way": "true"
-    },
-    "registro": {
-     "flight_number": "3600",
-     "link": "/search/BCN1601MAH1?t=VY18000810001800084600000060BCNMAH_bd8169f668ce3fe280aba66ebc0f6161_1827&search_date=31122026&expected_price_uuid=01a2cbaa-639d-8030-e4ae-6fc9fa31e649&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UqKhwpLie-s5XpRkTT5lsA&expected_price_source=share&expected_price_currency=eur&expected_price=21",
-     "origin_airport": "BCN",
-     "destination_airport": "MAH",
-     "departure_at": "2027-01-16T06:30:00+01:00",
-     "airline": "VY",
-     "destination": "MAH",
-     "origin": "BCN",
-     "price": 21,
-     "gate": "Kiwi.com",
-     "return_transfers": 0,
-     "duration": 60,
-     "duration_to": 60,
-     "duration_back": 0,
-     "transfers": 0
-    }
-   },
-   {
-    "consulta": {
-     "origin": "PAR",
-     "destination": "BKK",
-     "departure_at": "2026-12",
-     "return_at": "2027-01",
-     "one_way": "false"
-    },
-    "registro": {
-     "flight_number": "038",
-     "link": "/search/PAR3112BKK24011?t=QR17987544001798847400001190CDGDOHBKK18007785001800822600001095BKKDOHCDG_e5fc184114970692079b72b54bac43f5_76839&search_date=31122026&expected_price_uuid=01a2ca83-a095-8030-a795-9f408512ac7c&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=3zuUqM_5F7tCt9mEtHPCNg&expected_price_source=share&expected_price_currency=eur&expected_price=877",
-     "origin_airport": "CDG",
-     "destination_airport": "BKK",
-     "departure_at": "2026-12-31T22:00:00+01:00",
-     "airline": "QR",
-     "destination": "BKK",
-     "return_at": "2027-01-24T08:15:00+07:00",
-     "origin": "PAR",
-     "price": 877,
-     "gate": "Gotogate",
-     "return_transfers": 1,
-     "duration": 2285,
-     "duration_to": 755,
-     "duration_back": 865,
-     "transfers": 1
-    }
-   }
-  ]
+  "registros_api": 0,
+  "consultas_con_datos": 0,
+  "descartes": {},
+  "muestras": []
  },
  "destinos": [
   {
@@ -142,208 +58,8 @@
    "ref": 650,
    "nota": "Temporada seca. Base perfecta para islas.",
    "apto": true,
-   "mejor": {
-    "tipo": "autoconexion",
-    "destino": "BKK",
-    "total": 936.0,
-    "ida": "2026-12-31",
-    "vuelta": "2027-01-14",
-    "noches": 14,
-    "hub": "BCN",
-    "billetes": [
-     {
-      "descripcion": "MAH → BCN (precio estimado: precio de referencia)",
-      "precio": 60.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20BCN%20on%202026-12-31%20one%20way",
-      "segmentos": [
-       {
-        "de": "MAH",
-        "a": "BCN",
-        "salida": "2026-12-31",
-        "llegada": "",
-        "escalas": 0,
-        "aerolinea": "",
-        "vuelo": ""
-       }
-      ]
-     },
-     {
-      "descripcion": "BCN ⇄ BKK",
-      "precio": 853.0,
-      "enlace": "https://www.aviasales.com/search/BCN3112BKK13011?t=CA17987538001798846200001180BCNAUHBKK17998686001799913900001115BKKPEKBCN_273e9261e7e3709a16a6dace68cac245_74709&search_date=26122026&expected_price_uuid=01a2b260-dff1-8030-aac8-1b14ed705714&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pnyBha_YQfU26o1WALEPPw&expected_price_source=share&expected_price_currency=eur&expected_price=853",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20BKK%20on%202026-12-31%20through%202027-01-13",
-      "segmentos": [
-       {
-        "de": "BCN",
-        "a": "BKK",
-        "salida": "2026-12-31T21:50:00+01:00",
-        "llegada": "2027-01-01T10:15:00+01:00",
-        "escalas": 1,
-        "aerolinea": "EY",
-        "vuelo": "114"
-       },
-       {
-        "de": "BKK",
-        "a": "BCN",
-        "salida": "2027-01-13T19:30:00+07:00",
-        "llegada": "2027-01-14T11:55:00+07:00",
-        "escalas": 1,
-        "aerolinea": "EY",
-        "vuelo": ""
-       }
-      ]
-     },
-     {
-      "descripcion": "BCN → MAH (precio estimado: días cercanos)",
-      "precio": 23.0,
-      "enlace": "",
-      "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20MAH%20on%202027-01-14%20one%20way",
-      "segmentos": [
-       {
-        "de": "BCN",
-        "a": "MAH",
-        "salida": "2027-01-14",
-        "llegada": "",
-        "escalas": 0,
-        "aerolinea": "",
-        "vuelo": ""
-       }
-      ]
-     }
-    ],
-    "avisos": [
-     "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-     "Vuelo MAH → BCN: precio estimado (~60 €); búscalo para el 31/12, llegando antes de las 17:50.",
-     "Vuelo BCN → MAH: precio estimado (~23 €); búscalo para el 14/01, saliendo después de las 09:55.",
-     "Recoge y vuelve a facturar el equipaje en el hub."
-    ],
-    "fuente": "Aviasales",
-    "desde": "MAH"
-   },
-   "opciones": [
-    {
-     "tipo": "autoconexion",
-     "destino": "BKK",
-     "total": 936.0,
-     "ida": "2026-12-31",
-     "vuelta": "2027-01-14",
-     "noches": 14,
-     "hub": "BCN",
-     "billetes": [
-      {
-       "descripcion": "MAH → BCN (precio estimado: precio de referencia)",
-       "precio": 60.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAH%20to%20BCN%20on%202026-12-31%20one%20way",
-       "segmentos": [
-        {
-         "de": "MAH",
-         "a": "BCN",
-         "salida": "2026-12-31",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "BCN ⇄ BKK",
-       "precio": 853.0,
-       "enlace": "https://www.aviasales.com/search/BCN3112BKK13011?t=CA17987538001798846200001180BCNAUHBKK17998686001799913900001115BKKPEKBCN_273e9261e7e3709a16a6dace68cac245_74709&search_date=26122026&expected_price_uuid=01a2b260-dff1-8030-aac8-1b14ed705714&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pnyBha_YQfU26o1WALEPPw&expected_price_source=share&expected_price_currency=eur&expected_price=853",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20BKK%20on%202026-12-31%20through%202027-01-13",
-       "segmentos": [
-        {
-         "de": "BCN",
-         "a": "BKK",
-         "salida": "2026-12-31T21:50:00+01:00",
-         "llegada": "2027-01-01T10:15:00+01:00",
-         "escalas": 1,
-         "aerolinea": "EY",
-         "vuelo": "114"
-        },
-        {
-         "de": "BKK",
-         "a": "BCN",
-         "salida": "2027-01-13T19:30:00+07:00",
-         "llegada": "2027-01-14T11:55:00+07:00",
-         "escalas": 1,
-         "aerolinea": "EY",
-         "vuelo": ""
-        }
-       ]
-      },
-      {
-       "descripcion": "BCN → MAH (precio estimado: días cercanos)",
-       "precio": 23.0,
-       "enlace": "",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20MAH%20on%202027-01-14%20one%20way",
-       "segmentos": [
-        {
-         "de": "BCN",
-         "a": "MAH",
-         "salida": "2027-01-14",
-         "llegada": "",
-         "escalas": 0,
-         "aerolinea": "",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Billetes separados: si un vuelo se retrasa y pierdes el siguiente, no te recolocan.",
-      "Vuelo MAH → BCN: precio estimado (~60 €); búscalo para el 31/12, llegando antes de las 17:50.",
-      "Vuelo BCN → MAH: precio estimado (~23 €); búscalo para el 14/01, saliendo después de las 09:55.",
-      "Recoge y vuelve a facturar el equipaje en el hub."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAH"
-    },
-    {
-     "tipo": "desde_hub",
-     "destino": "BKK",
-     "total": 853.0,
-     "ida": "2026-12-31",
-     "vuelta": "2027-01-14",
-     "noches": 14,
-     "hub": "BCN",
-     "billetes": [
-      {
-       "descripcion": "BCN ⇄ BKK",
-       "precio": 853.0,
-       "enlace": "https://www.aviasales.com/search/BCN3112BKK13011?t=CA17987538001798846200001180BCNAUHBKK17998686001799913900001115BKKPEKBCN_273e9261e7e3709a16a6dace68cac245_74709&search_date=26122026&expected_price_uuid=01a2b260-dff1-8030-aac8-1b14ed705714&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pnyBha_YQfU26o1WALEPPw&expected_price_source=share&expected_price_currency=eur&expected_price=853",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20BKK%20on%202026-12-31%20through%202027-01-13",
-       "segmentos": [
-        {
-         "de": "BCN",
-         "a": "BKK",
-         "salida": "2026-12-31T21:50:00+01:00",
-         "llegada": "2027-01-01T10:15:00+01:00",
-         "escalas": 1,
-         "aerolinea": "EY",
-         "vuelo": "114"
-        },
-        {
-         "de": "BKK",
-         "a": "BCN",
-         "salida": "2027-01-13T19:30:00+07:00",
-         "llegada": "2027-01-14T11:55:00+07:00",
-         "escalas": 1,
-         "aerolinea": "EY",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de BCN: el viaje desde Menorca hasta BCN va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "BCN"
-    }
-   ],
+   "mejor": null,
+   "opciones": [],
    "chollo": false,
    "motivo_chollo": "",
    "historial": [
@@ -679,50 +395,7 @@
    "nota": "Mar de Andamán en su mejor época.",
    "apto": true,
    "mejor": null,
-   "opciones": [
-    {
-     "tipo": "desde_hub",
-     "destino": "HKT",
-     "total": 893.0,
-     "ida": "2026-12-31",
-     "vuelta": "2027-01-20",
-     "noches": 20,
-     "hub": "MAD",
-     "billetes": [
-      {
-       "descripcion": "MAD ⇄ HKT",
-       "precio": 893.0,
-       "enlace": "https://www.aviasales.com/search/MAD3112HKT19011?t=CA17987511001798825800000885MADAUHHKT18003831001800447600001435HKTPEKMAD_e3dd4c8c7e0a50997b352be8b8f8bef5_78355&search_date=27122026&expected_price_uuid=01a2b9db-5403-8030-2d91-3a4964f6b3ee&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=56q-b8jrOspGrQP7jFFLfQ&expected_price_source=share&expected_price_currency=eur&expected_price=893",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20MAD%20to%20HKT%20on%202026-12-31%20through%202027-01-19",
-       "segmentos": [
-        {
-         "de": "MAD",
-         "a": "HKT",
-         "salida": "2026-12-31T21:05:00+01:00",
-         "llegada": "2027-01-01T10:15:00+01:00",
-         "escalas": 1,
-         "aerolinea": "EY",
-         "vuelo": "104"
-        },
-        {
-         "de": "HKT",
-         "a": "MAD",
-         "salida": "2027-01-19T18:25:00+07:00",
-         "llegada": "2027-01-20T12:10:00+07:00",
-         "escalas": 1,
-         "aerolinea": "EY",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de MAD: el viaje desde Menorca hasta MAD va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "MAD"
-    }
-   ],
+   "opciones": [],
    "chollo": false,
    "motivo_chollo": "",
    "historial": [
@@ -2157,50 +1830,7 @@
    "nota": "Estación de lluvias (chaparrones por la tarde).",
    "apto": true,
    "mejor": null,
-   "opciones": [
-    {
-     "tipo": "desde_hub",
-     "destino": "DPS",
-     "total": 967.0,
-     "ida": "2026-12-31",
-     "vuelta": "2027-01-30",
-     "noches": 30,
-     "hub": "BCN",
-     "billetes": [
-      {
-       "descripcion": "BCN ⇄ DPS",
-       "precio": 967.0,
-       "enlace": "https://www.aviasales.com/search/BCN3112DPS29011?t=MU17987517001798980900003400BCNGVAPVGSGNDPS18012345001801349700002340DPSSINMCTLHRSTNBCN_04bdab53ac20a969552a4f50d04fa6c2_84590&search_date=28122026&expected_price_uuid=01a2bdfe-757a-8031-2d03-d5be53fa6bad&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Pj77pCDCoEmrl0RxZfODxQ&expected_price_source=share&expected_price_currency=eur&expected_price=967",
-       "google": "https://www.google.com/travel/flights?q=Flights%20from%20BCN%20to%20DPS%20on%202026-12-31%20through%202027-01-29",
-       "segmentos": [
-        {
-         "de": "BCN",
-         "a": "DPS",
-         "salida": "2026-12-31T21:15:00+01:00",
-         "llegada": "2027-01-01T19:00:00+01:00",
-         "escalas": 3,
-         "aerolinea": "U2",
-         "vuelo": "1298"
-        },
-        {
-         "de": "DPS",
-         "a": "BCN",
-         "salida": "2027-01-29T14:55:00+08:00",
-         "llegada": "2027-01-30T11:15:00+08:00",
-         "escalas": 3,
-         "aerolinea": "U2",
-         "vuelo": ""
-        }
-       ]
-      }
-     ],
-     "avisos": [
-      "Sale de BCN: el viaje desde Menorca hasta BCN va aparte."
-     ],
-     "fuente": "Aviasales",
-     "desde": "BCN"
-    }
-   ],
+   "opciones": [],
    "chollo": false,
    "motivo_chollo": "",
    "historial": [
