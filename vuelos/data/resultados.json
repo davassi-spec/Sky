@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T07:07:18+00:00",
+ "generado": "2027-01-01T19:57:34+00:00",
  "fuente": "Travelpayouts / Aviasales (precios en caché de búsquedas recientes)",
  "config": {
   "origen": "MAH",
@@ -28,7 +28,8 @@
  },
  "llamadas_api": 460,
  "errores": [
-  "Google Flights GOI 2026-12-12: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}"
+  "Google Flights HAV 2026-12-12: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}",
+  "Google Flights SIN 2026-12-12: HTTP 400: {\n  \"error\": \"`outbound_date` cannot be in the past.\"\n}"
  ],
  "fuentes": [
   "Aviasales",
@@ -36,7 +37,7 @@
  ],
  "google_flights": {
   "mes": "2027-01",
-  "usadas_mes": 1
+  "usadas_mes": 3
  },
  "diagnostico": {
   "registros_api": 0,
